@@ -1,0 +1,78 @@
+{
+ "SHPDAT/ITE1.DAT:0:100": {
+  "en": "Hi! This is the item shop!",
+  "sha256": "e7ceaa46801dd7c38e566cdf1cb136f922ec149cc4d01ea1f2403c78ddf022fc"
+ },
+ "SHPDAT/ITE1.DAT:0:101": {
+  "en": "Buy something!",
+  "sha256": "6ff2eaa0a140d97c4c666c939ad7d27ed03eb84cddd7c54e2fdf8f4c285b8cfb"
+ },
+ "SHPDAT/ITE1.DAT:0:102": {
+  "en": "|That's~ Mec. Okay?",
+  "sha256": "529af5e7df87ae06630439f14e6628fb4734705f3977f25df743215af067898a"
+ },
+ "SHPDAT/ITE1.DAT:0:103": {
+  "en": "Thanks! Buy more soon!",
+  "sha256": "294f7a8c91fa77c1c90c2a993c4e224f0b0ee14257ccb6a5b7327c96cc20695f"
+ },
+ "SHPDAT/ITE1.DAT:0:104": {
+  "en": "Cheapskate!",
+  "sha256": "1f682ab0c3178f2007252ea2dff6bc2371da964d521c8b965f8fde7abf1dfcb7"
+ },
+ "SHPDAT/ITE1.DAT:0:105": {
+  "en": "What'll you sell me?",
+  "sha256": "eb9e51ce08384e13a6a248d63b1b89d2ed179d5121ee65eb19ecbfcdb9fb6006"
+ },
+ "SHPDAT/ITE1.DAT:0:107": {
+  "en": "Thanks! Bring more!",
+  "sha256": "7c24d573ec5ee629f540a466e296e6144c2bce88f04ab421d7b79cf4d0279162"
+ },
+ "SHPDAT/ITE1.DAT:0:108": {
+  "en": "Oh, quitting?",
+  "sha256": "245807810b858176e4bf1f54de7d7ed63c24756f61e35d34d08096289a707f18"
+ },
+ "SHPDAT/ITE1.DAT:0:109": {
+  "en": "Thanks! Come back! Bye!",
+  "sha256": "4226a119ed4da4ffc162e172390b0cd090a0e0396f024481a709bdf5f721f2c5"
+ },
+ "SHPDAT/ITE1.DAT:0:110": {
+  "en": "Buy more!",
+  "sha256": "4b4b3fd47bb35506c5a8bb943035229f18e4ce9b2cce8569a82c4451f642356b"
+ },
+ "SHPDAT/ITE1.DAT:0:111": {
+  "en": "This one?|Yes|No",
+  "sha256": "718d014e43e069f9ebb29ecb25b420b40d7dcb61b3476c8ca950854f95c05028"
+ },
+ "SHPDAT/ITE1.DAT:0:112": {
+  "en": "Sell anything else?",
+  "sha256": "fe385b2caaaa79ffa141acd3abea7aeb081695df3b9f70ac2783514ee7060cc1"
+ },
+ "SHPDAT/ITE1.DAT:0:113": {
+  "en": "What else?",
+  "sha256": "21e681374bebb4a6e09236b53ddf9d2fa3d876095ab78b8a1fdcdad87f5f007f"
+ },
+ "SHPDAT/ITE1.DAT:0:114": {
+  "en": "You own that!",
+  "sha256": "23cc9fe58bd6d6424ce80b0c3b3d72757b31edaf1f5903a7091d0f794947d50f"
+ },
+ "SHPDAT/ITE1.DAT:0:115": {
+  "en": "You can't hold that much!",
+  "sha256": "9300d3196dee3eebe046ef1b0e77d2c89c85ef2846d9c61fe7ed7fef896cc52a"
+ },
+ "SHPDAT/ITE1.DAT:0:116": {
+  "en": "Not enough cash!",
+  "sha256": "dcfea2ff1c59561d7ef3e5654820dcec61f7dc00519294d89285abac51dd5825"
+ },
+ "SHPDAT/ITE1.DAT:0:117": {
+  "en": ", want one too?",
+  "sha256": "4ca8600cc47f97b03c0383fcb56b8144f88597e5b2acfb36d55df5b49021cc7d"
+ },
+ "SHPDAT/ITE1.DAT:0:118": {
+  "en": "|I'll pay~ Mec!",
+  "sha256": "160050a0d3febb4c6a12c48b32b45b5b9c03715bf1337cb21d83cb5b3376d6c4"
+ },
+ "SHPDAT/ITE1.DAT:0:119": {
+  "en": "Ugh, quit whining! If you want it that badly, take it!",
+  "sha256": "73675f65bc2eeeca3f1b4858a58be7ef27c448dcfa72ebf3badbbbe6b3213c81"
+ }
+}

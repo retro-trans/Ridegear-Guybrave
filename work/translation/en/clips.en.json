@@ -1,0 +1,43 @@
+{
+"GB2OP":[
+[20.5,23.2,"Target signal confirmed.|Mark the position."],
+[23.2,25.6,"No obstacles on course.|Fleet approaching target."],
+[25.6,27.3,"Prepare to engage!"],
+[27.3,29.3,"All hands to battle stations!"],
+[29.3,31.6,"Fleet, ahead at speed three!"],
+[32.4,35.5,"Orbital Gear units, report to|the launch catapult at once!"],
+[35.7,37.6,"What's taking so long?"],
+[37.6,40,"Aren't you ready to launch yet?"],
+[40.4,42.7,"Laser Squad ready to launch!"],
+[43,44.7,"Launch!"],
+[47.6,50.1,"Zauel ready to launch."],
+[52,54.6,"All right, here we go!"],
+[54.6,57.3,"Zauel, launching!"],
+[58.2,62.4,"All units, enter the atmosphere|in standard mode!"],
+[67,69.4,"All right, this is it."],
+[69.5,71,"What's the holdup?"],
+[71,72.7,"Heh! It's mine!"],
+[74,76.4,"Damn! A trap?!"],
+[77.5,80.3,"Ken, look out! Get back here!"],
+[89.4,91.2,"I'm going on ahead, Ken!"],
+[95.2,97,"Hurry! Hurry!"],
+[102,104.8,"That was a little too close."],
+[105.5,107.6,"What the heck is that?!"],
+[109,111.6,"Ken! What happened?"],
+[115.5,119.3,"Ridegear Guybrave"]
+],
+"GB_END":[
+[20.2,24.5,"We hadn't even finished testing|the drive system yet..."],
+[25.4,28.6,"Well... Think it'll work?"],
+[48.6,50.7,"Hey, check the monitor!"],
+[50.7,52.7,"What are you getting cold feet for?"],
+[53.1,55.4,"Come on! Let's blast off!"],
+[66.5,68.3,"Is that it?!"],
+[69.4,71,"Here goes!"],
+[73,75.9,"Wh-what's that?!"],
+[84.2,86.3,"What a monster!"],
+[86.5,88.9,"I'm immortal!"],
+[88.9,93.8,"And I'm invincible!"]
+],
+"AXELA":[]
+}

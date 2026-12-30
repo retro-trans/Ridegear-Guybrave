@@ -1,0 +1,34 @@
+{
+ "MSGDAT/MSG_07.DAT:3:2600": {
+  "en": "Ugh! I can't get through till I move this rock!~Wasn't there a weapon that breaks rocks?",
+  "sha256": "19b224d2ffef88b741618f8eea2eede890973c0af42637b16d5fb1da15891590"
+ },
+ "MSGDAT/MSG_07.DAT:3:2601": {
+  "en": "I can't get past this rock!~Hmm... What weapon could break it?",
+  "sha256": "1414657fd2fd3bcee72fbe343fda13ef4659eb307860bc19354265cbe22c7b05"
+ },
+ "MSGDAT/MSG_07.DAT:3:2602": {
+  "en": "I must move this rock to proceed!~Hmm... Was there not a weapon that could shatter stone?",
+  "sha256": "a42fc24fda31d30aa6a6b2819a43cd098f934ed0570985ed7670e2657c4d1ac9"
+ },
+ "MSGDAT/MSG_07.DAT:3:2603": {
+  "en": "I'll have to move this rock to get through.~Now, where did I see a weapon that could break it?",
+  "sha256": "750656732334bca45b6c918839cff1e0f5d00a01769b459be6db067308942e9a"
+ },
+ "MSGDAT/MSG_07.DAT:3:2700": {
+  "en": "This drill should break right through!~Smash it, Jet Mole!",
+  "sha256": "dbf8da1dd0ab4c1bca36fe263791e32d7b6892aae01ba957591e324b7a385356"
+ },
+ "MSGDAT/MSG_07.DAT:3:2701": {
+  "en": "This drill should do it, right?~Go, Jet Mole!",
+  "sha256": "23ad87d99fc96c26820f8f7372cec6790f5e403bae16d170886270c9b3e035ef"
+ },
+ "MSGDAT/MSG_07.DAT:3:2702": {
+  "en": "This drill should shatter the rock!~Now! Break through, Jet Mole!",
+  "sha256": "40faa146a5731a28f1372fcce41f2c312c0915726b3f0697126bf4a25f201d0d"
+ },
+ "MSGDAT/MSG_07.DAT:3:2703": {
+  "en": "Heh. Hardly my style, but this drill should do the trick.~Break through, Jet Mole!",
+  "sha256": "eed94eedc4f9258a0d72a15db75ff70463cf02b3f350bc965349dffdcf36bcf6"
+ }
+}

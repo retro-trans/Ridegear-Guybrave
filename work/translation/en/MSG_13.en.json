@@ -1,0 +1,274 @@
+{
+ "MSGDAT/MSG_13.DAT:3:3800": {
+  "en": "Hee hee! You strong? Ever been in the tower?",
+  "sha256": "3aaebcb1b6c953bc4dfa04eca8d130e6755eb6f23351790b9c3ba4e0eebdfbe4"
+ },
+ "MSGDAT/MSG_13.DAT:3:3802": {
+  "en": "Fire-breathing spirits live there! Hee hee! Scary, eh?",
+  "sha256": "4e1ee95a014e7a23f77cfc3ef9076858e29eed895f39c8ac66ee062c710aa4d1"
+ },
+ "MSGDAT/MSG_13.DAT:3:3804": {
+  "en": "Want a ride on my space battleship? Hee hee hee!",
+  "sha256": "24c80298e30de25845c40338b33597075acb69c412cae3f3056919abe47bd040"
+ },
+ "MSGDAT/MSG_13.DAT:3:3806": {
+  "en": "Listen to your elders!",
+  "sha256": "ff48f512388e528884e2d26279c659a3920e9b0812f401cc24c4821e9bbb8b09"
+ },
+ "MSGDAT/MSG_13.DAT:3:3808": {
+  "en": "Come see me whenever you're stuck!",
+  "sha256": "cc3324bf6ac397b425b65f0f2df1e03e7443ee5015758018b3641c4b4934d2ba"
+ },
+ "MSGDAT/MSG_13.DAT:3:3810": {
+  "en": "I get lonely! Hee hee hee!",
+  "sha256": "a4a8ea14108e8c1aa674f3cba9780a8974e099cb9010e33faa97491ea39daa35"
+ },
+ "MSGDAT/MSG_13.DAT:3:4000": {
+  "en": "Hee hee! You went inside that tower, eh?~Brave of you!",
+  "sha256": "49e692dc7298e0e62b71c88b7842e80abfe20a5835143939d238b40dd1b7acfc"
+ },
+ "MSGDAT/MSG_13.DAT:3:4001": {
+  "en": "Young folks are always reckless! Ho ho ho!",
+  "sha256": "ac724258830c44d4346a9d91726a336ddb10a83fbf7408555a3634c1b2756f8b"
+ },
+ "MSGDAT/MSG_13.DAT:3:4010": {
+  "en": "I'm looking for a girl called Momolita, but I'm out of leads...~What should I do?",
+  "sha256": "eb0993075ae07175463098c866b1dc08aa1203ab7a1b6991423ff802cbed9952"
+ },
+ "MSGDAT/MSG_13.DAT:3:4011": {
+  "en": "Oh, oh! Momotaro!~So it's Momotaro!",
+  "sha256": "9d6296bd2ff20257afa7329043424aed3cb91e3cf6c204b79a48f0c1c496e1b2"
+ },
+ "MSGDAT/MSG_13.DAT:3:4012": {
+  "en": "O-old man! You know something?!",
+  "sha256": "3cf4022e2611f00d9d4f85a0663d3c477b0796752b3cf51267f295086f7d589e"
+ },
+ "MSGDAT/MSG_13.DAT:3:4013": {
+  "en": "Well,~there's a name from the past. How's Senorita?",
+  "sha256": "217544f542871beccfcb3021fa19a4978066ab1928332766478cc83013125e28"
+ },
+ "MSGDAT/MSG_13.DAT:3:4014": {
+  "en": "N-no! I said Momolita!~I told you she was kidnapped! Jeez...",
+  "sha256": "bfed453140eca62db1483064f222f194fa4535fcb5ede4ee6dbb10b53afcd829"
+ },
+ "MSGDAT/MSG_13.DAT:3:4015": {
+  "en": "Hee! Hee hee hee! ...ha...",
+  "sha256": "a02b51c40e12480950503151309acaf735911d875c26f4e4f9e945af26d15c6c"
+ },
+ "MSGDAT/MSG_13.DAT:3:4016": {
+  "en": "I am Admiral Gomez of the Selenite Lagrange One Fleet,~captain of its flagship, the Giga Buster-class Colossus!",
+  "sha256": "f5527b202a4e66adf2a6722cb1c40c803999de0d8c43b476751f058c0cd43a80"
+ },
+ "MSGDAT/MSG_13.DAT:3:4017": {
+  "en": "W-what?!",
+  "sha256": "226c86d4685b7df2b246f5e87dc924a6e55b331c264b165a308c7da69bbfa3de"
+ },
+ "MSGDAT/MSG_13.DAT:3:4018": {
+  "en": "Damn those Martian rats! Where's that stern damage report?!~Protect the mind modules at all costs!",
+  "sha256": "81590695f1631ee8fc62f364b6a5d83788b714b7a966945baeeb4c38cc7e11d3"
+ },
+ "MSGDAT/MSG_13.DAT:3:4019": {
+  "en": "Ah! You're safe, Orbital Gear Commander!",
+  "sha256": "adbd78721e8ff29274a956298f3ceb93c1f8de3cc19839cb85368cb625c94dd2"
+ },
+ "MSGDAT/MSG_13.DAT:3:4020": {
+  "en": "M-me? What are you talking about...?",
+  "sha256": "14fdb234f4a19dc3701a3f7ec27a6ed8e7225e030ee840c5a9a4f8691bd307c1"
+ },
+ "MSGDAT/MSG_13.DAT:3:4021": {
+  "en": "Guylita! Banlita! Momolita!~Tell Dr. Kemoo they're all safe!",
+  "sha256": "c02f13df2695d063c71108c0a67c9471d5921cbd7b55ab6185146b0bd5fa0ffb"
+ },
+ "MSGDAT/MSG_13.DAT:3:4022": {
+  "en": "Where's Walter?!~Not at the Elixir?! What's he planning?!~No! Port engine going critical! Gaaaah!",
+  "sha256": "cc3be9af9a4ce61745283c97a99c705282eb285fd733fc8f9e7eeeac63e3de94"
+ },
+ "MSGDAT/MSG_13.DAT:3:4023": {
+  "en": "O-old man...? Hey!",
+  "sha256": "b83289fb400c1891735b43ec32ea346ca256b058c00b0ff813566f97bd7a4255"
+ },
+ "MSGDAT/MSG_13.DAT:3:4030": {
+  "en": "I'm looking for a girl named Momolita, but my leads dried up...~Now what...?",
+  "sha256": "5a4acaa2c1b72e402e1cb24738ab503092ca22e3d5e6c045e953be22ddc33f8f"
+ },
+ "MSGDAT/MSG_13.DAT:3:4032": {
+  "en": "Huh?! Grandpa! You know something?!",
+  "sha256": "0f7f9614ccac3b6b37e4847e52f94d5f96be3367d9e2b85653485af9f629f9aa"
+ },
+ "MSGDAT/MSG_13.DAT:3:4034": {
+  "en": "No! I said Momolita!~And I told you she was kidnapped! Honestly...",
+  "sha256": "46cc243d947773b5f1fcbf5d148050a2aeaefcdf23311d30a39a10088096f318"
+ },
+ "MSGDAT/MSG_13.DAT:3:4037": {
+  "en": "Huh?! What?!",
+  "sha256": "49ceca407175ccb3ffe16e04909a004bc45e6ecf4f6601ee5b7261f393b2bb63"
+ },
+ "MSGDAT/MSG_13.DAT:3:4040": {
+  "en": "M-me? What are you on about...?",
+  "sha256": "da9f2acb7fe949baa719623f2506c7f7231ab62472f01c0820edc873a6623503"
+ },
+ "MSGDAT/MSG_13.DAT:3:4043": {
+  "en": "G-grandpa...? Hey...",
+  "sha256": "436cbf4588734e98c6a031f2ff68a2076d8cba814896eb6df356c46e41dff059"
+ },
+ "MSGDAT/MSG_13.DAT:3:4050": {
+  "en": "I seek a girl named Momolita, but the trail has gone cold...~I'm at my wits' end.",
+  "sha256": "70aaf3b2a1751817a97bf1a2340903510665bcf3be5891ac9653e23048241423"
+ },
+ "MSGDAT/MSG_13.DAT:3:4052": {
+  "en": "S-sir! Do you know something?!",
+  "sha256": "7dead272d6c1725fff231c9e9cfaa2252b6df9b3e3132ab8437f216112e6f02e"
+ },
+ "MSGDAT/MSG_13.DAT:3:4054": {
+  "en": "N-no, sir... Momolita...~I hope she's well. Alas, now I'm even more worried.",
+  "sha256": "30edfb8780b9f2104f63c6ef027a79b04ece25b6a79de07d5d944bbb68dbf025"
+ },
+ "MSGDAT/MSG_13.DAT:3:4057": {
+  "en": "W-what is it?",
+  "sha256": "354d5c72eb938861180df07a32e03f37fc73da307517d270d14cf292dea553f4"
+ },
+ "MSGDAT/MSG_13.DAT:3:4060": {
+  "en": "You mean me? What do you speak of?",
+  "sha256": "977de559661a51cd02ffde6ce2b4b31f35f33add1063cfdeb63464a8d656e38e"
+ },
+ "MSGDAT/MSG_13.DAT:3:4063": {
+  "en": "S-sir...? What's wrong?",
+  "sha256": "01a17bf3a53323b736eab6ffc6a5ac400f8577a68864426fad6496fe47484a35"
+ },
+ "MSGDAT/MSG_13.DAT:3:4070": {
+  "en": "I'm looking for a girl named Momolita, but I've run out of leads...~What am I to do?",
+  "sha256": "531f9bdefeb0c8b8e6a667bb2a0bf570fb75378640134672e22f619c5de713d5"
+ },
+ "MSGDAT/MSG_13.DAT:3:4072": {
+  "en": "You know something, old man?!",
+  "sha256": "62ab7ba535f1f45d1c39157804f8518a1ec2a27c59c78a254fb6a9c12e8fc224"
+ },
+ "MSGDAT/MSG_13.DAT:3:4074": {
+  "en": "N-no, you see... Her name is Momolita.~And as I said, she was kidnapped... Hmm.",
+  "sha256": "1277d822fd2d69f7add286db31abf91f41116ec7955c87d75b4af07898e37d4d"
+ },
+ "MSGDAT/MSG_13.DAT:3:4077": {
+  "en": "What's wrong, old man?",
+  "sha256": "4858c7e075360aaa68d4dd4f6a976c7a31b2027c45955786675d5f75b3b83b97"
+ },
+ "MSGDAT/MSG_13.DAT:3:4080": {
+  "en": "M-me? What on earth...?",
+  "sha256": "a8b5d119fbeea499e7c247539b8310a7f19525e7693f2e44394b54769513a59f"
+ },
+ "MSGDAT/MSG_13.DAT:3:4083": {
+  "en": "O-old man...? Old man?",
+  "sha256": "b07083b630664e4cbee9a81f8311104cb0e0f5f1a45cdc2d2f253b41426586e0"
+ },
+ "MSGDAT/MSG_13.DAT:3:4090": {
+  "en": "Keep firing! Hee... hee hee...~Where's Kemoo? Hee hee!",
+  "sha256": "7dc65991893e047dcf7249ad9ed0cae574e084e8d6130a8991641f31c1c45af7"
+ },
+ "MSGDAT/MSG_13.DAT:4:100": {
+  "en": "Phew! This town's hard on an old man!~If only I'd come here in my youth! Ho ho ho!",
+  "sha256": "b461b6084596b66308f2dccf2a4137206da53c41a416ddb0913c3d0ffa82c34a"
+ },
+ "MSGDAT/MSG_13.DAT:4:200": {
+  "en": "Old Gomez talks nonsense.~But I heard he used to be someone important.~Think it's true?",
+  "sha256": "c7fbda6c847aa0d7ede60f51a01a35e2c0a706b98ead221021f62d3778751915"
+ },
+ "MSGDAT/MSG_13.DAT:4:300": {
+  "en": "Welcome to Rusty Town!~You're from Colossus?~Wow, that's far!",
+  "sha256": "04b8dec83160e59499aeceffee0dccd5d07736823f1e955ce299abd05e9c67b8"
+ },
+ "MSGDAT/MSG_13.DAT:4:400": {
+  "en": "A handsome Martian soldier spoke to me the other day!~I hope he comes back! La la la...~Momolita? Who's that? You're looking for her?~Come to think of it, the girl with him had a name like that...~What?! A kidnapper?! I'm crushed!",
+  "sha256": "4a09b5aa52828b1146b95fe761a47da284753c62803af19a0ffbe982aa01b282"
+ },
+ "MSGDAT/MSG_13.DAT:4:412": {
+  "en": "That Martian soldier hasn't been back since.~Maybe he went home to Mars?",
+  "sha256": "198137000b297e8dac722a41a0fda622a078394141a8f8c5878f1c40d308d81c"
+ },
+ "MSGDAT/MSG_13.DAT:4:500": {
+  "en": "Hey, first time here?~I just got here today.~Nice town! Lots of pretty girls. Live a little, right?",
+  "sha256": "ab0d90e680877c349306fde02c5ef50e0355571648c50b70208a9d4f710de560"
+ },
+ "MSGDAT/MSG_13.DAT:4:600": {
+  "en": "There's this huge tower on the beach up ahead,~and it totally ruins the view.~It's rusty and smells burnt. The worst!",
+  "sha256": "b5016f20778c48cbef847b30781c52c231a7946efe8d70d6efd7bcab0555db5f"
+ },
+ "MSGDAT/MSG_13.DAT:4:700": {
+  "en": "New face! I dunno where you're from,~but the city's dangerous. Heh heh!",
+  "sha256": "6472b642f400ddcc881a26baa7ded72a58635f1de4fbb20d80783b0b50645baa"
+ },
+ "MSGDAT/MSG_13.DAT:4:710": {
+  "en": "The war wrecked the whole world, right?~So why not live however you like?~Right?",
+  "sha256": "e04eb85fc1e5230e0fe85f8a3dced5a80818ecab5c5ef0389bc492dfc288c9d7"
+ },
+ "MSGDAT/MSG_13.DAT:4:800": {
+  "en": "That Ridegear... Are you a bounty hunter too?~Bad luck. The reward's mine!~I'll leave a few weaklings you can handle!~Heh heh.",
+  "sha256": "3e1f78034042aacb5b1620cb0c12b2480b1efb7e8b0050c87083311872d28683"
+ },
+ "MSGDAT/MSG_13.DAT:4:814": {
+  "en": "I hear you're pretty strong.~How about hunting bounties with me?~We could save up, head for space and raise hell!~H-hey! Hear me out!",
+  "sha256": "e6e248097431bbd0e73afb1104879f7474e8e8de8c6620e5072821cc75559e54"
+ },
+ "MSGDAT/MSG_13.DAT:4:900": {
+  "en": "My fortunes always come true! Hee hee!~It's 30 Mec, but... I'll do it for free.~...~...~Kieeee!~The sea! Go to the desert overlooking the sea. Find the sealed door!",
+  "sha256": "1cd2e84f3bd98138e42b773eb6b3ccebb066b61ae31d84ebe3e33e9c2f0235f0"
+ },
+ "MSGDAT/MSG_13.DAT:4:909": {
+  "en": "My fortunes always come true! Hee hee!~It's 300 Mec, but... I'll do it for free.~...~...~Kieeee!~Nearby! Find a man with a closed heart. Hear the truth of the past!",
+  "sha256": "ba539e383ad75b29a82c61a52b12e2237faa5d14c4209b5242a073c115948d82"
+ },
+ "MSGDAT/MSG_13.DAT:4:910": {
+  "en": "My fortunes always come true! Hee hee!~It's 500 Mec, but... I'll do it for free.~...~...~Kieeee!~Home! I see your home! Sometimes it pays to hurry back.",
+  "sha256": "e13321254d4730e8b54e09b8859085e7d91fbe9c5743b7cc7caa46d421344806"
+ },
+ "MSGDAT/MSG_13.DAT:4:911": {
+  "en": "My fortunes always come true! Hee hee!~It's 800 Mec, but... I'll do it for free.~...~...~Kieeee!~How dreadful... Someone hates you deeply.~But I see a glimmer of reunion. Go west and see it through!",
+  "sha256": "e152336e2ec1ae7b030d49370139489f38aeca05e7fc26d08913d37c5293086f"
+ },
+ "MSGDAT/MSG_13.DAT:4:913": {
+  "en": "My fortunes always come true! Hee hee!~But today's my day off! Hee hee!",
+  "sha256": "55dd82548748de7c783821cd7bbb11f63737ad75d242869b1cd872e92492834e"
+ },
+ "MSGDAT/MSG_13.DAT:4:914": {
+  "en": "My fortunes always come true! Hee hee!~It's 1000 Mec, but... I'll do it for free.~...~...~Kieeee!~Home! I see your home! Sometimes it pays to hurry back.",
+  "sha256": "0637ae03f2e7256297b1668ca8dfea4f4093d1626baa7d707ddbccdc988c1724"
+ },
+ "MSGDAT/MSG_13.DAT:4:915": {
+  "en": "My fortunes have served their purpose! Hee hee!~Now decide your own fate! Hee hee hee!",
+  "sha256": "e03ff87a7a147609da5f571d1e1e0bf541adcdbd77b7a04edf53beb70887c7b4"
+ },
+ "MSGDAT/MSG_13.DAT:4:1900": {
+  "en": "Hee hee hee... Ehehehehe!~Hit the Jupiter supply base next! Hee hee!~E-Elix... Hee hee...",
+  "sha256": "ab24659a447222d7ac4c25d4361c37479a818344cb9ca6491faa855771e205a0"
+ },
+ "MSGDAT/MSG_13.DAT:4:1911": {
+  "en": "How dare you enter the captain's cabin without knocking?!~As punishment, clean the engine room for Banlita!~Go!",
+  "sha256": "90bc3027e91d395f49dadacd0d5cda78b9b712d5e82985ea718849983c158b85"
+ },
+ "MSGDAT/MSG_13.DAT:4:1914": {
+  "en": "Walter... You won't get away with this.~Hee...~Hee hee hee!",
+  "sha256": "ad69ac98a6ef0a7c1fc50fcac00096e06858d4e36ce24712614b0be2b8390de5"
+ },
+ "MSGDAT/MSG_13.DAT:4:1917": {
+  "en": "Hee hee hee!",
+  "sha256": "237a608e17e3af1d801b24824a8433683238a9b706ce21e10db2f490183ae2b5"
+ },
+ "MSGDAT/MSG_13.DAT:4:2000": {
+  "en": "My, you've come a long way!~I can't serve you alcohol, but make yourself at home.~You're looking for a girl named Momolita? Hmm...~Sorry, I've never heard of her.",
+  "sha256": "78ff8fd943aff65d146aa2dab7945f93db2f4b4ea3009a4d62658c7e29a3c3bd"
+ },
+ "MSGDAT/MSG_13.DAT:4:2009": {
+  "en": "Met old Gomez yet?~Don't take him too seriously!",
+  "sha256": "63f3299efc737179c56df061295a936e9573974cbe0474245c8af3c8e81ed8f1"
+ },
+ "MSGDAT/MSG_13.DAT:4:2011": {
+  "en": "What? Gomez captained the Colossus? Ha ha ha!~Don't believe everything he says!~Wait... Really? I still don't buy it.",
+  "sha256": "dbe5a8d7145e51363a2dc847124f01acef0ec254d6ff9cdfc42e04b3e932b210"
+ },
+ "MSGDAT/MSG_13.DAT:4:2100": {
+  "en": "Never seen that gear. Here for the Colosseum too?~I wouldn't bother.~Mine cost a fortune and I haven't won once.~Yours isn't even in the catalog! You'd be wasting your time!",
+  "sha256": "514c7eb2712ab8f9a3815751439699e35b58797d0c7cabb409eef6e3aa1cbcda"
+ },
+ "MSGDAT/MSG_13.DAT:4:2113": {
+  "en": "I had no idea my Ridegear wasn't made for combat...~Oh, man...~What a letdown.",
+  "sha256": "10a70231db02f83711ec017e7b7cd9c4afeb76136b4eb7ee830dc546f14ed169"
+ }
+}

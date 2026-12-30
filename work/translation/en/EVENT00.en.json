@@ -1,0 +1,134 @@
+{
+ "GEARDATA/EVENT/EVENT00.MDL:2:1000": {
+  "en": "Here goes!",
+  "sha256": "7a13872c4758f6782e318504d287cfdf531b7734cc0d15d564b2cee33e4b857b"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1002": {
+  "en": "How's that?",
+  "sha256": "ad1c9fa590e1f3850604ec9d429a8eef400d01101886092a8050dfe8f47a2f4c"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1004": {
+  "en": "Ho ho ho!",
+  "sha256": "54e04a023a2be9e5c442bfb01ffb81c8d7e813f3837d62666a41cca5209a11fc"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1006": {
+  "en": "What's wrong, lad?",
+  "sha256": "b3e194148595fabe6d0fba638564870bc2f3dad7e97baca2dc5560829184a056"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1010": {
+  "en": "M-my back!",
+  "sha256": "bba7321c206066a8c37cbe07fa3cfa59cf5a5e77d7b39a03d472391bb0b69649"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1011": {
+  "en": "Oh, dear!",
+  "sha256": "bb3a431ce203df6a1985d31d984d0a11672864a890fc179309b07f91c5ce42eb"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1012": {
+  "en": "I'm not done!",
+  "sha256": "732b9ac90df2a4feb7d693a1b200ea5626dca499987832d9bfca00db3d20ef96"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1013": {
+  "en": "Gah!",
+  "sha256": "226d3cb8139e27bfe89f8eb6b1a3fa914f867bb8cb4a66b3612800a6fbd18755"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1030": {
+  "en": "G-gaaah!",
+  "sha256": "4b90df63faa92615ae5183423f753a637cc0c47c257bc8c54b395d7e76103f63"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1031": {
+  "en": "Respect your elders!",
+  "sha256": "547556b7ab252916c7b6b03b1a3dd94bf014ad2a65d1b2f9b2f98b3bdfedfff4"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1032": {
+  "en": "How could I...?",
+  "sha256": "56e40f777e80f77d73123e5ef0a9de76e5dadd275702b95458c0b42a6be87599"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1033": {
+  "en": "Good heavens!",
+  "sha256": "9f130eafb437f5e1dab0ba2e264cfcc645661474fe42bc8ba7b7db473aaa60bf"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1090": {
+  "en": "Hiyaa!",
+  "sha256": "bb01000e4f138e7fbf3aec62091a001f6246798c988e6f9095dc62cd4ceab4ee"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1091": {
+  "en": "How's that?!",
+  "sha256": "4c30889de754f966fdd7f00121f6dab8d8b95e4f23ed6481e6d2d2333f58dc76"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1092": {
+  "en": "Now what?",
+  "sha256": "6742a493e83e71d718da80dcb02ff2f5eae2b8f66f93bcd097858815dd3107db"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1093": {
+  "en": "A bit heavy...",
+  "sha256": "6a69e87a208dee14a0cf3de196973ccbb648a80b81ae973bd790e0f5dcaca32d"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1100": {
+  "en": "What's the idea?!",
+  "sha256": "0bc6de53c398a0c80fdcec8e4187433a954b6235009cead7d92129bfb8118d69"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1101": {
+  "en": "W-what?!",
+  "sha256": "0787c781e12c9b55971e656afb6f241c726cd8a3355e39b0cf2a68bc6eb8279e"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1102": {
+  "en": "Put me down!",
+  "sha256": "6b40a6599c23ae839afebd95895842a8946cc3cf46dc81a374b2691e4502b934"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1103": {
+  "en": "Whoaaa?!",
+  "sha256": "2b23ed75e951fc13d5120077d1a88ae289b7885c7b87515fff5ad432f960698c"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1020": {
+  "en": "Try in 100 years!",
+  "sha256": "16ffc67ceb88a1e6343a3548f5508c2910d3342fc0db8e7155f17c16c9ee44ca"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1021": {
+  "en": "I can beat you kids!",
+  "sha256": "554c6ccbde86623c4ed3128961638c7acda613a3bf36dfcbf9143fe29e8a3e64"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1022": {
+  "en": "How's that, eh?",
+  "sha256": "58f3c7a6d0ad85cb1b91ace13cd5bb9269c477260f5db482cabe41cd7fc68549"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1023": {
+  "en": "Ho ho! Keep trying!",
+  "sha256": "acba8e63cc621bfcd8753af37b5cd9f3adbcd826212c70022158fa2754de8837"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1040": {
+  "en": "Trusty~!",
+  "sha256": "666201db1fd10463d35afcb79b8031de4a5603c7e47867a1e81ca334f865380e"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1042": {
+  "en": " it is!",
+  "sha256": "674d8b68fd67100e4496aabb07d5ae6dad285aa68fc42e0cd966904276908bd5"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1050": {
+  "en": "Ageless~!",
+  "sha256": "582c34a911ff30917ef3a16d293b4fb07cf59dff6562c9917c379b64eebdcdb0"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1052": {
+  "en": ", go!",
+  "sha256": "0851e84c30b0b6bdadf5902eedc627fe6c6db8c855853da62160905cff6e390d"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1060": {
+  "en": "Run, Gekko!",
+  "sha256": "986ad6043a9aefe2d6144f5831a333022c6fefc2ae2864ccf876e931adc087b4"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1062": {
+  "en": "Dash!",
+  "sha256": "60baaf8cf02b27f8ea1d6f740ab8682ed545a01631849a329562269a0c8f0e0e"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1070": {
+  "en": "Fly, Gekko!",
+  "sha256": "ccdd3cf46b3d5fbf6915afc38ef3978db27d29a073fbff39f75cb338240c90c6"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1072": {
+  "en": "Jump!",
+  "sha256": "59da397b024a03a62762accc05870c703476f1b1fd79c9a5cb3955dfdd6db881"
+ },
+ "GEARDATA/EVENT/EVENT00.MDL:2:1150": {
+  "en": "Out of ammo?!",
+  "sha256": "de784cd1fc96065762aa8c2eddc5b887a22d1875aa1a2b525c41dd684311bf44"
+ }
+}

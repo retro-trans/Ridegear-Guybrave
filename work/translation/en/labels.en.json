@@ -1,0 +1,1826 @@
+{
+ "SLPS_009.05": {
+  "56cc": [
+   "\u30f4\u30a1\u30eb\u30bf\u30fc\u535a\u58eb",
+   "Dr. Walter"
+  ],
+  "56dc": [
+   "\u30ac\u30a4\u30ea\u30fc\u30bf",
+   "Guylita"
+  ],
+  "56e8": [
+   "\u30b4\u30e1\u30b9\u63d0\u7763",
+   "Adm. Gomez"
+  ],
+  "56f4": [
+   "\u30b6\u30b3\uff11\uff14",
+   "Grunt 14"
+  ],
+  "5700": [
+   "\u30b6\u30b3\uff11\uff13",
+   "Grunt 13"
+  ],
+  "570c": [
+   "\u30b6\u30b3\uff11\uff12",
+   "Grunt 12"
+  ],
+  "5718": [
+   "\u30b6\u30b3\uff11\uff11",
+   "Grunt 11"
+  ],
+  "5724": [
+   "\u30b9\u30dd\u30fc\u30c4\u30ae\u30a2",
+   "Sports Gear"
+  ],
+  "5734": [
+   "\u6575\uff10\uff15\uff23",
+   "Foe 5C"
+  ],
+  "5740": [
+   "\u6575\uff10\uff15\uff22",
+   "Foe 5B"
+  ],
+  "574c": [
+   "\u6575\uff10\uff15\uff21",
+   "Foe 5A"
+  ],
+  "5758": [
+   "\u6575\uff10\uff14\uff23",
+   "Foe 4C"
+  ],
+  "5764": [
+   "\u6575\uff10\uff14\uff22",
+   "Foe 4B"
+  ],
+  "5770": [
+   "\u6575\uff10\uff14\uff21",
+   "Foe 4A"
+  ],
+  "577c": [
+   "\u6575\uff10\uff13\uff23",
+   "Foe 3C"
+  ],
+  "5788": [
+   "\u6575\uff10\uff13\uff22",
+   "Foe 3B"
+  ],
+  "5794": [
+   "\u6575\uff10\uff13\uff21",
+   "Foe 3A"
+  ],
+  "57a0": [
+   "\u6575\uff10\uff12\uff23",
+   "Foe 2C"
+  ],
+  "57ac": [
+   "\u6575\uff10\uff12\uff22",
+   "Foe 2B"
+  ],
+  "57b8": [
+   "\u6575\uff10\uff12\uff21",
+   "Foe 2A"
+  ],
+  "57c4": [
+   "\u6575\uff10\uff11\uff23",
+   "Foe 1C"
+  ],
+  "57d0": [
+   "\u6575\uff10\uff11\uff22",
+   "Foe 1B"
+  ],
+  "57dc": [
+   "\u6575\uff10\uff11\uff21",
+   "Foe 1A"
+  ],
+  "57e8": [
+   "\u6575\uff10\uff10\uff23",
+   "Foe 0C"
+  ],
+  "57f4": [
+   "\u6575\uff10\uff10\uff22",
+   "Foe 0B"
+  ],
+  "5800": [
+   "\u6575\uff10\uff10\uff21",
+   "Foe 0A"
+  ],
+  "580c": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u8ecd\u66f9",
+   "Elixir Sgt."
+  ],
+  "581c": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u5175",
+   "Elixir Troop"
+  ],
+  "582c": [
+   "\u30c0\u30cf\u30fc\u89aa\u885b\u968a",
+   "Dahar Guard"
+  ],
+  "583c": [
+   "\u30db\u30fc\u30df\u30f3\u30b0\u5c0f\u968a",
+   "Homing Squad"
+  ],
+  "584c": [
+   "\u30ec\u30fc\u30b6\u30fc\u5c0f\u968a",
+   "Laser Squad"
+  ],
+  "585c": [
+   "\u30e1\u30ab\u30c0\u30cf\u30fc",
+   "M. Dahar"
+  ],
+  "5868": [
+   "\u30c0\u30cf\u30fc\u5927\u4f50",
+   "Col. Dahar"
+  ],
+  "5874": [
+   "\u30d0\u30f3\u30ea\u30fc\u30bf",
+   "Banlita"
+  ],
+  "5880": [
+   "\u30b1\u30e2\u30fc\u535a\u58eb",
+   "Dr. Kemoo"
+  ],
+  "588c": [
+   "\u30e2\u30e2\u30ea\u30fc\u30bf",
+   "Momolita"
+  ],
+  "5898": [
+   "\u30a6\u30a8\u30dd\u30f3",
+   "Weapon"
+  ],
+  "58a4": [
+   "\u30a6\u30a9\u30fc\u30e9\u30b9",
+   "Walrus"
+  ],
+  "58b0": [
+   "\u30b8\u30e7\u30cb\u30fc",
+   "Jonny"
+  ],
+  "58bc": [
+   "\u30e9\u30a4\u30c7\u30f3",
+   "Raiden"
+  ],
+  "58c8": [
+   "\u30b9\u30ab\u30ea\u30fc",
+   "Scully"
+  ],
+  "5a90": [
+   "\u30b9\u30bf\u30f3\u5fc5\u6bba",
+   "Stun Art"
+  ],
+  "5a9c": [
+   "\u30a6\u30a3\u30c3\u30d7\u5fc5\u6bba",
+   "Whip Art"
+  ],
+  "5aac": [
+   "\u30d3\u30e5\u30fc\u30c8\u5fc5\u6bba",
+   "Lash Art"
+  ],
+  "5abc": [
+   "\u30cc\u30f3\u30c1\u30e3\u30af\u5fc5\u6bba",
+   "Nunchaku Art"
+  ],
+  "5acc": [
+   "\u30c1\u30e3\u30af\u30e9\u30e0\u5fc5\u6bba",
+   "Chakram Art"
+  ],
+  "5adc": [
+   "\u30c7\u30a3\u30b9\u30ab\u30de\u30fc\u5fc5\u6bba",
+   "Disc Art"
+  ],
+  "5af0": [
+   "\u30c8\u30de\u30db\u30fc\u30af\u5fc5\u6bba",
+   "Axe Art"
+  ],
+  "5b00": [
+   "\u30bd\u30a6\u30eb\u30af\u30e9\u30c3\u30b7\u30e5",
+   "Soul Crush"
+  ],
+  "5b14": [
+   "\u30e9\u30a4\u30b6\u6c34\u5e73\u6383\u5c04",
+   "Riza Sweep"
+  ],
+  "5b24": [
+   "\u30ab\u30ce\u30f3\u4e09\u9023\u661f\u5149\u5f3e",
+   "Triple Nova"
+  ],
+  "5b38": [
+   "\u30d7\u30e9\u30ba\u30de\u30a2\u30c3\u30d1\u30fc",
+   "Plasma Upper"
+  ],
+  "5b4c": [
+   "\u30d8\u30d3\u30fc\u30b9\u30e9\u30c3\u30b7\u30e5",
+   "Heavy Slash"
+  ],
+  "5b60": [
+   "\u30e9\u30a4\u30aa\u30c3\u30c8\u9023\u6563\u5f3e",
+   "Riot Burst"
+  ],
+  "5b74": [
+   "\u30da\u30ac\u30b9\u30b9\u6d41\u661f\u5149\u5f3e",
+   "Pegasus Meteor"
+  ],
+  "5b88": [
+   "\u30aa\u30ea\u30aa\u30f3\u7834\u7532\u5f3e",
+   "Orion AP"
+  ],
+  "5b98": [
+   "\u30d6\u30ec\u30fc\u30c9\u30ab\u30c3\u30bf\u30fc",
+   "Blade Cutter"
+  ],
+  "5bac": [
+   "\u30ea\u30c3\u30b7\u30e5\u5782\u76f4\u6383\u5c04",
+   "Rish Sweep"
+  ],
+  "5bc0": [
+   "\u30ed\u30a4\u30b9\u4e09\u70b9\u901f\u5c04",
+   "Royce Burst"
+  ],
+  "5bd0": [
+   "\u30c8\u30ea\u30d7\u30eb\u30b9\u30e9\u30b9\u30c8",
+   "Triple Thrust"
+  ],
+  "5be4": [
+   "\u30e9\u30c7\u30a3\u9023\u7d9a\u5c04\u6483",
+   "Radi Burst"
+  ],
+  "5bf4": [
+   "\u30cf\u30ea\u30b1\u30fc\u30f3\u30b9\u30eb\u30fc",
+   "Hurricane Throw"
+  ],
+  "5c08": [
+   "\u30ea\u30d5\u30c8\u30a2\u30c3\u30d7",
+   "Lift"
+  ],
+  "5c18": [
+   "\u6575\u6a5f\u7a7a\u4e2d\u6295\u3052",
+   "Air Throw"
+  ],
+  "5c28": [
+   "\u30a4\u30ba\u30ca\u30c9\u30ed\u30c3\u30d7",
+   "Izuna Drop"
+  ],
+  "5c38": [
+   "\u30c0\u30a4\u30d3\u30f3\u30b0\u30d7\u30ec\u30b9",
+   "Diving Press"
+  ],
+  "5c4c": [
+   "\u30d2\u30fc\u30eb\u30b9\u30bf\u30f3\u30d7",
+   "Heel Stomp"
+  ],
+  "5c5c": [
+   "\u30d1\u30a4\u30eb\u30c9\u30e9\u30a4\u30d0\u30fc",
+   "Piledriver"
+  ],
+  "5c70": [
+   "\u6575\u6a5f\u5fc5\u6bba\u6280",
+   "Foe Art"
+  ],
+  "5c7c": [
+   "\u30a8\u30c3\u30b8\u30b5\u30de\u30fc",
+   "Edge Flip"
+  ],
+  "5c8c": [
+   "\u30b7\u30af\u30ed\u30fc\u30da\u30d8\u30c3\u30c9",
+   "Cycrope Head"
+  ],
+  "5ca0": [
+   "\u30cf\u30fc\u30d4\u30fc\u30ec\u30a4\u30d6",
+   "Harpy Rave"
+  ],
+  "5cb0": [
+   "\u30d6\u30ec\u30a4\u30d6\u30a2\u30c3\u30d1\u30fc",
+   "Brave Upper"
+  ],
+  "5cc4": [
+   "\u30ea\u30c3\u30d1\u30fc\u30d5\u30c3\u30af",
+   "Ripper Hook"
+  ],
+  "5cd4": [
+   "\u30e1\u30bf\u30eb\u30cc\u30f3\u30c1\u30e3\u30af",
+   "Metal Nunchaku"
+  ],
+  "5ce8": [
+   "\u30c1\u30a7\u30fc\u30f3\u30a6\u30a3\u30c3\u30d7",
+   "Chain Whip"
+  ],
+  "5cfc": [
+   "\u30e1\u30bf\u30eb\u30d3\u30e5\u30fc\u30c8",
+   "Metal Lash"
+  ],
+  "5d0c": [
+   "\u30c1\u30a7\u30fc\u30f3\u30bd\u30fc",
+   "Chainsaw"
+  ],
+  "5d1c": [
+   "\u30e9\u30e0\u30a2\u30bf\u30c3\u30ab\u30fc",
+   "Ram Attacker"
+  ],
+  "5d2c": [
+   "\u30b8\u30a7\u30c3\u30c8\u30e2\u30fc\u30eb",
+   "Jet Mole"
+  ],
+  "5d3c": [
+   "\u30b9\u30bf\u30f3\u30b9\u30c6\u30a3\u30c3\u30af",
+   "Stun Stick"
+  ],
+  "5d50": [
+   "\u30b9\u30c1\u30fc\u30eb\u30d1\u30a4\u30d7",
+   "Steel Pipe"
+  ],
+  "5d60": [
+   "\u30a4\u30fc\u30b0\u30eb\u30c9\u30ed\u30fc\u30f3",
+   "Eagle Drone"
+  ],
+  "5d74": [
+   "\u8d85\u96fb\u78c1\u30c1\u30e3\u30af\u30e9\u30e0",
+   "Super Chakram"
+  ],
+  "5d88": [
+   "\u96fb\u78c1\u30c7\u30a3\u30b9\u30ab\u30de\u30fc",
+   "Magnet Disc"
+  ],
+  "5d9c": [
+   "\u30d0\u30fc\u30f3\u30c8\u30de\u30db\u30fc\u30af",
+   "Burn Tomahawk"
+  ],
+  "5db0": [
+   "\u30ae\u30a2\u30c8\u30de\u30db\u30fc\u30af",
+   "Gear Axe"
+  ],
+  "5dc0": [
+   "\u30ec\u30a4\u30cf\u30f3\u30c9\u30ab\u30ce\u30f3",
+   "Ray Hand Cannon"
+  ],
+  "5dd4": [
+   "\u30da\u30ac\u30b9\u30b9\u30e9\u30a4\u30d5\u30eb",
+   "Pegasus Rifle"
+  ],
+  "5de8": [
+   "\u30e9\u30a4\u30b6\u30df\u30cb\uff2d\uff4b\uff12",
+   "Riza Mini Mk2"
+  ],
+  "5dfc": [
+   "\u30aa\u30ea\u30aa\u30f3\u30a2\u30b5\u30eb\u30c8",
+   "Orion Assault"
+  ],
+  "5e10": [
+   "\u30ea\u30c3\u30b7\u30e5\u30e2\u30c7\u30eb\uff22",
+   "Rish Model B"
+  ],
+  "5e24": [
+   "\u30e9\u30a4\u30aa\u30c3\u30c8\u30ac\u30f3",
+   "Riot Gun"
+  ],
+  "5e34": [
+   "\u30ed\u30a4\u30b9\u30aa\u30fc\u30c8\uff30\uff19",
+   "Royce Auto P9"
+  ],
+  "5e48": [
+   "\u30e9\u30c7\u30a3\u30ec\u30dc\u30eb\u30d0\u30fc",
+   "Radi Revolver"
+  ],
+  "5e5c": [
+   "\u30d7\u30e9\u30ba\u30de\u30d6\u30ec\u30fc\u30c9",
+   "Plasma Blade"
+  ],
+  "5e70": [
+   "\u30d3\u30fc\u30e0\u30d6\u30ec\u30fc\u30c9",
+   "Beam Blade"
+  ],
+  "5e80": [
+   "\u30de\u30b5\u30e0\u30cd\u30bd\u30a6\u30eb",
+   "Masamune Soul"
+  ],
+  "5e90": [
+   "\u30d8\u30d3\u30fc\u30d6\u30ec\u30fc\u30c9",
+   "Heavy Blade"
+  ],
+  "5ea0": [
+   "\u30ce\u30fc\u30de\u30eb\u30d6\u30ec\u30fc\u30c9",
+   "Normal Blade"
+  ],
+  "5eb4": [
+   "\u30d0\u30c8\u30eb\u30ca\u30a4\u30d5",
+   "Battle Knife"
+  ],
+  "5ec4": [
+   "\u30ae\u30a2\u30ca\u30a4\u30d5",
+   "Gear Knife"
+  ],
+  "5ed0": [
+   "\u30ae\u30a2\u30ca\u30c3\u30af\u30eb",
+   "Gear Fist"
+  ],
+  "5ee0": [
+   "\u30d1\u30a4\u30eb\u30d0\u30f3\u30ab\u30fc",
+   "Pile Bunker"
+  ],
+  "5ef0": [
+   "\u30ae\u30a2\u30c1\u30e7\u30c3\u30d1\u30fc",
+   "Gear Chopper"
+  ],
+  "5f00": [
+   "\u30af\u30ec\u30a4\u30b8\u30fc\uff22\uff22\uff31",
+   "Crazy BBQ"
+  ],
+  "5f14": [
+   "\u30c1\u30a7\u30a4\u30b5\u30fc\uff18\uff33",
+   "Chaser 8S"
+  ],
+  "5f24": [
+   "\u30c1\u30a7\u30a4\u30b5\u30fc\uff16\uff33",
+   "Chaser 6S"
+  ],
+  "5f34": [
+   "\u30c1\u30a7\u30a4\u30b5\u30fc\uff12\uff2d",
+   "Chaser 2M"
+  ],
+  "5f44": [
+   "\u30c9\u30e9\u30b4\u30f3\u30d5\u30e9\u30c3\u30d7",
+   "Dragon Flap"
+  ],
+  "5f58": [
+   "\u30c9\u30e9\u30b4\u30f3\u30d5\u30a1\u30f3\u30b0",
+   "Dragon Fang"
+  ],
+  "5f6c": [
+   "\u30c9\u30e9\u30b4\u30f3\u30af\u30ed\u30fc",
+   "Dragon Claw"
+  ],
+  "5f7c": [
+   "\u30b1\u30d5\u30a7\u30a6\u30b9\uff23\uff17\uff12",
+   "Cepheus C72"
+  ],
+  "5f90": [
+   "\u30dd\u30b8\u30c8\u30ed\u30f3\u30ab\u30ce\u30f3",
+   "Positron Cannon"
+  ],
+  "5fa4": [
+   "\u30da\u30ac\u30b9\u30b9\uff28\uff32\uff22\uff27",
+   "Pegasus HRBG"
+  ],
+  "5fb8": [
+   "\u30ac\u30cb\u30e1\u30c7\uff2d\uff32\uff27\uff22",
+   "Ganymede MRGB"
+  ],
+  "5fcc": [
+   "\u30aa\u30ea\u30aa\u30f3\uff2c\uff32\uff22\uff27",
+   "Orion LRBG"
+  ],
+  "5fe0": [
+   "\u30ad\u30eb\u30e1\u30cb\u30fc\uff11\uff10\uff21",
+   "Kilmeny 10A"
+  ],
+  "5ff4": [
+   "\u30e9\u30a4\u30b6\uff27\uff30\uff2d\uff27",
+   "Riza GPMG"
+  ],
+  "6004": [
+   "\u30ea\u30c3\u30b7\u30e5\uff2d\uff2d\uff27",
+   "Rish MMG"
+  ],
+  "6014": [
+   "\u30ed\u30a4\u30b9\uff2c\uff2d\uff27",
+   "Royce LMG"
+  ],
+  "6024": [
+   "\u30b0\u30e9\u30d3\u30c6\u30a3\u30b7\u30a7\u30eb",
+   "Gravity Shell"
+  ],
+  "6038": [
+   "\u30d5\u30a9\u30c8\u30f3\u30b7\u30a7\u30eb",
+   "Photon Shell"
+  ],
+  "6048": [
+   "\u30d5\u30a9\u30c8\u30f3\u30b7\u30fc\u30eb\u30c9",
+   "Photon Shield"
+  ],
+  "605c": [
+   "\u30d7\u30e9\u30ba\u30de\u30b7\u30fc\u30eb\u30c9",
+   "Plasma Shield"
+  ],
+  "6070": [
+   "\u30e1\u30bf\u30eb\u30b7\u30fc\u30eb\u30c9",
+   "Metal Shield"
+  ],
+  "6090": [
+   "\u30a4\u30f3\u30b4\u30c3\u30c8",
+   "Ingot"
+  ],
+  "609c": [
+   "\u5b8c\u5168\u56de\u5fa9\u7d20\u5b50",
+   "Full Restore"
+  ],
+  "60ac": [
+   "\u8907\u5408\u4fee\u7406\u88c5\u7f6e",
+   "Dual Repair"
+  ],
+  "60bc": [
+   "\u30b9\u30c8\u30c3\u30af\u30dc\u30e0",
+   "Stock Bomb"
+  ],
+  "60cc": [
+   "\uff25\uff2e\u30b3\u30f3\u30c6\u30ca",
+   "EN Canister"
+  ],
+  "60dc": [
+   "\uff25\uff2e\u30bf\u30f3\u30af",
+   "EN Tank"
+  ],
+  "60e8": [
+   "\uff25\uff2e\u30dc\u30c8\u30eb",
+   "EN Bottle"
+  ],
+  "60f4": [
+   "\u30ae\u30a2\u30ea\u30d0\u30a4\u30d6",
+   "Gear Revive"
+  ],
+  "6104": [
+   "\u30ae\u30a2\u30ea\u30da\u30a2",
+   "Repair"
+  ],
+  "6110": [
+   "\u30ae\u30a2\u30a8\u30a4\u30c9",
+   "Gear Aid"
+  ],
+  "611c": [
+   "\u30b5\u30a4\u30af\u30ed\u30f3\u30a2\u30fc\u30e0",
+   "Cyclone Arm"
+  ],
+  "6130": [
+   "\u30de\u30b0\u30ca\u30a2\u30ad\u30b7\u30aa\u30f3",
+   "Magna Axion"
+  ],
+  "6144": [
+   "\u30b9\u30fc\u30d1\u30fc\u30ce\u30d0\uff21\uff2d",
+   "Supernova AM"
+  ],
+  "6158": [
+   "\u83f1\u5c71\u5de5\u696d\u8155\u4e59\u5f0f",
+   "Hishi Arm II"
+  ],
+  "6168": [
+   "\u30cf\u30a4\u30c8\u30eb\u30af\u30a2\u30fc\u30e0",
+   "Torque Arm"
+  ],
+  "617c": [
+   "\u30a2\u30f3\u30c7\u30a3\uff21\uff32\uff2d\uff17",
+   "Andy ARM7"
+  ],
+  "6190": [
+   "\u30d1\u30ef\u30fc\u30a2\u30fc\u30e0",
+   "Power Arm"
+  ],
+  "61a0": [
+   "\u30ce\u30fc\u30de\u30eb\u30a2\u30fc\u30e0",
+   "Basic Arm"
+  ],
+  "61b0": [
+   "\u30bd\u30cb\u30c3\u30af\u30ec\u30c3\u30b0",
+   "Sonic Leg"
+  ],
+  "61c0": [
+   "\u30de\u30b0\u30ca\u30bf\u30ad\u30aa\u30f3",
+   "Magna Tachyon"
+  ],
+  "61d0": [
+   "\u30b9\u30fc\u30d1\u30fc\u30ce\u30d0\uff2c\uff2d",
+   "Supernova LM"
+  ],
+  "61e4": [
+   "\u5927\u5185\u91cd\u5de5\u811a\u5f10\u5f0f",
+   "Ouchi Leg II"
+  ],
+  "61f4": [
+   "\u30c0\u30c3\u30b7\u30e5\u30c8\u30eb\u30af\u03b2",
+   "Dash Torque B"
+  ],
+  "6208": [
+   "\u30a2\u30f3\u30c7\u30a3\uff2c\uff25\uff27\uff17",
+   "Andy LEG7"
+  ],
+  "621c": [
+   "\u30d1\u30ef\u30fc\u30ec\u30c3\u30b0",
+   "Power Leg"
+  ],
+  "622c": [
+   "\u30ce\u30fc\u30de\u30eb\u30ec\u30c3\u30b0",
+   "Basic Leg"
+  ],
+  "623c": [
+   "\uff27\uff0d\uff18\uff10",
+   "G-80"
+  ],
+  "6248": [
+   "\u30c9\u30e9\u30b4\u30f3\u30c8\u30a5\u30fc\u30b9",
+   "Dragon Tooth"
+  ],
+  "625c": [
+   "\u30b9\u30ab\u30eb\u30a6\u30a9\u30fc\u30ea\u30a2",
+   "Skull Warrior"
+  ],
+  "6270": [
+   "\u30d6\u30e9\u30c3\u30af\u30aa\u30fc\u30ac",
+   "Black Ogre"
+  ],
+  "6280": [
+   "\u30d6\u30eb\u30fc\u30aa\u30fc\u30ac",
+   "Blue Ogre"
+  ],
+  "6290": [
+   "\u30ec\u30c3\u30c9\u30aa\u30fc\u30ac",
+   "Red Ogre"
+  ],
+  "62a0": [
+   "\u30c7\u30f3\u30b8\u30e3\u30fc\u30b3\u30f3\u30b0",
+   "Danger Kong"
+  ],
+  "62b4": [
+   "\u30de\u30c3\u30c9\u30b3\u30f3\u30b0",
+   "Mad Kong"
+  ],
+  "62c4": [
+   "\u30ad\u30f3\u30b0\u30b4\u30d6\u30ea\u30f3",
+   "King Goblin"
+  ],
+  "62d4": [
+   "\u30db\u30d6\u30b4\u30d6\u30ea\u30f3",
+   "Hobgoblin"
+  ],
+  "62e4": [
+   "\u30b4\u30d6\u30ea\u30f3",
+   "Goblin"
+  ],
+  "62f0": [
+   "\u7a81\u8cab\u4f5c\u696d\u30ae\u30a2",
+   "Rush Rig"
+  ],
+  "6300": [
+   "\u5efa\u7bc9\u4f5c\u696d\u30ae\u30a2",
+   "Builder"
+  ],
+  "6310": [
+   "\u4f5c\u696d\u30ae\u30a2",
+   "Work Rig"
+  ],
+  "631c": [
+   "\u30e9\u30fc\u30b8\u30d9\u30a2\u30fc",
+   "Large Bear"
+  ],
+  "632c": [
+   "\u30df\u30c9\u30eb\u30d9\u30a2\u30fc",
+   "Mid Bear"
+  ],
+  "633c": [
+   "\u30ea\u30c8\u30eb\u30d9\u30a2\u30fc",
+   "Little Bear"
+  ],
+  "634c": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u8ecd\u66f9",
+   "Elixir Sgt."
+  ],
+  "635c": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u5175",
+   "Elixir Troop"
+  ],
+  "636c": [
+   "\u30c0\u30cf\u30fc\u89aa\u885b\u968a\u6a5f",
+   "Dahar Guard"
+  ],
+  "637c": [
+   "\u30db\u30fc\u30df\u30f3\u30b0\u5c0f\u968a\u6a5f",
+   "Homing Squad"
+  ],
+  "6390": [
+   "\u30ec\u30fc\u30b6\u30fc\u5c0f\u968a\u6a5f",
+   "Laser Squad"
+  ],
+  "63a0": [
+   "\u30de\u30fc\u30ba\u30b5\u30fc\u30d9\u30a4\u30e4",
+   "Mars Surveyor"
+  ],
+  "63b4": [
+   "\u30b2\u30b2\u30f3\u5c02\u7528\u6a5f",
+   "Gegen"
+  ],
+  "63c4": [
+   "\u30c7\u30a3\u30a2\u30fb\u30b6\u30a6\u30a8\u30eb",
+   "Dire Zauel"
+  ],
+  "63d8": [
+   "\u30b6\u30a6\u30a8\u30eb",
+   "Zauel"
+  ],
+  "63e4": [
+   "\u30d0\u30f3\u30ea\u30fc\u30bf",
+   "Banlita"
+  ],
+  "63f0": [
+   "\u6708\u5149\u5c06\u8ecd",
+   "Gekko"
+  ],
+  "63fc": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb",
+   "Elixir"
+  ],
+  "6408": [
+   "\u30a6\u30a9\u30fc\u30e9\u30b9",
+   "Walrus"
+  ],
+  "6414": [
+   "\u30a8\u30c3\u30b8\u9ed2",
+   "Edge B"
+  ],
+  "6420": [
+   "\u30b7\u30af\u30ed\u30fc\u30da\u9ed2",
+   "Cycrope B"
+  ],
+  "6430": [
+   "\u30cf\u30fc\u30d4\u30fc\u9ed2",
+   "Harpy B"
+  ],
+  "643c": [
+   "\u30d6\u30ec\u30a4\u30d6\u9ed2",
+   "Brave B"
+  ],
+  "6448": [
+   "\u30b7\u30af\u30ed\u30fc\u30da",
+   "Cycrope"
+  ],
+  "6454": [
+   "\u30cf\u30fc\u30d4\u30fc",
+   "Harpy"
+  ],
+  "6460": [
+   "\u30d6\u30ec\u30a4\u30d6",
+   "Brave"
+  ],
+  "646c": [
+   "\u30b3\u30ed\u30b7\u30a2\u30e0",
+   "Colosseum"
+  ],
+  "6478": [
+   "\u30aa\u30fc\u30d7\u30cb\u30f3\u30b0\u30c7\u30e2",
+   "Opening Demo"
+  ],
+  "648c": [
+   "\u7814\u7a76\u6240\u683c\u7d0d\u5eab",
+   "Lab Hangar"
+  ],
+  "649c": [
+   "\u30f4\u30a1\u30eb\u30bf\u30fc\u306e\u5bdd\u5ba4",
+   "Walter's Room"
+  ],
+  "64b0": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u30b3\u30af\u30fc\u30f3\uff14",
+   "Elixir Cocoon 4"
+  ],
+  "64c8": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u30b3\u30af\u30fc\u30f3\uff13",
+   "Elixir Cocoon 3"
+  ],
+  "64e0": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u30b3\u30af\u30fc\u30f3\uff12",
+   "Elixir Cocoon 2"
+  ],
+  "64f8": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u30b3\u30af\u30fc\u30f3\uff11",
+   "Elixir Cocoon 1"
+  ],
+  "6510": [
+   "\u30e9\u30b9\u30c6\u30a3\u30fc\u30bf\u30a6\u30f3\u6771",
+   "East Rusty Town"
+  ],
+  "6524": [
+   "\u30e9\u30b9\u30c6\u30a3\u30fc\u30bf\u30a6\u30f3\u4e2d\u592e",
+   "Central Rusty"
+  ],
+  "653c": [
+   "\u30e9\u30b9\u30c6\u30a3\u30fc\u30bf\u30a6\u30f3\u897f",
+   "West Rusty Town"
+  ],
+  "6550": [
+   "\u30c7\u30d6\u30ea\u30bf\u30a6\u30f3\u6771",
+   "East Debris"
+  ],
+  "6560": [
+   "\u30c7\u30d6\u30ea\u30bf\u30a6\u30f3\u4e2d\u592e",
+   "Central Debris"
+  ],
+  "6574": [
+   "\u30c7\u30d6\u30ea\u30bf\u30a6\u30f3\u897f",
+   "West Debris"
+  ],
+  "6584": [
+   "\u30b8\u30e3\u30f3\u30b0\u30eb\u6771",
+   "East Jungle"
+  ],
+  "6594": [
+   "\u30b8\u30e3\u30f3\u30b0\u30eb\u897f",
+   "West Jungle"
+  ],
+  "65a4": [
+   "\u53f3\u8237\u30ea\u30d5\u30ec\u30af\u30bf\u30fc",
+   "Starboard Mirror"
+  ],
+  "65b8": [
+   "\u30a8\u30f3\u30b8\u30f3\u5854\u306e\u901a\u8def",
+   "Tower Hall"
+  ],
+  "65cc": [
+   "\u30a8\u30f3\u30b8\u30f3\u5854\u306e\u6d5c\u8fba\u6771",
+   "East Tower Beach"
+  ],
+  "65e0": [
+   "\u30a8\u30f3\u30b8\u30f3\u5854",
+   "Engine Twr"
+  ],
+  "65ec": [
+   "\u30a8\u30f3\u30b8\u30f3\u5854\u306e\u6d5c\u8fba\u897f",
+   "West Tower Beach"
+  ],
+  "6600": [
+   "\u30c6\u30d9\u30af\u5c71\u306e\u6d1e\u7a9f\u5165\u53e3",
+   "Tebek Cave Entry"
+  ],
+  "6614": [
+   "\u30c6\u30d9\u30af\u5c71\u306e\u6d1e\u7a9f\u6df1\u90e8",
+   "Tebek Cave Depths"
+  ],
+  "6628": [
+   "\u30c6\u30d9\u30af\u5c71\u306e\u6d1e\u7a9f\u51fa\u53e3",
+   "Tebek Cave Exit"
+  ],
+  "663c": [
+   "\u30ac\u30a4\u30ea\u30fc\u30bf\u30eb\u30fc\u30e0",
+   "Guylita Room"
+  ],
+  "6650": [
+   "\u30b3\u30f3\u30d4\u30e5\u30fc\u30bf\u30fc\u30eb\u30fc\u30e0\u901a\u8def",
+   "Computer Room Hall"
+  ],
+  "666c": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u306e\u683c\u7d0d\u5eab",
+   "Colossus Hangar"
+  ],
+  "6680": [
+   "\u589c\u843d\u5b87\u5b99\u8239\u524d",
+   "Crash Site"
+  ],
+  "6690": [
+   "\u8857\u5916\u308c\u6771",
+   "East End"
+  ],
+  "669c": [
+   "\u8857\u5916\u308c\u4e2d\u592e",
+   "Outskirts"
+  ],
+  "66a8": [
+   "\u8857\u5916\u308c\u897f",
+   "West End"
+  ],
+  "66b4": [
+   "\u30f4\u30a1\u30eb\u30bf\u30fc\u7814\u7a76\u6240",
+   "Walter's Lab"
+  ],
+  "66c8": [
+   "\u30f4\u30a1\u30eb\u30bf\u30fc\u30d7\u30e9\u30f3\u30c8",
+   "Walter's Plant"
+  ],
+  "66dc": [
+   "\u30f4\u30a1\u30eb\u30bf\u30fc\u7814\u7a76\u6240\u5165\u53e3",
+   "Walter's Lab Gate"
+  ],
+  "66f4": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u30bf\u30a6\u30f3\u6771",
+   "East Colossus"
+  ],
+  "6708": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u30bf\u30a6\u30f3\u4e2d\u592e",
+   "Central Colossus"
+  ],
+  "6720": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u30bf\u30a6\u30f3\u897f",
+   "West Colossus"
+  ],
+  "6734": [
+   "\u7802\u6f20\u4e2d\u592e",
+   "Mid Dune"
+  ],
+  "6740": [
+   "\u30c6\u30d9\u30af\u9ad8\u539f\u6771",
+   "E. Tebek"
+  ],
+  "6750": [
+   "\u30c6\u30d9\u30af\u9ad8\u539f\u897f",
+   "W. Tebek"
+  ],
+  "6a08": [
+   "\uff33\u30a8\u30ea\u30ad\u30b7\u30eb",
+   "S Elixir"
+  ],
+  "6a18": [
+   "\uff33\u706b\u661f\u8ecd\u90e8\u968a",
+   "S Martians"
+  ],
+  "6a28": [
+   "\uff33\u30b9\u30ab\u30eb\u90e8\u968a",
+   "S Skull"
+  ],
+  "6a38": [
+   "\uff21\u706b\u661f\u8ecd\u90e8\u968a",
+   "A Martians"
+  ],
+  "6a48": [
+   "\uff21\u30b9\u30ab\u30eb\u90e8\u968a",
+   "A Skull"
+  ],
+  "6a58": [
+   "\uff22\u30e9\u30f3\u30af\u90e8\u968a",
+   "B Squad"
+  ],
+  "6a68": [
+   "\uff23\u30e9\u30f3\u30af\u90e8\u968a",
+   "C Squad"
+  ],
+  "6a78": [
+   "\uff24\u30d9\u30a2\u30b3\u30f3\u30b0",
+   "D Bear Kong"
+  ],
+  "6a88": [
+   "\uff24\u4f5c\u696d\u30ae\u30a2\u968a",
+   "D Work Rigs"
+  ],
+  "6a98": [
+   "\uff24\u30e9\u30f3\u30af\u90e8\u968a",
+   "D Squad"
+  ],
+  "6aa8": [
+   "\uff25\u30e9\u30f3\u30af\u90e8\u968a",
+   "E Squad"
+  ],
+  "6ab8": [
+   "\u5b9f\u9a13\u90e8\u968a",
+   "Testers"
+  ],
+  "6ac4": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb",
+   "Elixir"
+  ],
+  "6ad0": [
+   "\u30e1\u30ab\u30c0\u30cf\u30fc\u968a",
+   "Mecha Dahar"
+  ],
+  "6ae0": [
+   "\u30c0\u30cf\u30fc\u89aa\u885b\u968a",
+   "Dahar Guard"
+  ],
+  "6af0": [
+   "\u30db\u30fc\u30df\u30f3\u30b0\u5c0f\u968a",
+   "Homing Squad"
+  ],
+  "6b00": [
+   "\u30ec\u30fc\u30b6\u30fc\u5c0f\u968a",
+   "Laser Squad"
+  ],
+  "6b10": [
+   "\u30d0\u30f3\u30ea\u30fc\u30bf",
+   "Banlita"
+  ],
+  "6b1c": [
+   "\u30e9\u30b9\u30c6\u30a3\u30bf\u30a6\u30f3",
+   "Rusty Town"
+  ],
+  "6b2c": [
+   "\u30c7\u30d6\u30ea\u30bf\u30a6\u30f3",
+   "Debris Town"
+  ],
+  "6b3c": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u30bf\u30a6\u30f3",
+   "Colossus Town"
+  ],
+  "6b50": [
+   "\uff27\u30fc\uff18\uff12",
+   "G-82"
+  ],
+  "6b5c": [
+   "\uff27\u30fc\uff18\uff11",
+   "G-81"
+  ],
+  "6b68": [
+   "\uff27\u30fc\uff18\uff10",
+   "G-80"
+  ],
+  "6b74": [
+   "\u6708\u5149\u5c06\u8ecd",
+   "Gekko"
+  ],
+  "6b80": [
+   "\u30c7\u30a3\u30a2\u30fb\u30b6\u30a6\u30a8\u30eb",
+   "Dire Zauel"
+  ],
+  "6b94": [
+   "\u30b6\u30a6\u30a8\u30eb",
+   "Zauel"
+  ],
+  "6ba0": [
+   "\u30b2\u30b2\u30f3\u5c02\u7528\u6a5f",
+   "Gegen"
+  ],
+  "6bb0": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u8ecd\u66f9",
+   "Elixir Sgt."
+  ],
+  "6bc0": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u5175",
+   "Elixir Troop"
+  ],
+  "6bd0": [
+   "\u30c0\u30cf\u30fc\u89aa\u885b\u968a\u6a5f",
+   "Dahar Guard"
+  ],
+  "6be0": [
+   "\u30c9\u30e9\u30b4\u30f3\u30c8\u30a5\u30fc\u30b9",
+   "Dragon Tooth"
+  ],
+  "6bf4": [
+   "\u30db\u30fc\u30df\u30f3\u30b0\u5c0f\u968a\u6a5f",
+   "Homing Squad"
+  ],
+  "6c08": [
+   "\u30ec\u30fc\u30b6\u30fc\u5c0f\u968a\u6a5f",
+   "Laser Squad"
+  ],
+  "6c18": [
+   "\u30b9\u30ab\u30eb\u30a6\u30a9\u30fc\u30ea\u30a2",
+   "Skull Warrior"
+  ],
+  "6c2c": [
+   "\u30de\u30fc\u30ba\u30b5\u30fc\u30d9\u30a4\u30e4",
+   "Mars Surveyor"
+  ],
+  "6c40": [
+   "\u30d6\u30e9\u30c3\u30af\u30aa\u30fc\u30ac",
+   "Black Ogre"
+  ],
+  "6c50": [
+   "\u30d6\u30eb\u30fc\u30aa\u30fc\u30ac",
+   "Blue Ogre"
+  ],
+  "6c60": [
+   "\u30c7\u30f3\u30b8\u30e3\u30fc\u30b3\u30f3\u30b0",
+   "Danger Kong"
+  ],
+  "6c74": [
+   "\u30ec\u30c3\u30c9\u30aa\u30fc\u30ac",
+   "Red Ogre"
+  ],
+  "6c84": [
+   "\u30de\u30c3\u30c9\u30b3\u30f3\u30b0",
+   "Mad Kong"
+  ],
+  "6c94": [
+   "\u30e9\u30fc\u30b8\u30d9\u30a2",
+   "Big Bear"
+  ],
+  "6ca0": [
+   "\u30ad\u30f3\u30b0\u30b4\u30d6\u30ea\u30f3",
+   "King Goblin"
+  ],
+  "6cb0": [
+   "\u7a81\u8cab\u4f5c\u696d\u30ae\u30a2",
+   "Rush Rig"
+  ],
+  "6cc0": [
+   "\u30db\u30d6\u30b4\u30d6\u30ea\u30f3",
+   "Hobgoblin"
+  ],
+  "6cd0": [
+   "\u30df\u30c9\u30eb\u30d9\u30a2",
+   "Mid Bear"
+  ],
+  "6cdc": [
+   "\u5efa\u7bc9\u4f5c\u696d\u30ae\u30a2",
+   "Builder"
+  ],
+  "6cec": [
+   "\u30b4\u30d6\u30ea\u30f3",
+   "Goblin"
+  ],
+  "6cf8": [
+   "\u30ea\u30c8\u30eb\u30d9\u30a2",
+   "Cub Bear"
+  ],
+  "6d04": [
+   "\u4f5c\u696d\u30ae\u30a2",
+   "Work Rig"
+  ],
+  "5088": [
+   "\u8996\u70b9\u5909\u66f4",
+   "Camera"
+  ],
+  "50a0": [
+   "\u5473\u65b9\u306e\u30d2\u30c3\u30c8",
+   "Ally Hits"
+  ],
+  "50ac": [
+   "\u3042\u308a",
+   "On"
+  ],
+  "50b4": [
+   "\u306a\u3057",
+   "Off"
+  ],
+  "50bc": [
+   "\u30b5\u30a6\u30f3\u30c9",
+   "Sound"
+  ],
+  "50c4": [
+   "\u30b9\u30c6\u30ec\u30aa",
+   "Stereo"
+  ],
+  "50cc": [
+   "\u30e2\u30ce\u30e9\u30eb",
+   "Mono"
+  ],
+  "50e0": [
+   "\u30aa\u30d7\u30b7\u30e7\u30f3\u30e1\u30cb\u30e5\u30fc",
+   "Options"
+  ],
+  "5118": [
+   "\u3000\u30b9\u30c6\u30fc\u30bf\u30b9",
+   "Status"
+  ],
+  "5128": [
+   "\u30ec\u30d9\u30eb",
+   "Level"
+  ],
+  "513c": [
+   "\u30e1\u30c3\u30af",
+   "Mec"
+  ],
+  "5144": [
+   "\u7d4c\u9a13\u5024",
+   "EXP"
+  ],
+  "5164": [
+   "\u3000\u30b9\u30ad\u30eb\u30ea\u30b9\u30c8",
+   "Skills"
+  ],
+  "5174": [
+   "\u30ec\u30d9\u30eb",
+   "Level"
+  ],
+  "51b0": [
+   "\u30d1\u30fc\u30c4\u30b9\u30c6\u30fc\u30bf\u30b9",
+   "Part Stats"
+  ],
+  "51c6": [
+   "\u5168\u3000\u9ad8",
+   "Height"
+  ],
+  "51cc": [
+   "\u91cd\u3000\u91cf",
+   "Mass"
+  ],
+  "51d4": [
+   "\u30ec\u30d9\u30eb",
+   "Level"
+  ],
+  "51e4": [
+   "\u6700\u9ad8\u51fa\u529b",
+   "Power"
+  ],
+  "51f8": [
+   "\u653b\u6483\u529b",
+   "ATK"
+  ],
+  "51fe": [
+   "\u79fb\u52d5\u529b",
+   "Speed"
+  ],
+  "5208": [
+   "\u4f55\u3082\u88c5\u5099\u3057\u306a\u3044\u3000",
+   "Unequip"
+  ],
+  "52e4": [
+   "\u30b7\u30fc\u30eb\u30c9\u88c5\u5099",
+   "Shield"
+  ],
+  "52f4": [
+   "\u624b\u6b66\u5668\u88c5\u5099",
+   "Hand"
+  ],
+  "5300": [
+   "\u4e3b\u6b66\u5668\u88c5\u5099",
+   "Main"
+  ],
+  "b2538": [
+   "\u5e97\u54e1",
+   "NPC"
+  ],
+  "b2540": [
+   "\u30d0\u30cb\u30fc",
+   "Bunny"
+  ],
+  "b2548": [
+   "\u30b4\u30e1\u30b9",
+   "Gomez"
+  ],
+  "b2554": [
+   "\u706b\u661f\u5175",
+   "Mars"
+  ],
+  "b255c": [
+   "\u30b2\u30b2\u30f3",
+   "Gegen"
+  ],
+  "b2564": [
+   "\u30b1\u30f3",
+   "Ken"
+  ],
+  "b2580": [
+   "\u30b9\u30ab\u30eb",
+   "Skull"
+  ],
+  "b2588": [
+   "\u30b3\u30f3\u30b0",
+   "Kong"
+  ],
+  "b2590": [
+   "\u6b66\u5668",
+   "Gun"
+  ],
+  "b2598": [
+   "\u30a8\u30c3\u30b8",
+   "Edge"
+  ],
+  "b25a0": [
+   "\u6c37\u539f\u6771",
+   "Ice E"
+  ],
+  "b25a8": [
+   "\u6c37\u539f\u897f",
+   "Ice W"
+  ],
+  "b25b0": [
+   "\u7802\u6f20\u6771",
+   "Dry E"
+  ],
+  "b25b8": [
+   "\u7802\u6f20\u897f",
+   "Dry W"
+  ],
+  "b2690": [
+   "\u7121\u3057",
+   "Off"
+  ],
+  "b2698": [
+   "\u30b9\u30ab\u30eb",
+   "Skull"
+  ],
+  "b26a0": [
+   "\u30b3\u30f3\u30b0",
+   "Kong"
+  ],
+  "4fb0": [
+   "\uff25\uff2e\u30b3\u30f3\u30c6\u30ca",
+   "EN Can"
+  ],
+  "4fc0": [
+   "\uff0d\uff0d\uff0d\uff0d\uff0d\uff0d",
+   "------"
+  ],
+  "4fd4": [
+   "\uff25\uff2e\u30bf\u30f3\u30af\u3000",
+   "EN Tank"
+  ],
+  "4fe4": [
+   "\uff0d\uff0d\uff0d\uff0d\uff0d\uff0d",
+   "------"
+  ],
+  "4ff8": [
+   "\uff25\uff2e\u30dc\u30c8\u30eb\u3000",
+   "EN Bottle"
+  ],
+  "5008": [
+   "\u30a4\u30f3\u30b4\u30c3\u30c8\u3000",
+   "Ingot"
+  ],
+  "501c": [
+   "\u30ae\u30a2\u30ea\u30d0\u30a4\u30d6",
+   "Gear Revive"
+  ],
+  "502c": [
+   "\u5b8c\u5168\u56de\u5fa9\u7d20\u5b50",
+   "Full Heal"
+  ],
+  "5040": [
+   "\u30ae\u30a2\u30ea\u30da\u30a2\u3000",
+   "Repair"
+  ],
+  "5050": [
+   "\u8907\u5408\u4fee\u7406\u88c5\u7f6e",
+   "Dual Repair"
+  ],
+  "5064": [
+   "\u30ae\u30a2\u30a8\u30a4\u30c9\u3000",
+   "Gear Aid"
+  ],
+  "5074": [
+   "\u30b9\u30c8\u30c3\u30af\u30dc\u30e0",
+   "Stock Bomb"
+  ],
+  "b2530": [
+   "\u4e00\u822c\u4eba",
+   "Local"
+  ],
+  "5190": [
+   "\u7d4c\u9a13\u5024",
+   "EXP"
+  ],
+  "515c": [
+   "\u52d5",
+   "M"
+  ]
+ },
+ "EXEDAT/SHOP.BIN": {
+  "184": [
+   "\u30b4\u30d6\u30ea\u30f3\u30ca\u30a4\u30c8",
+   "Goblin Knight"
+  ],
+  "194": [
+   "\u9678\u6226\u30b3\u30f3\u30b0",
+   "Land Kong"
+  ],
+  "1a0": [
+   "\u30ab\u30b9\u30bf\u30e0\u30d9\u30a2\u30fc",
+   "Custom Bear"
+  ],
+  "1b0": [
+   "\u4f5c\u696d\u30ae\u30a2\u6539",
+   "Rig Mk2"
+  ],
+  "1bc": [
+   "\uff27\uff0d\uff19\uff11",
+   "G-91"
+  ],
+  "1c8": [
+   "\u6708\u5149\u5c06\u8ecd\u30c6\u30b9\u30c8",
+   "Test Gekko"
+  ],
+  "1d8": [
+   "\u30b2\u30b2\u30f3\u30a4\u30df\u30c6\u30fc\u30c8",
+   "Fake Gegen"
+  ],
+  "1ec": [
+   "\u91cf\u7523\u578b\u30d0\u30f3\u30ea\u30fc\u30bf",
+   "Banlita MP"
+  ],
+  "200": [
+   "\u30b6\u30a6\u30a7\u30eb",
+   "Zauel"
+  ],
+  "20c": [
+   "\u30aa\u30fc\u30ac\u30ad\u30e3\u30ce\u30f3",
+   "Ogre Cannon"
+  ],
+  "21c": [
+   "\u30b9\u30ab\u30eb\u30de\u30cb\u30a2",
+   "Skull Mania"
+  ],
+  "22c": [
+   "\u30b8\u30e7\u30cb\u30fc",
+   "Jonny"
+  ],
+  "238": [
+   "\u30e9\u30a4\u30c7\u30f3",
+   "Raiden"
+  ],
+  "244": [
+   "\u30b9\u30ab\u30ea\u30fc",
+   "Scully"
+  ],
+  "250": [
+   "\u30b1\u30f3",
+   "Ken"
+  ],
+  "858": [
+   "\u30df\u30b5\u30a4\u30eb\u30de\u30b9\u30bf\u30fc",
+   "Missile Master"
+  ],
+  "86c": [
+   "\uff27\uff0d\uff18\uff10\u7279\u5225\u9650\u5b9a\u4ed5\u69d8",
+   "Limited G-80"
+  ],
+  "a8": [
+   "\u3084\u3081\u308b",
+   "Leave"
+  ],
+  "b0": [
+   "\u8cfc\u3000\u5165",
+   "Buy"
+  ],
+  "b6": [
+   "\u58f2\u3000\u5374",
+   "Sell"
+  ],
+  "c0": [
+   "\u30b7\u30fc\u30eb\u30c9",
+   "Shield"
+  ],
+  "c8": [
+   "\u30a2\u30a4\u30c6\u30e0",
+   "Items"
+  ],
+  "d4": [
+   "\u4e3b\u6b66\u5668",
+   "Main"
+  ],
+  "da": [
+   "\u624b\u6b66\u5668",
+   "Hand"
+  ],
+  "e4": [
+   "\u6240\u6301\u91d1",
+   "Cash"
+  ],
+  "f8": [
+   "\u30b1\u30e2\u30fc\u535a\u58eb",
+   "Dr. Kemoo"
+  ],
+  "102": [
+   "\u3084\u3081\u308b",
+   "Leave"
+  ],
+  "10c": [
+   "\u30e9\u30a4\u30c7\u30f3",
+   "Raiden"
+  ],
+  "114": [
+   "\u30b9\u30ab\u30ea\u30fc",
+   "Scully"
+  ],
+  "120": [
+   "\u3000\u30b1\u30f3",
+   "Ken"
+  ],
+  "126": [
+   "\u30b8\u30e7\u30cb\u30fc",
+   "Jonny"
+  ],
+  "150": [
+   "\u30d0\u30c8\u30eb\u3059\u308b",
+   "Fight"
+  ],
+  "15a": [
+   "\u3084\u3081\u308b",
+   "Pass"
+  ],
+  "164": [
+   "\u6240\u6301\u91d1",
+   "Cash"
+  ]
+ },
+ "EXEDAT/GAME.BIN": {
+  "274": [
+   "\u30aa\u30fc\u30ac\u30ca\u30a4\u30c8",
+   "Ogre Knight"
+  ],
+  "284": [
+   "\u30b3\u30f3\u30b0\u30a2\u30bf\u30c3\u30ab\u30fc",
+   "Kong Attacker"
+  ],
+  "298": [
+   "\u30c7\u30b9\u30fb\u30b4\u30d6\u30ea\u30f3",
+   "Death Goblin"
+  ],
+  "2a8": [
+   "\u30a2\u30fc\u30de\u30fc\u30d9\u30a2\u30fc",
+   "Armor Bear"
+  ],
+  "2b8": [
+   "\u71b1\u8840\u4f5c\u696d\u30ae\u30a2",
+   "Hot Work Rig"
+  ],
+  "2c8": [
+   "\uff27\uff0d\uff18\uff10",
+   "G-80"
+  ],
+  "2d4": [
+   "\u30a2\u30fc\u30b9\u30b5\u30fc\u30d9\u30a4\u30e4",
+   "Earth Surveyor"
+  ],
+  "2e8": [
+   "\u30aa\u30fc\u30ac\u30ad\u30e3\u30ce\u30f3",
+   "Ogre Cannon"
+  ],
+  "2f8": [
+   "\u30b9\u30ab\u30eb\u30de\u30cb\u30a2",
+   "Skull Mania"
+  ],
+  "308": [
+   "\u683c\u95d8\u5c02\u7528\u30b3\u30f3\u30b0",
+   "Melee Kong"
+  ],
+  "318": [
+   "\u30d8\u30eb\u30fb\u30b4\u30d6\u30ea\u30f3",
+   "Hell Goblin"
+  ],
+  "328": [
+   "\u30df\u30b5\u30a4\u30eb\u30de\u30b9\u30bf\u30fc",
+   "Missile Master"
+  ]
+ },
+ "EXEDAT/COLOSS.BIN": {
+  "8c": [
+   "\u6708\u5149\u5c06\u8ecd\u3000\u3000\u3000\u3000",
+   "General Gekko"
+  ],
+  "a0": [
+   "\u30a8\u30ea\u30ad\u30b7\u30eb\u5175\u3000\u3000",
+   "Elixir Trooper"
+  ],
+  "b4": [
+   "\u30c7\u30a3\u30a2\u30fb\u30b6\u30a6\u30a8\u30eb",
+   "Dire Zauel"
+  ],
+  "c8": [
+   "\u30b6\u30a6\u30a8\u30eb\u3000\u3000\u3000\u3000",
+   "Zauel"
+  ],
+  "dc": [
+   "\u30b2\u30b2\u30f3\u5c02\u7528\u6a5f\u3000\u3000",
+   "Gegen"
+  ],
+  "f0": [
+   "\u30de\u30fc\u30ba\u30b5\u30fc\u30d9\u30a4\u30e4",
+   "Mars Surveyor"
+  ],
+  "104": [
+   "\u30d0\u30f3\u30ea\u30fc\u30bf\u3000\u3000\u3000",
+   "Banlita"
+  ],
+  "118": [
+   "\u30b9\u30ab\u30eb\u3000\u3000\u3000\u3000\u3000",
+   "Skull"
+  ],
+  "12c": [
+   "\u30ec\u30c3\u30c9\u30aa\u30fc\u30ac\u3000\u3000",
+   "Red Ogre"
+  ],
+  "140": [
+   "\u30b3\u30f3\u30b0\u3000\u3000\u3000\u3000\u3000",
+   "Kong"
+  ],
+  "154": [
+   "\u30b4\u30d6\u30ea\u30f3\u3000\u3000\u3000\u3000",
+   "Goblin"
+  ],
+  "168": [
+   "\u4f5c\u696d\u30ae\u30a2\u3000\u3000\u3000\u3000",
+   "Work Gear"
+  ],
+  "17c": [
+   "\u30ea\u30c8\u30eb\u30d9\u30a2\u30fc\u3000\u3000",
+   "Little Bear"
+  ],
+  "190": [
+   "\uff27\uff0d\uff18\uff10\u3000\u3000\u3000\u3000",
+   "G-80"
+  ],
+  "1a4": [
+   "\u30a8\u30c3\u30b8\u9ed2\u3000\u3000\u3000\u3000",
+   "Black Edge"
+  ],
+  "1b8": [
+   "\u30b7\u30af\u30ed\u30fc\u30da\u9ed2\u3000\u3000",
+   "Black Cycrope"
+  ],
+  "1cc": [
+   "\u30cf\u30fc\u30d4\u30fc\u9ed2\u3000\u3000\u3000",
+   "Black Harpy"
+  ],
+  "1e0": [
+   "\u30d6\u30ec\u30a4\u30d6\u9ed2\u3000\u3000\u3000",
+   "Black Brave"
+  ],
+  "1f4": [
+   "\u30a8\u30c3\u30b8\u3000\u3000\u3000\u3000\u3000",
+   "Edge"
+  ],
+  "208": [
+   "\u30b7\u30af\u30ed\u30fc\u30da\u3000\u3000\u3000",
+   "Cycrope"
+  ],
+  "21c": [
+   "\u30cf\u30fc\u30d4\u30fc\u3000\u3000\u3000\u3000",
+   "Harpy"
+  ],
+  "230": [
+   "\u30d6\u30ec\u30a4\u30d6\u3000\u3000\u3000\u3000",
+   "Brave"
+  ],
+  "244": [
+   "\u3000\u3000\u3000\u3000\u6708\u5149\u5c06\u8ecd",
+   "General Gekko"
+  ],
+  "258": [
+   "\u3000\u3000\u30a8\u30ea\u30ad\u30b7\u30eb\u5175",
+   "Elixir Trooper"
+  ],
+  "26c": [
+   "\u3000\u3000\u3000\u3000\u30b6\u30a6\u30a8\u30eb",
+   "Zauel"
+  ],
+  "280": [
+   "\u3000\u3000\u30b2\u30b2\u30f3\u5c02\u7528\u6a5f",
+   "Gegen"
+  ],
+  "294": [
+   "\u3000\u3000\u3000\u30d0\u30f3\u30ea\u30fc\u30bf",
+   "Banlita"
+  ],
+  "2a8": [
+   "\u3000\u3000\u3000\u3000\u3000\u30b9\u30ab\u30eb",
+   "Skull"
+  ],
+  "2bc": [
+   "\u3000\u3000\u30ec\u30c3\u30c9\u30aa\u30fc\u30ac",
+   "Red Ogre"
+  ],
+  "2d0": [
+   "\u3000\u3000\u3000\u3000\u3000\u30b3\u30f3\u30b0",
+   "Kong"
+  ],
+  "2e4": [
+   "\u3000\u3000\u3000\u3000\u30b4\u30d6\u30ea\u30f3",
+   "Goblin"
+  ],
+  "2f8": [
+   "\u3000\u3000\u3000\u3000\u4f5c\u696d\u30ae\u30a2",
+   "Work Gear"
+  ],
+  "30c": [
+   "\u3000\u3000\u30ea\u30c8\u30eb\u30d9\u30a2\u30fc",
+   "Little Bear"
+  ],
+  "320": [
+   "\u3000\u3000\u3000\u3000\uff27\uff0d\uff18\uff10",
+   "G-80"
+  ],
+  "334": [
+   "\u3000\u3000\u3000\u3000\u30a8\u30c3\u30b8\u9ed2",
+   "Black Edge"
+  ],
+  "348": [
+   "\u3000\u3000\u30b7\u30af\u30ed\u30fc\u30da\u9ed2",
+   "Black Cycrope"
+  ],
+  "35c": [
+   "\u3000\u3000\u3000\u30cf\u30fc\u30d4\u30fc\u9ed2",
+   "Black Harpy"
+  ],
+  "370": [
+   "\u3000\u3000\u3000\u30d6\u30ec\u30a4\u30d6\u9ed2",
+   "Black Brave"
+  ],
+  "384": [
+   "\u3000\u3000\u3000\u3000\u3000\u30a8\u30c3\u30b8",
+   "Edge"
+  ],
+  "398": [
+   "\u3000\u3000\u3000\u30b7\u30af\u30ed\u30fc\u30da",
+   "Cycrope"
+  ],
+  "3ac": [
+   "\u3000\u3000\u3000\u3000\u30cf\u30fc\u30d4\u30fc",
+   "Harpy"
+  ],
+  "3c0": [
+   "\u3000\u3000\u3000\u3000\u30d6\u30ec\u30a4\u30d6",
+   "Brave"
+  ],
+  "4": [
+   "\u30a8\u30f3\u30c8\u30ea\u30fc\u6e08\u307f",
+   "Entered"
+  ],
+  "14": [
+   "\u30e9\u30a6\u30f3\u30c9",
+   "Round"
+  ],
+  "50": [
+   "\u3000\u30bf\u30a4\u30c8\u30eb\u306b\u623b\u308b",
+   "Back to title"
+  ]
+ },
+ "EXEDAT/MENU.BIN": {
+  "a4": [
+   "\u30b9\u30c6\u30ec\u30aa",
+   "Stereo"
+  ],
+  "ac": [
+   "\u30e2\u30ce\u30e9\u30eb",
+   "Mono"
+  ],
+  "b4": [
+   "\u5473\u65b9\u306e\u30d2\u30c3\u30c8",
+   "Ally Hits"
+  ],
+  "c4": [
+   "\u30aa\u30d7\u30b7\u30e7\u30f3\u30e1\u30cb\u30e5\uff0d",
+   "Options"
+  ],
+  "d6": [
+   "\u30b5\u30a6\u30f3\u30c9",
+   "Sound"
+  ],
+  "e8": [
+   "\u3042\u308a",
+   "On"
+  ],
+  "ec": [
+   "\u306a\u3057",
+   "Off"
+  ],
+  "f0": [
+   "\u8996\u70b9\u5909\u66f4",
+   "Camera"
+  ],
+  "fc": [
+   "\u30b1\u30f3",
+   "Ken"
+  ],
+  "100": [
+   "\u30b9\u30ab\u30ea\uff0d",
+   "Scully"
+  ],
+  "108": [
+   "\u30e9\u30a4\u30c7\u30f3",
+   "Raiden"
+  ],
+  "110": [
+   "\u30b8\u30e7\u30cb\uff0d",
+   "Jonny"
+  ]
+ },
+ "EXEDAT/MAP.BIN": {
+  "4": [
+   "\u30c7\u30d6\u30ea\u30bf\u30a6\u30f3",
+   "Debris Town"
+  ],
+  "10": [
+   "\u30e9\u30b9\u30c6\u30a3\uff0d\u30bf\u30a6\u30f3",
+   "Rusty Town"
+  ],
+  "24": [
+   "\u30b8\u30e3\u30f3\u30b0\u30eb",
+   "Jungle"
+  ],
+  "2e": [
+   "\u6c37\u539f",
+   "Ice"
+  ],
+  "34": [
+   "\u30c6\u30d9\u30af\u5c71\u306e\u6d1e\u7a9f",
+   "Tebek Cave"
+  ],
+  "42": [
+   "\u30a8\u30f3\u30b8\u30f3\u5854\u306e\u6d5c\u8fba",
+   "Tower Beach"
+  ],
+  "54": [
+   "\u8857\u5916\u308c",
+   "Fringe"
+  ],
+  "5a": [
+   "\u589c\u843d\u5b87\u5b99\u8239",
+   "Wreck"
+  ],
+  "68": [
+   "\u30b3\u30ed\u30c3\u30b5\u30b9\u30bf\u30a6\u30f3",
+   "Colossus Town"
+  ],
+  "78": [
+   "\u30f4\u30a1\u30eb\u30bf\uff0d\u7814\u7a76\u6240",
+   "Walter Lab"
+  ],
+  "8c": [
+   "\u30c6\u30d9\u30af\u9ad8\u539f",
+   "Tebek High"
+  ],
+  "96": [
+   "\u7802\u6f20",
+   "Des."
+  ],
+  "200": [
+   "\u30b9\u30ed\u30c3\u30c8\uff11",
+   "Slot 1"
+  ],
+  "20c": [
+   "\u30b9\u30ed\u30c3\u30c8\uff12",
+   "Slot 2"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "MSGDAT/MSG_03.DAT:3:6400": {
+  "en": "A sturdy shutter seals the way.",
+  "sha256": "548c31396d92bd88717fde0fac18fd4e9a1c348abd7143c1befd3af437ad77f8"
+ },
+ "MSGDAT/MSG_03.DAT:3:6610": {
+  "en": "Heh heh heh!~Now even I get it!",
+  "sha256": "51fc9de982f20e8f6099f15e0ee287a6ad23cfcd8ba29f6070bf613e8b0c8f1c"
+ },
+ "MSGDAT/MSG_03.DAT:3:6611": {
+  "en": "Damn that Emperor!~He sent me here to wake the Elixir! That was his plan all along!",
+  "sha256": "4cd7b3bbfbffa4ee418b2264c66118bfb3d5ca234c9ff28c05899f2ca6c9c9a4"
+ },
+ "MSGDAT/MSG_03.DAT:3:6612": {
+  "en": "Heh! What a filthy trick!~So I'm expendable!~Nyehehehe!",
+  "sha256": "02d144d6ce532b8ad3965dc68d5f382ff666d56647c950477a609f8a2500b9bf"
+ },
+ "MSGDAT/MSG_03.DAT:3:6613": {
+  "en": "If those are my orders, fine!~I'm a soldier!",
+  "sha256": "e7c20aa4f323759d4e904ae7d72ce741ceb31fba79e9314c2ca9b64ea1e59a0f"
+ },
+ "MSGDAT/MSG_03.DAT:3:6614": {
+  "en": "But I won't rest till I drag you all to hell with me!",
+  "sha256": "1a78f6c71a312e4788fc8d392a35ab57ca8bf28223214f21b76778a613e293ad"
+ },
+ "MSGDAT/MSG_03.DAT:3:6615": {
+  "en": "Dieeee!",
+  "sha256": "48fac904ba8c533b99af1c53954a02b6a98b1bed3a1332958c10a7dcda6ef0ee"
+ },
+ "MSGDAT/MSG_03.DAT:3:6800": {
+  "en": "Back for more?~I won't rest till I drag you all to hell with me!~Dieeee!",
+  "sha256": "3c88effc9936534cca5bf6bd45ceb1d5b39dd02fd477bc4bb8d1ba27047d0b0b"
+ },
+ "MSGDAT/MSG_03.DAT:3:6900": {
+  "en": "W-whoa!",
+  "sha256": "c28bf8faf7c7c172be2f8e56afedc7821b30e6c4e34cf41b569dbf6ce0de1305"
+ },
+ "MSGDAT/MSG_03.DAT:3:6901": {
+  "en": "M-my seat belt's stuck!",
+  "sha256": "a0601a19fab471d4190c0aec1c0d4e58e2b17aee0e2a42ea3d9770d6aae06cb9"
+ },
+ "MSGDAT/MSG_03.DAT:3:6902": {
+  "en": "DAHAAAAA!",
+  "sha256": "aadc78bc6cb9e15418317aa29352f5913c6311fc8fdd55dac9445ada226ef109"
+ },
+ "MSGDAT/MSG_03.DAT:3:7100": {
+  "en": "You found an old diary.~\"??/?? A year since I boarded the Colossus.~Elixir repairs are going well. The war isn't. I must hurry.\"~\"??/?? Admiral Gomez and Dr. Kemoo both treat me like dirt.~Those fools have no idea what the Elixir is worth.~I rewrote the program in secret.\"~\"??/?? The module's gone. Those idiots took it.\"~\"??/?? I can't make sense of that thing we dug up with the Elixir.\"~\"??/?? The Colossus fell. So many dead. Dead dead dead.~I'm alive. I have to finish it.\"~\"??/?? It's watching me. I'm scared.\"~\"??/?? The Elixir is finally complete.~With the mind modules, I can wipe out both Mars and Luna in a week.~But I don't have long to live. What a... pity...~\"??/?? somethings watching me help me its~The diary ends here.",
+  "sha256": "534f5d1ea7dd5c81383ed9610d3261c4363f55b279c0e19f07eac7bba596051e"
+ }
+}

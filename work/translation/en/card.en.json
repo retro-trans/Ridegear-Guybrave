@@ -1,0 +1,246 @@
+{
+  "MSGDAT/CARDMSG.DAT:0:100": {
+    "en": "Please insert a memory card.",
+    "sha256": "ed184275be5a9ee6ff5b2e1107c4f0bfa0ce9095cd58791437a898cd4556b5b6"
+  },
+  "MSGDAT/CARDMSG.DAT:0:101": {
+    "en": "Insert a card in slot 1.",
+    "sha256": "8fdce05e66d00a0a015c56637bd314e63eeba972d2f0a812d6d1602f33d2f884"
+  },
+  "MSGDAT/CARDMSG.DAT:0:102": {
+    "en": "Insert a card in slot 2.",
+    "sha256": "1ab91d4adba557bdb7fde7b1195bdf86e86c78875a856f53b7a23cb7e0e83c48"
+  },
+  "MSGDAT/CARDMSG.DAT:0:106": {
+    "en": "This card is not formatted.\nNo save data to load.",
+    "sha256": "b97f1885ccab0e6f8b0f2cf87028bcbb817151fdc9fc83fbaef1839f1509a5e7"
+  },
+  "MSGDAT/CARDMSG.DAT:0:107": {
+    "en": "This card is not formatted.\nCannot save.",
+    "sha256": "99fa763c8982476ffda6d68608d1c70f27f7b40bb2f41e1aa51d0eef90410659"
+  },
+  "MSGDAT/CARDMSG.DAT:0:108": {
+    "en": "Card error.\nCannot load.",
+    "sha256": "2b29915a8d0d74c626b6c4f8dbf697d3c671b14ddb82dbaa978d68a2fa5fb723"
+  },
+  "MSGDAT/CARDMSG.DAT:0:109": {
+    "en": "Card error.\nCannot save.",
+    "sha256": "2ae277403c895878de6ee5ea4557428e131e7890f3a31bce0b37228c88302f44"
+  },
+  "MSGDAT/CARDMSG.DAT:0:110": {
+    "en": "No Guybrave save found.\nCannot load data.",
+    "sha256": "43fc7532f3717058ff439624e405a2b16d4f838204c0e4fe1cba39b75949c47f"
+  },
+  "MSGDAT/CARDMSG.DAT:0:111": {
+    "en": "Cannot create a Guybrave\nsave file. Saving failed.",
+    "sha256": "15e8b847546001e526d3546b1adf2e93b0e189af35462eea5be7f147fd169b33"
+  },
+  "MSGDAT/CARDMSG.DAT:0:112": {
+    "en": "Save data is corrupt.\nCannot load data.",
+    "sha256": "7efbb11fc22bf2b4dcb2b979ec04bf4a32547f296adb617b61db748c0ccaafeb"
+  },
+  "MSGDAT/CARDMSG.DAT:0:113": {
+    "en": "Card error.\nCannot load.",
+    "sha256": "b03e0ceac41cd0efee997d6b15458607482cf78160db0cbc825451d866b5cc74"
+  },
+  "MSGDAT/CARDMSG.DAT:0:114": {
+    "en": "Card error.\nCannot save.",
+    "sha256": "a4fe1a6667535d56e089dfbcd4d34acc4b7f2ae5d43e6576f735f00a81c39287"
+  },
+  "MSGDAT/CARDMSG.DAT:0:115": {
+    "en": "Cannot save. You need\none free block.",
+    "sha256": "3dda16dd8596721747db599206af3e78563508354c4ab684dac7f54c45a72cb7"
+  },
+  "MSGDAT/CARDMSG.DAT:0:116": {
+    "en": "Loading slot 1.\nLeave card in.",
+    "sha256": "2dfc92ef0c4eccf802fb36f6d1e0e7ec9ebbfa4be41b105f863900b3c81f1250"
+  },
+  "MSGDAT/CARDMSG.DAT:0:117": {
+    "en": "Saving slot 1.\nLeave card in.",
+    "sha256": "c5c33b2392553abe25038c6d3614fea318dc13ca50a5af026ca0b9593b151afe"
+  },
+  "MSGDAT/CARDMSG.DAT:0:118": {
+    "en": "Loading slot 2.\nLeave card in.",
+    "sha256": "4592d81479177746c5d0cad3a564b8d4238c00c17d536c459e86d329d6e2ddae"
+  },
+  "MSGDAT/CARDMSG.DAT:0:119": {
+    "en": "Saving slot 2.\nLeave card in.",
+    "sha256": "865dedb280705b89c79c3729e955482b227828faa5195eb9f571872436f7c6dc"
+  },
+  "MSGDAT/CARDMSG.DAT:0:120": {
+    "en": "Loading data.\nLeave card in.",
+    "sha256": "0dc5823cf107cf3855eb69b0a6ed756dc8d537ec6027abc5da71be9d8768f8b4"
+  },
+  "MSGDAT/CARDMSG.DAT:0:121": {
+    "en": "Cannot load the\nGuybrave file.",
+    "sha256": "9a6bd0f629111fc06bbc3ce18bb69e86a624cfe18b2dee9cdc03cefbb8435689"
+  },
+  "MSGDAT/CARDMSG.DAT:0:122": {
+    "en": "Slot 1 loaded.",
+    "sha256": "ca6503c15ca8b687e445a55a657c52b2c5cb14f38411e422ba085cad1de74f0d"
+  },
+  "MSGDAT/CARDMSG.DAT:0:123": {
+    "en": "Slot 2 loaded.",
+    "sha256": "da48b83831cebe217c3d73c7b99fd04d28b29fdc0556c27470f0e3dabfb0e781"
+  },
+  "MSGDAT/CARDMSG.DAT:0:124": {
+    "en": "You cannot save without\na memory card.",
+    "sha256": "2a84a85b8a452b3bf663960750daecccc0c119462a3c2b7c5152e54071935410"
+  },
+  "MSGDAT/CARDMSG.DAT:0:125": {
+    "en": "Overwrite the existing save?",
+    "sha256": "a4d6157a9e7a58ef5caa1b4e50b5bd899da57661c970636ab5175c74de3bde00"
+  },
+  "MSGDAT/CARDMSG.DAT:0:126": {
+    "en": "Slot 1 is not formatted.\nFormat the card now?",
+    "sha256": "90720a0ff658479b825b8cf7babb363ba9cba7bb420c3bd13476aa3ddca5a801"
+  },
+  "MSGDAT/CARDMSG.DAT:0:127": {
+    "en": "Slot 2 is not formatted.\nFormat the card now?",
+    "sha256": "c63d54695717818a62ec0fdc835b1e56b808b2c77c7dcf7eadcb56f71df69674"
+  },
+  "MSGDAT/CARDMSG.DAT:0:128": {
+    "en": "Slot 1 saved.",
+    "sha256": "27eca2d49d0c4b85f3f1e63d9f4780ef3fe3675708f96e8fc721ba8ec295f073"
+  },
+  "MSGDAT/CARDMSG.DAT:0:129": {
+    "en": "Slot 2 saved.",
+    "sha256": "9952911f8d167d5bb05e650c26341d6c8c7aa7ec083601bf017dbdbb5b2b7de7"
+  },
+  "MSGDAT/CARDMSG.DAT:0:130": {
+    "en": "Slot 1 formatted.\nSaving now.",
+    "sha256": "116650fe2888417b661b5cda40d564b453cbcadd08f0f1fa9bae1e5c2c563de5"
+  },
+  "MSGDAT/CARDMSG.DAT:0:131": {
+    "en": "Slot 2 formatted.\nSaving now.",
+    "sha256": "c99ae9ee16f4a8f9ccad4042bf86ace3388b9c78fa51ca7bb36f9b6fd5e0142c"
+  },
+  "MSGDAT/CARDMSG.DAT:0:132": {
+    "en": "Save to card?",
+    "sha256": "7d50474862f3df574503e96dc04d9b21021a6bf735f2a1072045e6c3146d4ecc"
+  },
+  "MSGDAT/CARDMSG.DAT:0:133": {
+    "en": "Which card should I save to?",
+    "sha256": "be0d67f177bfa7cfa39d49144efa4240e6c334ea07a4db1f2654e19b51ba76de"
+  },
+  "MSGDAT/CARDMSG.DAT:0:134": {
+    "en": "Checking card.\nLeave card in.",
+    "sha256": "e08d10ecba12e71978eff31f300120e895513ec452b82eaac02e4031709a691c"
+  },
+  "MSGDAT/CARDMSG.DAT:0:135": {
+    "en": "Save to slot 1?",
+    "sha256": "c8580514f4e72d244b22f8d9c1e293e120ded1cdbefbc8d7a3d35c5d684b5ead"
+  },
+  "MSGDAT/CARDMSG.DAT:0:136": {
+    "en": "Save to slot 2?",
+    "sha256": "baea92d7043179d5234e1a7f8394546a6c26f20db762bf271699e94a1fd75530"
+  },
+  "MSGDAT/CARDMSG.DAT:0:137": {
+    "en": "Checking slot 1\nLeave card in.",
+    "sha256": "b4421819e859250713d0e687eb860d16a90f804b914d0dbf2faf6768e460ee2b"
+  },
+  "MSGDAT/CARDMSG.DAT:0:138": {
+    "en": "Checking slot 2\nLeave card in.",
+    "sha256": "73d971cddada8e22afc55fa9aa76cb20a7a67d50557d6b64c83570ac96f44249"
+  },
+  "MSGDAT/CARDMSG.DAT:0:139": {
+    "en": "Formatting slot 1.\nDo not remove the card.",
+    "sha256": "e4173608e3131a5c7b6b88f41c6e950e8ee513054ec9a58326ffe8597cd4449c"
+  },
+  "MSGDAT/CARDMSG.DAT:0:140": {
+    "en": "Formatting slot 2.\nDo not remove the card.",
+    "sha256": "7b60b2b8f69fb04a44091e51d78c19152589d0210d97dc7eeec0946cd2d85ec2"
+  },
+  "MSGDAT/CARDMSG.DAT:0:141": {
+    "en": "Card error.\nCannot format.",
+    "sha256": "818321b7a52e3283deeb7604d78bc577c7a3606ee2047d3a51c5e2481e77a3bf"
+  },
+  "MSGDAT/CARDMSG.DAT:0:142": {
+    "en": "This card is already\nformatted.",
+    "sha256": "e804a71ce2c53f630e0413024687ac959026c1f215785df0673aaf0b8dcd577e"
+  },
+  "MSGDAT/CARDMSG.DAT:0:145": {
+    "en": "Wrong save data version.",
+    "sha256": "94f7bcae5700ab221be34d7678561be08f34af40c547fda980d345a5921fc88d"
+  },
+  "MSGDAT/CARDMSG.DAT:0:146": {
+    "en": "1 player / One memory card",
+    "sha256": "3dc438a87030858e755adfe74534c02f91e3b4f2cca29cba760a8b9ed36ce4a3"
+  },
+  "MSGDAT/CARDMSG.DAT:0:147": {
+    "en": "2 players / One memory card",
+    "sha256": "7228ad2b4073d95abaafd340e253ac3a31b23de6ac01c79530d7d0da50caa167"
+  },
+  "MSGDAT/CARDMSG.DAT:0:148": {
+    "en": "2 players / Two memory cards",
+    "sha256": "224d5654dac9d79dcc14c9da6ef988a6bdaff0cc4eba688aeb6be668fff445cc"
+  },
+  "MSGDAT/CARDMSG.DAT:0:149": {
+    "en": "1 player\nLoad slot 1",
+    "sha256": "3bb5af42fc3590146794adfd81e92ac0c640f55d1c0ebcdd8c8417e482c95f95"
+  },
+  "MSGDAT/CARDMSG.DAT:0:150": {
+    "en": "1 player\nLoad slot 2",
+    "sha256": "fda237012c129c5e8650317d2cf1c9ff016b6e387198e0fb5582b1ee3b4d87d2"
+  },
+  "MSGDAT/CARDMSG.DAT:0:151": {
+    "en": "2 players\nLoad slot 1",
+    "sha256": "917031ee72dab6877416bbfb356c27bde651e4859d4fdfcce408362b3c29205b"
+  },
+  "MSGDAT/CARDMSG.DAT:0:152": {
+    "en": "2 players\nLoad slot 2",
+    "sha256": "e22e54763d2bfa475006a6a7e00221efe5600f1c9a906e2d4447009046abb8fa"
+  },
+  "MSGDAT/CARDMSG.DAT:0:153": {
+    "en": "2 players\nLoad both slots",
+    "sha256": "debed24d7777df50caf1a2dfab6d4181ce9e8871fde0ecfba177108f6fe25bf3"
+  },
+  "MSGDAT/CARDMSG.DAT:0:154": {
+    "en": "Checking card.\nLeave card in.",
+    "sha256": "408ae16ac1b07923c76c853da5b09dd306d7f7a7a09d713edfb67d862bb0317b"
+  },
+  "MSGDAT/CARDMSG.DAT:0:155": {
+    "en": "Slot 1 loaded.",
+    "sha256": "1a1c519fb56cb5441188a49bac57426604e3a9041e598584b356a82b8afe3654"
+  },
+  "MSGDAT/CARDMSG.DAT:0:156": {
+    "en": "Slot 1 saved.",
+    "sha256": "c7b48ba9fdcb4f62b4eccdc1ced687d34a3beb6c4fd6412ef2e969a07c8889d4"
+  },
+  "MSGDAT/CARDMSG.DAT:0:157": {
+    "en": "Starting without loading\nsave data.",
+    "sha256": "7300a84940ffe6a03da1843d592b21e50cbbc8c533e133fe722775576f744301"
+  },
+  "MSGDAT/CARDMSG.DAT:0:158": {
+    "en": "Colosseum\nLoad slot 1",
+    "sha256": "cf5a09439c5bd9eb9f51f80457abb6fba60cdbfd753931433baf61d865adc5ea"
+  },
+  "MSGDAT/CARDMSG.DAT:0:159": {
+    "en": "Colosseum\nLoad slot 2",
+    "sha256": "31d5f9c70eec35c48becae4dc6e8f649242e3b0046d1c38ba6a5b78a75961052"
+  },
+  "MSGDAT/CARDMSG.DAT:0:160": {
+    "en": "Overwrite the\nexisting save\nin slot 1?",
+    "sha256": "bbe4486c0c59173e56b4d74e96eaf9802d1f7f9be8a18bf22ba1ceb1da50209b"
+  },
+  "MSGDAT/CARDMSG.DAT:0:161": {
+    "en": "Overwrite the\nexisting save\nin slot 2?",
+    "sha256": "677049ed54f37e2566ed3397e6d325f34db2fff4dacfebea3b2689a1c142f3f1"
+  },
+  "MSGDAT/CARDMSG.DAT:0:162": {
+    "en": "Saving is disabled in\nthe demo.",
+    "sha256": "b439e981f59b9858a2b803a6b24637f7991c9093d455af9dac92bb0e05260a31"
+  },
+  "MSGDAT/CARDMSG.DAT:0:163": {
+    "en": "Colosseum\nLoad both slots",
+    "sha256": "b10ed13bee18f4dbdf2c54cd8bbe6170b7d5b180704e7f2716d096caf08abcec"
+  },
+  "MSGDAT/CARDMSG.DAT:0:164": {
+    "en": "Player 1 starts\nwithout loading\ndata.",
+    "sha256": "fefdb9a8d6fe081ed817399fe5a32580511fe0174afd95e38da7f4c08d0d5f6e"
+  },
+  "MSGDAT/CARDMSG.DAT:0:165": {
+    "en": "Player 2 starts\nwithout loading\ndata.",
+    "sha256": "cac478d71f593dc9b58143d0d00aceee36d7c6b6583e7506e55dbc87a139e2b9"
+  }
+}

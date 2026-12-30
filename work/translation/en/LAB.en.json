@@ -1,0 +1,58 @@
+{
+ "SHPDAT/LAB.DAT:0:1300": {
+  "en": "This is Kemoo Lab.",
+  "sha256": "11f154b80e2d883d23e976e757908c51c7a89a3fa0d1f68c2531e7458736b858"
+ },
+ "SHPDAT/LAB.DAT:0:1301": {
+  "en": "Meeting|Hangar|Leave",
+  "sha256": "4aa26639dc464b419fdcd9c0b7b7bc9dba12b587b20fc5c4b46c5e9bc7adcd9b"
+ },
+ "SHPDAT/LAB.DAT:0:1302": {
+  "en": "Give it your best!",
+  "sha256": "b58cb2df1adb890c255f644ae4f10ab4cf355037d9dedb3f7e5fff4f5d49435a"
+ },
+ "SHPDAT/LAB.DAT:0:1303": {
+  "en": "Who's going out?",
+  "sha256": "f75d98d4ad8eaa319ba7d95f806ed62226b8f31a2820514beb7aa7b5e315fef8"
+ },
+ "SHPDAT/LAB.DAT:0:1304": {
+  "en": "Who do you want to talk to?",
+  "sha256": "39b3de7994b1319a3b3fa1e4a75b3a3011e6ad29a73224d0adceb6c23236b373"
+ },
+ "SHPDAT/LAB.DAT:0:1350": {
+  "en": "Let's go look for Momo at the spaceship.~Let me go! No detours, I swear! Please?",
+  "sha256": "90ce2e8d5699632fc321b74154ac32bb46b92a3d5c976de618e65bd62a145edf"
+ },
+ "SHPDAT/LAB.DAT:0:1351": {
+  "en": "She'd be cute if she'd just cheer up a bit.~The spaceship's west of here, right?",
+  "sha256": "061fe2ed69f014aab949bbe91e7a672407d097b1e55c1d6f6dd4eeca162dc83e"
+ },
+ "SHPDAT/LAB.DAT:0:1352": {
+  "en": "My aim was true, but... My apologies, Scully.~I'll cook you a meal to make amends. Can you forgive me?",
+  "sha256": "5285b5854e2fc7f6754ad36ee35e8039f79415c9b548da2d4afa1255d1cc4f2d"
+ },
+ "SHPDAT/LAB.DAT:0:1353": {
+  "en": "Shall I wax Edge to a fine shine?~Or should I go find Momo as instructed?",
+  "sha256": "dfa089192ddf54a4751ee8af01e660ccaba505651a8f21c1c0c73f49dc585c8f"
+ },
+ "SHPDAT/LAB.DAT:0:1354": {
+  "en": "Ruffians may ambush you on the way to the ship.~Be prepared! Ho ho ho!",
+  "sha256": "1083a0d895441b260c8d1820238a91f82bbb90870244bc864d9be7257589f4ab"
+ },
+ "SHPDAT/LAB.DAT:0:200": {
+  "en": "Old man! What did you do to my Brave?!",
+  "sha256": "6fb0fa440df243175d6c409fddc633abbfadb447ff65d6c71f3ded86529fe3ce"
+ },
+ "SHPDAT/LAB.DAT:0:201": {
+  "en": "Nooo! I won't ride something that ugly!",
+  "sha256": "90a813029b26eefb516c39ee5d7e17d5d12d9ce7cb5dd6f974398fe84bfe4c9b"
+ },
+ "SHPDAT/LAB.DAT:0:202": {
+  "en": "I'll cherish this memento of the good doctor... once he passes.",
+  "sha256": "e7623ce21125ece59c55a40173cc06ba81de0cb38e3af217dcd05d563e79e23a"
+ },
+ "SHPDAT/LAB.DAT:0:203": {
+  "en": "M-my Edge! No! I refuse to go out like this!",
+  "sha256": "12678241d092f686367d7039ecc962b80ae416a9d5de961da43d560534bfb8d3"
+ }
+}

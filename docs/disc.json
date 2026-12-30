@@ -1,0 +1,1184 @@
+{
+ "hashes": {
+  "Ridegear Guybrave (Japan) (Track 1).bin": "f51281d02de7a6484676036971337b31ae25e064d0d3da9548811fd77b2f7a0e",
+  "Ridegear Guybrave (Japan) (Track 2).bin": "1d639339c8c83ef05a30a27774d00cf837422dd6be4c3c2b34340d7bc1aaab8a"
+ },
+ "files": {
+  "AXELA.STR": [
+   23,
+   2277376
+  ],
+  "BGMDAT/BGM01.XA": [
+   34983,
+   36282368
+  ],
+  "BGMDAT/BGM02.XA": [
+   52699,
+   33488896
+  ],
+  "BGMDAT/BGM03.XA": [
+   69051,
+   45400064
+  ],
+  "BGMDAT/BGM04.XA": [
+   91219,
+   35192832
+  ],
+  "BGMDAT/DRM01.XA": [
+   108403,
+   52854784
+  ],
+  "BGMDAT/DRM02.XA": [
+   134211,
+   35192832
+  ],
+  "BGMDAT/DRM03.XA": [
+   151395,
+   19709952
+  ],
+  "BGMDAT/DRM04.XA": [
+   161019,
+   19070976
+  ],
+  "BGMDAT/DRM05.XA": [
+   170331,
+   12746752
+  ],
+  "BGMDAT/DRM06.XA": [
+   176555,
+   8912896
+  ],
+  "BGMDAT/DRM07.XA": [
+   180907,
+   5242880
+  ],
+  "BGMDAT/DRM08.XA": [
+   183467,
+   2048000
+  ],
+  "BGMDAT/DRM09.XA": [
+   184467,
+   1949696
+  ],
+  "CARDDAT/BACK1.TIM": [
+   185420,
+   77344
+  ],
+  "CARDDAT/BACK2.TIM": [
+   185458,
+   77344
+  ],
+  "CARDDAT/BACK3.TIM": [
+   185496,
+   77344
+  ],
+  "CARDDAT/BACK4.TIM": [
+   185534,
+   77344
+  ],
+  "CARDDAT/CARDOBJ.DAT": [
+   185572,
+   27948
+  ],
+  "CARDDAT/ICON1.TIM": [
+   185586,
+   192
+  ],
+  "CARDDAT/ICON2.TIM": [
+   185587,
+   192
+  ],
+  "CARDDAT/ICON3.TIM": [
+   185588,
+   192
+  ],
+  "CARDDAT/MEMORY.TIM": [
+   185589,
+   77344
+  ],
+  "CHRDAT/BATTLE.DAT": [
+   185628,
+   11104
+  ],
+  "CHRDAT/END.DAT": [
+   185634,
+   20064
+  ],
+  "CHRDAT/LAST.DAT": [
+   185644,
+   8408
+  ],
+  "CHRDAT/PILOT.DAT": [
+   185649,
+   13084
+  ],
+  "CHRDAT/TOWN01.DAT": [
+   185656,
+   19252
+  ],
+  "CHRDAT/TOWN02.DAT": [
+   185666,
+   19252
+  ],
+  "CHRDAT/TOWN03.DAT": [
+   185676,
+   19252
+  ],
+  "DUMMY.DA": [
+   193311,
+   41752576
+  ],
+  "EXEDAT/CARD.BIN": [
+   185687,
+   12544
+  ],
+  "EXEDAT/COLOSS.BIN": [
+   185694,
+   25094
+  ],
+  "EXEDAT/D00.BIN": [
+   185707,
+   452
+  ],
+  "EXEDAT/D01.BIN": [
+   185708,
+   4444
+  ],
+  "EXEDAT/D03.BIN": [
+   185711,
+   3432
+  ],
+  "EXEDAT/D04.BIN": [
+   185713,
+   648
+  ],
+  "EXEDAT/D05.BIN": [
+   185714,
+   4512
+  ],
+  "EXEDAT/D06.BIN": [
+   185717,
+   5860
+  ],
+  "EXEDAT/D07.BIN": [
+   185720,
+   1700
+  ],
+  "EXEDAT/D08.BIN": [
+   185721,
+   4536
+  ],
+  "EXEDAT/D09.BIN": [
+   185724,
+   4584
+  ],
+  "EXEDAT/D10.BIN": [
+   185727,
+   564
+  ],
+  "EXEDAT/D11.BIN": [
+   185728,
+   4116
+  ],
+  "EXEDAT/D14.BIN": [
+   185731,
+   10968
+  ],
+  "EXEDAT/DEMO.BIN": [
+   185737,
+   78416
+  ],
+  "EXEDAT/END.BIN": [
+   185776,
+   22924
+  ],
+  "EXEDAT/GAME.BIN": [
+   185788,
+   75768
+  ],
+  "EXEDAT/MAP.BIN": [
+   185825,
+   26620
+  ],
+  "EXEDAT/MENU.BIN": [
+   185838,
+   59336
+  ],
+  "EXEDAT/OPEN.BIN": [
+   185867,
+   11088
+  ],
+  "EXEDAT/SHOP.BIN": [
+   185873,
+   74052
+  ],
+  "FACDAT/FACE00.DAT": [
+   185911,
+   35972
+  ],
+  "FACDAT/FACE01.DAT": [
+   185929,
+   40468
+  ],
+  "FACDAT/FACE02.DAT": [
+   185949,
+   37096
+  ],
+  "FACDAT/TOWN00.DAT": [
+   185968,
+   23608
+  ],
+  "FACDAT/TOWN01.DAT": [
+   185980,
+   23608
+  ],
+  "FACDAT/TOWN02.DAT": [
+   185992,
+   23608
+  ],
+  "FIXDAT/ASCII.TIM": [
+   186005,
+   9760
+  ],
+  "FIXDAT/ASCII2.TIM": [
+   186010,
+   9760
+  ],
+  "FIXDAT/ASCII3.TIM": [
+   186015,
+   9760
+  ],
+  "FIXDAT/AVIT.TIM": [
+   186020,
+   8512
+  ],
+  "FIXDAT/CAUTION.TIM": [
+   186025,
+   16448
+  ],
+  "FIXDAT/C_VS.TIM": [
+   186034,
+   2592
+  ],
+  "FIXDAT/EFFECT.DAT": [
+   186036,
+   33868
+  ],
+  "FIXDAT/END.TIM": [
+   186053,
+   153664
+  ],
+  "FIXDAT/EVE1.DAT": [
+   186129,
+   55408
+  ],
+  "FIXDAT/EVE2.DAT": [
+   186157,
+   55408
+  ],
+  "FIXDAT/MAPFIX.TIM": [
+   186185,
+   16928
+  ],
+  "FIXDAT/MTROBJ.DAT": [
+   186194,
+   22764
+  ],
+  "FIXDAT/ROBO1.DAT": [
+   186206,
+   51292
+  ],
+  "FIXDAT/ROBO2.DAT": [
+   186232,
+   51292
+  ],
+  "FIXDAT/ROBO3.DAT": [
+   186258,
+   51292
+  ],
+  "FIXDAT/ROBO4.DAT": [
+   186284,
+   34196
+  ],
+  "FIXDAT/STATUS.DAT": [
+   186301,
+   4332
+  ],
+  "FIXDAT/TITLE.TIM": [
+   186304,
+   307744
+  ],
+  "FIXDAT/TOPOBJ.DAT": [
+   186455,
+   10524
+  ],
+  "FIXDAT/VSMOJI.DAT": [
+   186461,
+   31964
+  ],
+  "FIXDAT/WINDOW.DAT": [
+   186477,
+   4108
+  ],
+  "FIXDAT/YOKOKU.DAT": [
+   186480,
+   115408
+  ],
+  "GB2OP.STR": [
+   1135,
+   37521408
+  ],
+  "GB_END.STR": [
+   19456,
+   31064064
+  ],
+  "GEARDATA/ENEMY/ENEMY00.DAT": [
+   186791,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY00.MDL": [
+   186808,
+   13208
+  ],
+  "GEARDATA/ENEMY/ENEMY00A.DAT": [
+   186815,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY00B.DAT": [
+   186832,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY01.DAT": [
+   186849,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY01.MDL": [
+   186866,
+   11864
+  ],
+  "GEARDATA/ENEMY/ENEMY01A.DAT": [
+   186872,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY01B.DAT": [
+   186889,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY02.DAT": [
+   186906,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY02.MDL": [
+   186923,
+   12212
+  ],
+  "GEARDATA/ENEMY/ENEMY02A.DAT": [
+   186929,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY02B.DAT": [
+   186946,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY03.DAT": [
+   186963,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY03.MDL": [
+   186980,
+   13524
+  ],
+  "GEARDATA/ENEMY/ENEMY03A.DAT": [
+   186987,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY03B.DAT": [
+   187004,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY04.DAT": [
+   187021,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY04.MDL": [
+   187038,
+   13768
+  ],
+  "GEARDATA/ENEMY/ENEMY04A.DAT": [
+   187045,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY04B.DAT": [
+   187062,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY05.DAT": [
+   187079,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY05.MDL": [
+   187096,
+   14096
+  ],
+  "GEARDATA/ENEMY/ENEMY05A.DAT": [
+   187103,
+   33320
+  ],
+  "GEARDATA/ENEMY/ENEMY05B.DAT": [
+   187120,
+   33320
+  ],
+  "GEARDATA/EVENT/CARRY.DAT": [
+   187138,
+   12840
+  ],
+  "GEARDATA/EVENT/CARRY.MDL": [
+   187145,
+   2896
+  ],
+  "GEARDATA/EVENT/EVENT00.DAT": [
+   187147,
+   33320
+  ],
+  "GEARDATA/EVENT/EVENT00.MDL": [
+   187164,
+   12228
+  ],
+  "GEARDATA/EVENT/EVENT01.DAT": [
+   187170,
+   33320
+  ],
+  "GEARDATA/EVENT/EVENT01.MDL": [
+   187187,
+   13040
+  ],
+  "GEARDATA/EVENT/SPORT00.DAT": [
+   187194,
+   33320
+  ],
+  "GEARDATA/EVENT/SPORT00.MDL": [
+   187211,
+   10768
+  ],
+  "GEARDATA/EVENT/SPORT00A.DAT": [
+   187217,
+   33320
+  ],
+  "GEARDATA/EVENT/SPORT00B.DAT": [
+   187234,
+   33320
+  ],
+  "GEARDATA/MOTION.DAT": [
+   186538,
+   302724
+  ],
+  "GEARDATA/M_GEAR/ENEMY06.DAT": [
+   187252,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY06.MDL": [
+   187269,
+   16700
+  ],
+  "GEARDATA/M_GEAR/ENEMY06A.DAT": [
+   187278,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY07.DAT": [
+   187295,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY07.MDL": [
+   187312,
+   14248
+  ],
+  "GEARDATA/M_GEAR/ENEMY08.DAT": [
+   187319,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY08.MDL": [
+   187336,
+   13588
+  ],
+  "GEARDATA/M_GEAR/ENEMY08A.DAT": [
+   187343,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY08B.DAT": [
+   187360,
+   33320
+  ],
+  "GEARDATA/M_GEAR/ENEMY08C.DAT": [
+   187377,
+   33320
+  ],
+  "GEARDATA/R_GEAR/GEAR00.DAT": [
+   187395,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR00.MDL": [
+   187428,
+   21608
+  ],
+  "GEARDATA/R_GEAR/GEAR00A.DAT": [
+   187439,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR01.DAT": [
+   187472,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR01.MDL": [
+   187505,
+   18116
+  ],
+  "GEARDATA/R_GEAR/GEAR01A.DAT": [
+   187514,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR02.DAT": [
+   187547,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR02.MDL": [
+   187580,
+   18564
+  ],
+  "GEARDATA/R_GEAR/GEAR02A.DAT": [
+   187590,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR03.DAT": [
+   187623,
+   66088
+  ],
+  "GEARDATA/R_GEAR/GEAR03.MDL": [
+   187656,
+   19768
+  ],
+  "GEARDATA/R_GEAR/GEAR03A.DAT": [
+   187666,
+   66088
+  ],
+  "GEARDATA/R_GEAR/MOON00.MDL": [
+   187699,
+   12812
+  ],
+  "GEARDATA/R_GEAR/MOON01.MDL": [
+   187706,
+   12712
+  ],
+  "GEARDATA/R_GEAR/MOON02.MDL": [
+   187713,
+   12744
+  ],
+  "GEARDATA/R_GEAR/MOON03.MDL": [
+   187720,
+   12728
+  ],
+  "GEARDATA/TARGET.DAT": [
+   186686,
+   9744
+  ],
+  "GEARDATA/V_GEAR/ENEMY09.DAT": [
+   187728,
+   33320
+  ],
+  "GEARDATA/V_GEAR/ENEMY09.MDL": [
+   187745,
+   12124
+  ],
+  "GEARDATA/V_GEAR/ENEMY09A.DAT": [
+   187751,
+   33320
+  ],
+  "GEARDATA/V_GEAR/LAST.DAT": [
+   187768,
+   66088
+  ],
+  "GEARDATA/V_GEAR/LAST.MDL": [
+   187801,
+   32900
+  ],
+  "GEARDATA/WEAPON.DAT": [
+   186691,
+   82808
+  ],
+  "GEARDATA/WEAPON.MDL": [
+   186732,
+   117632
+  ],
+  "MAPDAT/MAP.TIM": [
+   187819,
+   77344
+  ],
+  "MAPDAT/MAPOBJ.DAT": [
+   187857,
+   33740
+  ],
+  "MSGDAT/CARDMSG.DAT": [
+   187875,
+   4464
+  ],
+  "MSGDAT/MSG_00.DAT": [
+   187878,
+   13696
+  ],
+  "MSGDAT/MSG_01.DAT": [
+   187885,
+   16500
+  ],
+  "MSGDAT/MSG_02.DAT": [
+   187894,
+   33836
+  ],
+  "MSGDAT/MSG_03.DAT": [
+   187911,
+   15408
+  ],
+  "MSGDAT/MSG_04.DAT": [
+   187919,
+   14652
+  ],
+  "MSGDAT/MSG_05.DAT": [
+   187927,
+   17152
+  ],
+  "MSGDAT/MSG_06.DAT": [
+   187936,
+   15320
+  ],
+  "MSGDAT/MSG_07.DAT": [
+   187944,
+   14524
+  ],
+  "MSGDAT/MSG_08.DAT": [
+   187952,
+   15220
+  ],
+  "MSGDAT/MSG_09.DAT": [
+   187960,
+   16372
+  ],
+  "MSGDAT/MSG_10.DAT": [
+   187968,
+   13696
+  ],
+  "MSGDAT/MSG_11.DAT": [
+   187975,
+   16864
+  ],
+  "MSGDAT/MSG_12.DAT": [
+   187984,
+   19140
+  ],
+  "MSGDAT/MSG_13.DAT": [
+   187994,
+   22676
+  ],
+  "MSGDAT/MSG_14.DAT": [
+   188006,
+   19020
+  ],
+  "MSGDAT/MSG_DM.DAT": [
+   188016,
+   17316
+  ],
+  "MSGDAT/OUT_TYPE.DAT": [
+   188025,
+   1344
+  ],
+  "MSGDAT/PUSH.TIM": [
+   188026,
+   1088
+  ],
+  "MSGDAT/PUSH2.TIM": [
+   188027,
+   1088
+  ],
+  "MSGDAT/VS_MSG.DAT": [
+   188028,
+   1808
+  ],
+  "SEDAT/M18.VB": [
+   188030,
+   153264
+  ],
+  "SEDAT/M19.VB": [
+   188105,
+   109376
+  ],
+  "SEDAT/M20.VB": [
+   188159,
+   144496
+  ],
+  "SEDAT/M21.VB": [
+   188230,
+   107632
+  ],
+  "SEDAT/SE_BLK01.DAT": [
+   188283,
+   30188
+  ],
+  "SEDAT/SE_BLK03.VB": [
+   188298,
+   79376
+  ],
+  "SEDAT/SE_BLK05.DAT": [
+   188337,
+   38188
+  ],
+  "SEDAT/SE_BLK05.VB": [
+   188356,
+   107744
+  ],
+  "SEDAT/SE_BLK06.DAT": [
+   188409,
+   125660
+  ],
+  "SEDAT/VB_BLK01.DAT": [
+   188471,
+   199324
+  ],
+  "SEDAT/VB_BLK05.DAT": [
+   188569,
+   439500
+  ],
+  "SHPDAT/CL_MSG.DAT": [
+   188785,
+   1576
+  ],
+  "SHPDAT/COR1.DAT": [
+   188786,
+   55860
+  ],
+  "SHPDAT/COR2.DAT": [
+   188814,
+   57388
+  ],
+  "SHPDAT/COR3.DAT": [
+   188843,
+   57388
+  ],
+  "SHPDAT/HWE1.DAT": [
+   188872,
+   56688
+  ],
+  "SHPDAT/HWE2.DAT": [
+   188900,
+   56688
+  ],
+  "SHPDAT/HWE3.DAT": [
+   188928,
+   56688
+  ],
+  "SHPDAT/ITE1.DAT": [
+   188956,
+   56624
+  ],
+  "SHPDAT/ITE2.DAT": [
+   188984,
+   56624
+  ],
+  "SHPDAT/ITE3.DAT": [
+   189012,
+   56624
+  ],
+  "SHPDAT/LAB.DAT": [
+   189040,
+   56916
+  ],
+  "SHPDAT/MIN10.DAT": [
+   189068,
+   55860
+  ],
+  "SHPDAT/MIN11.DAT": [
+   189096,
+   55860
+  ],
+  "SHPDAT/MIN20.DAT": [
+   189124,
+   55860
+  ],
+  "SHPDAT/MIN21.DAT": [
+   189152,
+   55860
+  ],
+  "SHPDAT/MIN30.DAT": [
+   189180,
+   55860
+  ],
+  "SHPDAT/MIN31.DAT": [
+   189208,
+   55860
+  ],
+  "SHPDAT/MOT1.DAT": [
+   189236,
+   56732
+  ],
+  "SHPDAT/MOT2.DAT": [
+   189264,
+   56732
+  ],
+  "SHPDAT/MOT3.DAT": [
+   189292,
+   56732
+  ],
+  "SHPDAT/OIL1.DAT": [
+   189320,
+   56172
+  ],
+  "SHPDAT/SHI1.DAT": [
+   189348,
+   56596
+  ],
+  "SHPDAT/SHI2.DAT": [
+   189376,
+   56596
+  ],
+  "SHPDAT/SHI3.DAT": [
+   189404,
+   56596
+  ],
+  "SHPDAT/SWE1.DAT": [
+   189432,
+   56824
+  ],
+  "SHPDAT/SWE2.DAT": [
+   189460,
+   56824
+  ],
+  "SHPDAT/SWE3.DAT": [
+   189488,
+   56824
+  ],
+  "SLPS_009.05": [
+   34624,
+   731136
+  ],
+  "STGDAT/BG/KENBG1.TIM": [
+   189518,
+   77344
+  ],
+  "STGDAT/BG/KENBG4.TIM": [
+   189556,
+   58144
+  ],
+  "STGDAT/BG/S0BG.TIM": [
+   189585,
+   58144
+  ],
+  "STGDAT/BG/S0MIS.TIM": [
+   189614,
+   4160
+  ],
+  "STGDAT/BG/S102BG.TIM": [
+   189617,
+   58144
+  ],
+  "STGDAT/BG/S10BG.TIM": [
+   189646,
+   58144
+  ],
+  "STGDAT/BG/S112BG.TIM": [
+   189675,
+   58144
+  ],
+  "STGDAT/BG/S112SNO.TIM": [
+   189704,
+   4160
+  ],
+  "STGDAT/BG/S11BG.TIM": [
+   189707,
+   58144
+  ],
+  "STGDAT/BG/S12BG1.TIM": [
+   189736,
+   58144
+  ],
+  "STGDAT/BG/S152BG.TIM": [
+   189765,
+   58144
+  ],
+  "STGDAT/BG/S153BG.TIM": [
+   189794,
+   58144
+  ],
+  "STGDAT/BG/S1BG1.TIM": [
+   189823,
+   58144
+  ],
+  "STGDAT/BG/S1SAN.TIM": [
+   189852,
+   4160
+  ],
+  "STGDAT/BG/S4BG1.TIM": [
+   189855,
+   58144
+  ],
+  "STGDAT/BG/S4BG2.TIM": [
+   189884,
+   58144
+  ],
+  "STGDAT/BG/S4BG3.TIM": [
+   189913,
+   58144
+  ],
+  "STGDAT/BG/S71BG.TIM": [
+   189942,
+   58144
+  ],
+  "STGDAT/BG/S72BG.TIM": [
+   189971,
+   58144
+  ],
+  "STGDAT/BG/S73BG.TIM": [
+   190000,
+   58144
+  ],
+  "STGDAT/BG/S82BG.TIM": [
+   190029,
+   58144
+  ],
+  "STGDAT/BG/S8BG.TIM": [
+   190058,
+   58144
+  ],
+  "STGDAT/BG/T2BG.TIM": [
+   190087,
+   48544
+  ],
+  "STGDAT/BG/T3BG.TIM": [
+   190111,
+   51544
+  ],
+  "STGDAT/BG/TOWNB.TIM": [
+   190137,
+   48544
+  ],
+  "STGDAT/ETC/STAGE16.DAT": [
+   190162,
+   150568
+  ],
+  "STGDAT/ETC/STAGE17.DAT": [
+   190236,
+   175064
+  ],
+  "STGDAT/ETC/STGSPT16.DAT": [
+   190322,
+   82776
+  ],
+  "STGDAT/GAME1/STAGE01.DAT": [
+   190364,
+   76632
+  ],
+  "STGDAT/GAME1/STAGE1.DAT": [
+   190402,
+   67032
+  ],
+  "STGDAT/GAME1/STAGE12.DAT": [
+   190435,
+   67032
+  ],
+  "STGDAT/GAME1/STAGE31.DAT": [
+   190468,
+   158068
+  ],
+  "STGDAT/GAME1/STAGE32.DAT": [
+   190546,
+   190584
+  ],
+  "STGDAT/GAME1/STAGE33.DAT": [
+   190640,
+   158068
+  ],
+  "STGDAT/GAME1/STAGE34.DAT": [
+   190718,
+   197232
+  ],
+  "STGDAT/GAME1/STAGE4.DAT": [
+   190815,
+   46992
+  ],
+  "STGDAT/GAME1/STAGE5.DAT": [
+   190838,
+   154072
+  ],
+  "STGDAT/GAME1/STAGE61.DAT": [
+   190914,
+   158068
+  ],
+  "STGDAT/GAME1/STAGE62.DAT": [
+   190992,
+   169944
+  ],
+  "STGDAT/GAME1/STAGE63.DAT": [
+   191075,
+   197536
+  ],
+  "STGDAT/GAME1/STGSPT01.DAT": [
+   191172,
+   22924
+  ],
+  "STGDAT/GAME1/STGSPT11.DAT": [
+   191184,
+   47948
+  ],
+  "STGDAT/GAME1/STGSPT12.DAT": [
+   191208,
+   58700
+  ],
+  "STGDAT/GAME1/STGSPT33.DAT": [
+   191237,
+   6040
+  ],
+  "STGDAT/GAME1/STGSPT34.DAT": [
+   191240,
+   11460
+  ],
+  "STGDAT/GAME1/STG_SPT4.DAT": [
+   191246,
+   48728
+  ],
+  "STGDAT/GAME1/STG_SPT5.DAT": [
+   191270,
+   49560
+  ],
+  "STGDAT/GAME1/STG_SPT6.DAT": [
+   191295,
+   13372
+  ],
+  "STGDAT/GAME2/STAGE71.DAT": [
+   191303,
+   158708
+  ],
+  "STGDAT/GAME2/STAGE72.DAT": [
+   191381,
+   158336
+  ],
+  "STGDAT/GAME2/STAGE73.DAT": [
+   191459,
+   93336
+  ],
+  "STGDAT/GAME2/STAGE81.DAT": [
+   191505,
+   49936
+  ],
+  "STGDAT/GAME2/STAGE82.DAT": [
+   191530,
+   41800
+  ],
+  "STGDAT/GAME2/STAGE91.DAT": [
+   191551,
+   186812
+  ],
+  "STGDAT/GAME2/STAGE92.DAT": [
+   191643,
+   157184
+  ],
+  "STGDAT/GAME2/STAGEA1.DAT": [
+   191720,
+   164920
+  ],
+  "STGDAT/GAME2/STAGEA2.DAT": [
+   191801,
+   164440
+  ],
+  "STGDAT/GAME2/STAGEB1.DAT": [
+   191882,
+   90420
+  ],
+  "STGDAT/GAME2/STAGEB2.DAT": [
+   191927,
+   90420
+  ],
+  "STGDAT/GAME2/STAGEE1.DAT": [
+   191972,
+   141200
+  ],
+  "STGDAT/GAME2/STAGEE2.DAT": [
+   192041,
+   187352
+  ],
+  "STGDAT/GAME2/STAGEE3.DAT": [
+   192133,
+   187352
+  ],
+  "STGDAT/GAME2/STAGEE4.DAT": [
+   192225,
+   202740
+  ],
+  "STGDAT/GAME2/STGSPT81.DAT": [
+   192324,
+   102164
+  ],
+  "STGDAT/GAME2/STGSPT82.DAT": [
+   192374,
+   72464
+  ],
+  "STGDAT/GAME2/STGSPTB1.DAT": [
+   192410,
+   37808
+  ],
+  "STGDAT/TOWN/STAGE2.DAT": [
+   192430,
+   67948
+  ],
+  "STGDAT/TOWN/STAGEC.DAT": [
+   192464,
+   67948
+  ],
+  "STGDAT/TOWN/STAGED.DAT": [
+   192498,
+   67948
+  ],
+  "STGDAT/TOWN/STGSPT21.DAT": [
+   192532,
+   91884
+  ],
+  "STGDAT/TOWN/STGSPT22.DAT": [
+   192577,
+   83824
+  ],
+  "STGDAT/TOWN/STGSPT23.DAT": [
+   192618,
+   93024
+  ],
+  "STGDAT/TOWN/STGSPT24.DAT": [
+   192664,
+   91884
+  ],
+  "STGDAT/TOWN/STGSPT25.DAT": [
+   192709,
+   93024
+  ],
+  "STGDAT/TOWN/STGSPTC1.DAT": [
+   192755,
+   79196
+  ],
+  "STGDAT/TOWN/STGSPTC2.DAT": [
+   192794,
+   84184
+  ],
+  "STGDAT/TOWN/STGSPTC3.DAT": [
+   192836,
+   77800
+  ],
+  "STGDAT/TOWN/STGSPTD1.DAT": [
+   192874,
+   95352
+  ],
+  "STGDAT/TOWN/STGSPTD2.DAT": [
+   192921,
+   88284
+  ],
+  "STGDAT/TOWN/STGSPTD3.DAT": [
+   192965,
+   93076
+  ],
+  "SYSTEM.CNF": [
+   34981,
+   69
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1000": {
+  "en": "Repent!",
+  "sha256": "43187ffc2d114d995597256710bc8065fb625c82ae7e7469adad66ca3baf7442"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1001": {
+  "en": "A solid hit!",
+  "sha256": "685a2aca1376a3c160649738df3df3d616c361b9ec5d08dee6816f66ea90da86"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1002": {
+  "en": "You villain!",
+  "sha256": "b1b969a63942a0265eaa7287d9d7ac368d7bfb6807a8ada0dee8b4beefa6592f"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1003": {
+  "en": "Justice prevails!",
+  "sha256": "4a0f39b9e465da241ea5b91f47e64534814161a0b1f2c7c72e7d5d0860f7daa0"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1004": {
+  "en": "Like so!",
+  "sha256": "73ead619aa60de563968e1e1ecd025ae23fc72c7f0652ba986bfcf2c2c5d37b4"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1005": {
+  "en": "Hyaaah!",
+  "sha256": "574c55ebd26468ea6d6ef445f352e1d07d294e7d585b86b33883314cb7cdf596"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1006": {
+  "en": "Surrender!",
+  "sha256": "fb6b94c1b593229a95c9145e790bec3ece0e00b98f6244a18ed515b15da6e810"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1007": {
+  "en": "I am Raiden!",
+  "sha256": "7bb2dd93163e06ee2db10a9ffaf610a9eaceddbfcf6e467888591190dddd4777"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1010": {
+  "en": "A mere scratch!",
+  "sha256": "439065977d3f8c92f17cd1474ea7173133b2d3a37245a1662a88b5b36a09d012"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1011": {
+  "en": "N-nooo!",
+  "sha256": "01fe7f91fccdbe4db7da29b4c86f52e16bf3c1b14cb7772189daa5fa3387643d"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1012": {
+  "en": "I was careless!",
+  "sha256": "1490bf2779050c8142492dff1424a2645a76f4fd168c769cf6fb2cab707bf41f"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1013": {
+  "en": "Ow ow ow!",
+  "sha256": "f7ca5115b0006cdc876de2389a5d7f63f0826f811b4c2a492b410f25ddc6ec7a"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1020": {
+  "en": "Next!",
+  "sha256": "b1e26c201f5e5fee92641f014e5d3e4098f821519451270df312aa4a06bfc666"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1021": {
+  "en": "Justice served!",
+  "sha256": "6876a412dafff24209e8d3537348ffd3ec1677b18c845bcf165e7c13d26d2868"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1022": {
+  "en": "Form is emptiness!",
+  "sha256": "47dc16b8db7615fbfac051483b42533f312a4598fb16f6391069ba94ed0f1722"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1023": {
+  "en": "I did it!",
+  "sha256": "6d2c4d733ebde235759ac1ec91501c798dafb7f30e995831690591826da62e8c"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1030": {
+  "en": "Me? Defeated?!",
+  "sha256": "08f146e7b991ee0704fbc884fde758b2817d48b1dcc6a2d2e2baff6ef5d20d74"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1031": {
+  "en": "I need more training!",
+  "sha256": "75a9620529c7fecfcfe4c57476226821b3d32a80d43f0e5f7e577e3398847c98"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1032": {
+  "en": "Forgive me, Cycrope!",
+  "sha256": "7d6120bbe782005c0642e831a5a669b464b42292d41e82991dc0a4966c08b29b"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1033": {
+  "en": "Gah! Is this the end?!",
+  "sha256": "f282beeba9acb47f45b2b7db50cc8977e3e9836a5f9e23a63c1bb6f1480658f6"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1040": {
+  "en": "Behold,~!",
+  "sha256": "3c092f20a2ae1576d152fcdcb03ce0c2a1b5fd0bde8e720e153d0aa8346c1b88"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1041": {
+  "en": ", to battle!",
+  "sha256": "8eac446de64c9249dd0bdd6680f251c1b2ba086e46868481252e7161a980a2e7"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1042": {
+  "en": ", strike!",
+  "sha256": "336bb6bdb555f043fb18454acd8f0a46c3e4a218413e4dd6d34223bfb3937d6c"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1043": {
+  "en": " it is!",
+  "sha256": "eddba20974c02d343f72e98a8546f0b4a7f9d8b699221bff411cb8bad10fc833"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1050": {
+  "en": "Now,~ ready!",
+  "sha256": "605bbec1154f45f112666c68b8d55e110910f3fc5295e38d017752d18e6e18e3"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1051": {
+  "en": "Justice! ~!",
+  "sha256": "d3de4322333f01e4a5d61b811f3917fecacb5418993d78e8bacca793bef4ddec"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1052": {
+  "en": "Deadly~!",
+  "sha256": "0060f0d61a4889884d9e3aeb2a4abc44369a7ee39c9e38dfe3230f2c532c1207"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1060": {
+  "en": "Gale!",
+  "sha256": "61b18e126b59f4c8029007f8fdb17731d1038786a168ee24e4a522c14af6632f"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1061": {
+  "en": "Run, Cycrope!",
+  "sha256": "8a263f84586fcb30ef64c88f0d46a453b79d13f7ea45665582440358b887f873"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1062": {
+  "en": "Yaaah!",
+  "sha256": "090f4454d0b1c02dae9b9b10c3bf1b33dbf876abe277c5d6a4e5d6e5328f7e90"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1063": {
+  "en": "Dash!",
+  "sha256": "8fa49ea186603153f9e0c4f971f4583be29a73039d132781671991aa2d833f79"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1070": {
+  "en": "Leap!",
+  "sha256": "80202195979e6064da4e150f22e8ea816a887fe2be11440261bd73f3374f6d08"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1071": {
+  "en": "Hiya!",
+  "sha256": "c3fded74e89c87a0ab230ee06603a655b45104f30a56469a34356b87b50f4f01"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1073": {
+  "en": "Fly, Cycrope!",
+  "sha256": "b02b798ca2bba21d341b250ad31628c206bfd477d56925a9856b42de0c780681"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1080": {
+  "en": "I have slain every foe!",
+  "sha256": "0a3c3f227061e408918dbe2b99d39ee48e9758501072a1109fee9c5ff4465347"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1081": {
+  "en": "What? All gone already?",
+  "sha256": "29cbd6fcf772bb40cdb704f74ccdf95c6bf5e835f7ac5f68b2cccf91d3db3ac5"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1082": {
+  "en": "Bah! They were no match!",
+  "sha256": "c55c5c13a61436b69edeb7f223a1913bb1f59faf6a4195cfd3138fb6d1deb1c1"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1083": {
+  "en": "Victory is mine!",
+  "sha256": "656264941a28100ddfb6e5dcd270dbcdd2cc4dbfb08021a1228c2c4d9456c626"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1090": {
+  "en": "Yield at once!",
+  "sha256": "b80dc0b2049757ffd545cc25c568c082d72928bfc5e1abb35831ba5611d74f60"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1091": {
+  "en": "Ha! Behold Cycrope' might!",
+  "sha256": "b80b1424d35c1210b243188238326070c92a781432ec74808d5b8c1d7aefe566"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1092": {
+  "en": "Light indeed!",
+  "sha256": "3b08f41497c217df6c23a024fad2a7082abde706994de4cd950a6fd69c147c94"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1093": {
+  "en": "Nnngh!",
+  "sha256": "b5b423c3ad0e9f0f539fc9c90d84cb53f21825aabf16e3880c79913d16b22ccb"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1100": {
+  "en": "Oh! You have skill!",
+  "sha256": "69acff8c4793c282a784185a727b2dca05b8b34222383f85499d2cc6f967c817"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1101": {
+  "en": "P-please release me!",
+  "sha256": "3744737d9245dc5deeba747b2c2ad5edb7e2bdd57f8fab98d157e44d51d0e893"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1102": {
+  "en": "Eek! Please stop!",
+  "sha256": "d97536042ba12a87671b00e9605516e235a60f0d41a963bcee825cefbacf8171"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1103": {
+  "en": "Gah! What shame!",
+  "sha256": "ae7290f418a93d504b3d2525a14fcdde4959b949d1d674e9079ad9c6826193f7"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1110": {
+  "en": "Alas, I lacked the skill...",
+  "sha256": "cd3ac12586487b4a74b6ae754a2045095f9db6f502d280ac05727014979ee16d"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1111": {
+  "en": "Let us spar again...",
+  "sha256": "9eac001f7f634a7fb01fbe3ca918f1a98fae2ccc3958e54e9357a14ee392e43f"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1120": {
+  "en": "Forgive me. Fight for us both.",
+  "sha256": "4a0a0d4c7e2239a0112adea54da2aa80fbf293c3c4d7b96f8e8f10d493a78206"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1121": {
+  "en": "I leave the rest to you...",
+  "sha256": "dd7f3748024fc5a7c96b64383b96b626ec6a37034bc869f760ef6135b19e1523"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1130": {
+  "en": "Behold my wrath!",
+  "sha256": "9a3bd28cf89feabc082fb2790c36a4ce839dd7a11e30224ad5f527a4116f0d77"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1131": {
+  "en": "Bomber!",
+  "sha256": "6098808c87025b3f63cfd0b03c2677c2cae543b89b53c083221903e695aa937e"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1132": {
+  "en": "All in one fell swoop!",
+  "sha256": "f4ff19e620af6cf89a27c9ad545368d2b808d0458faf4c068f190282403785c7"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1133": {
+  "en": "Here I come!",
+  "sha256": "3c1a6cbd4c9390ada5f9f780445b1821a73265bb18fac47f2c0e023719771c1e"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1140": {
+  "en": "O-out of ammo?",
+  "sha256": "f0779227e931192ac9a360dc974e019ae08601ecaacfeafd904bde1fff974079"
+ },
+ "GEARDATA/R_GEAR/GEAR02.MDL:2:1150": {
+  "en": "Gah! My power is spent!",
+  "sha256": "464a50cc2c733918c17d3bd79b22a0509f15010ed779d8dbeed68274dd79a0aa"
+ }
+}

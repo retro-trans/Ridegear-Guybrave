@@ -1,0 +1,102 @@
+{
+ "GEARDATA/EVENT/EVENT01.MDL:2:1000": {
+  "en": "Ugogogo",
+  "sha256": "501871c40f39b3e02187f6821314a220bcd9e1cf742b59f0648b8a95d526c0a2"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1002": {
+  "en": "Like so.",
+  "sha256": "73afef37452c1792ce88dd8b432f37a6e11b39660ba14bfb85d948fb8054bdbc"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1004": {
+  "en": "Heave-ho!",
+  "sha256": "dd40c8b3e3dea412e86c14140187afe6da486f8c5d5f55ac6eebcee932a7b5ef"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1006": {
+  "en": "Ugooo",
+  "sha256": "189b7791ea2c0357934b004907389b815a60cc9aee620b845c6a492aa758ed9f"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1010": {
+  "en": "Damage!",
+  "sha256": "feeb71d50fd398225f44064a5433b814b0ecaca26a2eb60ceec00ab4ea59bbf9"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1011": {
+  "en": "It hurts.",
+  "sha256": "50975b2b34a474e180bc70e4ad004070ea51d813f87a3cffae5b4839380b9654"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1012": {
+  "en": "Danger!",
+  "sha256": "b89c7a46a981a3c4ee37fca71772be82aec95e4e0f5d3d682a8421ce05f3a815"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1013": {
+  "en": "Ugh",
+  "sha256": "aa113f006951b3c061e7cad86cd3f7997d06bf68d75102e975ab4234abedf680"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1030": {
+  "en": "Damaged.",
+  "sha256": "29a2fa9b9c4741b9102d3ef73cf1b5e980262aaa75aac1115d0e04cfbc69fb81"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1031": {
+  "en": "Failed.",
+  "sha256": "b58a054057dd29100ba6749b52a4d002f5746cbf3a1efbde32733d73ea89005f"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1032": {
+  "en": "I lost.",
+  "sha256": "3051e0328b1439984bcf48cd593e1c7811ce8cf100018051e529ba28f3b365a3"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1033": {
+  "en": "Ugooo!",
+  "sha256": "3134c99006d2eeaaada2196029a0b1b6841593858501e91569db0bf35110b74f"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1090": {
+  "en": "Ugh!",
+  "sha256": "4e183583e46aefc3c309e1999b74da18c0443ac92d83f42822b89e4dec9fd6cd"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1092": {
+  "en": "So light.",
+  "sha256": "d10653ad69489a0e4ccbac792f458f10c69af8ea92ff532e37cb51e2a204341d"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1100": {
+  "en": "Put me down!",
+  "sha256": "0fa441029555771dabe99a8a978f013d9f979d04c054b7d9c1c52e304a037f8b"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1102": {
+  "en": "Heavy?",
+  "sha256": "e0bd96e8a1606445e05a5af2efb5c481bd62a287c0b68e343028b2a4fc013eb4"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1020": {
+  "en": "Full power used.",
+  "sha256": "9f879b5292c719e82c82a88ec0e97cba2dd0a7fe885af71b8f4f1e2c872cdf43"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1022": {
+  "en": "Three laws broken.",
+  "sha256": "4b5c41e8e15a2a43d4bb76ae5fcbec2ad992394dc2cd14341b1e4a7a764860fd"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1040": {
+  "en": " attack.",
+  "sha256": "4c2e0f93005e8ce74167cff3b0a5850e94ccf83d3b5f564c9b4c24c9c3e52c6f"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1042": {
+  "en": "Ugoo",
+  "sha256": "0d4d2656125ac0fa2f89b55e6bffe9f4e03bb113b45c51df551f3237df2ab538"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1050": {
+  "en": " ready.",
+  "sha256": "8363691fc1036e87bc0b27beb3602b752b37fa99a361cbedcad8b0bb0f0bb41e"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1052": {
+  "en": ".",
+  "sha256": "8d2b4254fa05aefc5e18607ba41f6e2dec8e744459b7bb44a7965f8035923460"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1060": {
+  "en": "Fast!",
+  "sha256": "60c62bca006fd3dcfc2b684c83f4886a6edbf0d75580f74699811e81cdd7f212"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1062": {
+  "en": "Ugh! Ugh!",
+  "sha256": "ccf419227986b86bfbd3972b07f31494712bcfafebe645aedbf430026791c92c"
+ },
+ "GEARDATA/EVENT/EVENT01.MDL:2:1070": {
+  "en": "Jumping.",
+  "sha256": "ac48a0cf6d487af017ed76a007a10c4cbb7f52c787cb10d198d3c0e9fdf9a5ea"
+ }
+}

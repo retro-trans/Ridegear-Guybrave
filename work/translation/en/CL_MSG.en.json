@@ -1,0 +1,62 @@
+{
+ "SHPDAT/CL_MSG.DAT:0:100": {
+  "en": "Welcome to the Colosseum, where real men clash and sparks fly!~Nice gear! You're here to fight, right?~Entry: ~ Mec.|You in?",
+  "sha256": "1aa6abf694f4d64207095fbe20729ca4cc09ff4cedab29117dca44ad2f567756"
+ },
+ "SHPDAT/CL_MSG.DAT:0:101": {
+  "en": "Welcome to the Colosseum, where real men clash and sparks fly!~G-girls are welcome too!~Nice gear! You're here to fight, right?~Entry: ~ Mec.|You in?",
+  "sha256": "622ff83ef96a4e129f89777f997cb37d04bb78d0ab02df3d21a392d1d1886184"
+ },
+ "SHPDAT/CL_MSG.DAT:0:102": {
+  "en": "All right!|It's ~ in the ring!~First up:~|Ready? Go!",
+  "sha256": "dbcbfd705253978faad8c025a059cf38ab135f252e0c4ab0c061a9b988d95b7b"
+ },
+ "SHPDAT/CL_MSG.DAT:0:103": {
+  "en": "You're in!~First up:~|Ready? Go!",
+  "sha256": "5e8c1102568d61ae0a2bc170f08a271a6e40e4aa3cb0fcf9e2e26e49a95142f3"
+ },
+ "SHPDAT/CL_MSG.DAT:0:104": {
+  "en": "Leaving? That fine Ridegear of yours is crying out for a fight! Come back soon!",
+  "sha256": "b58456a29f5722273fc7dd9f29a9daa18a8bcca51bfb59b90b171112e4ed55b2"
+ },
+ "SHPDAT/CL_MSG.DAT:0:105": {
+  "en": "Fight|Pass",
+  "sha256": "3ad0b74a13379afed39d33c23899785545ae911e113aa96ac9aff2c2105e6a1b"
+ },
+ "SHPDAT/CL_MSG.DAT:0:106": {
+  "en": "Player 1 fights|Player 2 fights|Pass",
+  "sha256": "9c225cf9aa22dbdfc17d2bc0be82318128706fd91f0f1ce3f9fe9481cf363465"
+ },
+ "SHPDAT/CL_MSG.DAT:0:120": {
+  "en": "Hey, you're short on cash! Go earn the entry fee and come back.",
+  "sha256": "9df948dbb3f7ca8bcf16e9969587c924a2c09c254bd67ef09a9a441d5466d334"
+ },
+ "SHPDAT/CL_MSG.DAT:0:130": {
+  "en": "Nice work! You win!~You've won~ Mec so far.~Ready for the next fight?",
+  "sha256": "5b59f5b206848b52f470aed7d49b073982fdbb8ef2754149f91f3f564dee21d9"
+ },
+ "SHPDAT/CL_MSG.DAT:0:131": {
+  "en": "W-wow! Six wins in a row!~Nobody in town can beat you!~Prize: ~ Mec.|Come again!",
+  "sha256": "700ef1c9dfc462fec1d7836efd6624085a2bed81282b5000fa655477881543e4"
+ },
+ "SHPDAT/CL_MSG.DAT:0:132": {
+  "en": "You lost? Tough luck. Come back and try again!",
+  "sha256": "6d63bdc977a8959117cc6334216075bc82699e89d1f2b35392cfd7d7a3ced624"
+ },
+ "SHPDAT/CL_MSG.DAT:0:133": {
+  "en": "Calling it quits? Your choice.~You've won~ Mec.~Come again!",
+  "sha256": "1521e2960b25a092d696f8b10a12236c6b219d34355c703f07315e0a8682c491"
+ },
+ "SHPDAT/CL_MSG.DAT:0:134": {
+  "en": "W-what?! You actually beat him?! I can't believe it!~You win the legendary Masamune Soul!~Come again!",
+  "sha256": "7206dcedfbb96267f1c2ade9f2516726e1660ca06b0ed541e25225699a0f940f"
+ },
+ "SHPDAT/CL_MSG.DAT:0:135": {
+  "en": "As expected! Nobody can beat you!~Prize: ~ Mec.|Come again!",
+  "sha256": "6c097aa79c5002a900318e0f92feb70822184b6227c78053cc0d50deda548223"
+ },
+ "SHPDAT/CL_MSG.DAT:0:150": {
+  "en": "Another fight!~Next up:~|Ready? Go!",
+  "sha256": "14754e1192f66481e329f6a14b8273d57cf7bc8fc1160f2bd94959e505fc0c3f"
+ }
+}

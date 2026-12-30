@@ -1,0 +1,4 @@
+*.otf binary
+*.png binary
+LICENSE-TEXT.txt -text
+LICENSE-TOOLS.md -text

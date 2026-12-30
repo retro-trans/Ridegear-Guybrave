@@ -1,0 +1,722 @@
+{
+ "MSGDAT/MSG_02.DAT:3:300": {
+  "en": "Hmm? Little Momolita?~I saw her leave town a little while ago.~I said hello, but she didn't seem to notice. Is something wrong?~She was walking toward the spaceship, yes indeed.",
+  "sha256": "26b3cdcf8634738c38fbbfb55f084fb7b7d9c8ca02fd8dfc95bcdde36b19000c"
+ },
+ "MSGDAT/MSG_02.DAT:3:400": {
+  "en": "The town gate is still sealed.",
+  "sha256": "62af9e1a354d5c8ebdbd50a959dc48152cdf1d0168572369aa506e4d1bebebb7"
+ },
+ "MSGDAT/MSG_02.DAT:3:201": {
+  "en": "Ah, what a relief to be back at the lab.",
+  "sha256": "1d71a37e41c389e5ee8f80645db81ed281c4d97013bec9e7dd7c743af5c33687"
+ },
+ "MSGDAT/MSG_02.DAT:3:203": {
+  "en": "You all saw that, right?!~I told you I'm the best pilot here!",
+  "sha256": "045914b617480195b2a27d977a6be30b4065aeace5d4cfae8c0fae2130e18704"
+ },
+ "MSGDAT/MSG_02.DAT:3:205": {
+  "en": "One little lucky streak~and here he goes again...",
+  "sha256": "2faec75544ef52c9f83a47445e5b4155cb7078902aa091cf793479230445297b"
+ },
+ "MSGDAT/MSG_02.DAT:3:207": {
+  "en": "Oh, welcome back...",
+  "sha256": "5e89acad14e1e96769e8a35409c64deae5fb9020ec758d01608983f10211f4f7"
+ },
+ "MSGDAT/MSG_02.DAT:3:209": {
+  "en": "We're back, Momolita.~Heading out?",
+  "sha256": "36f760ae81d54809331c92bd8f670ec0e2ded26c49ef74ee91603650caf139c4"
+ },
+ "MSGDAT/MSG_02.DAT:3:211": {
+  "en": "Momo,~are you off to the ship again?",
+  "sha256": "02f1ed1e54c543498d3c518f51034071be57aa45aae011addab3c5b150b71dd3"
+ },
+ "MSGDAT/MSG_02.DAT:3:213": {
+  "en": "Yeah... Bye...",
+  "sha256": "f8bd63f3cf3a595568e74239032ce7779b4133c13ea49693bb8adbb93d3760f8"
+ },
+ "MSGDAT/MSG_02.DAT:3:215": {
+  "en": "Momo's been acting strange lately, hasn't she?",
+  "sha256": "0505559bfdc83c3438541838904d8a778029e1d789e23e7d1a9dca7a6f40f4d4"
+ },
+ "MSGDAT/MSG_02.DAT:3:217": {
+  "en": "Gramps!",
+  "sha256": "c377319a94b5389f8a51fa23ea88e78797087fe4723652b09d7569dab2880cee"
+ },
+ "MSGDAT/MSG_02.DAT:3:219": {
+  "en": "We're back, Dr. Kemoo.",
+  "sha256": "83d4e0ef747c1c51d4265d7a375fe95c2c7c8ee1fac965045e489f261627ba76"
+ },
+ "MSGDAT/MSG_02.DAT:3:221": {
+  "en": "Well, well! Good work at training today.~Your piloting's come a long way.~Ho ho ho!",
+  "sha256": "cb837456b2849445780553fdac974cc499867d0e3c4e23f59db4a57e3fa59046"
+ },
+ "MSGDAT/MSG_02.DAT:3:223": {
+  "en": "Natural talent, Doctor.",
+  "sha256": "251eb94c412a16f395eca0743831ece3ef9e97c8a523c1b325b69dd9b11719e8"
+ },
+ "MSGDAT/MSG_02.DAT:3:225": {
+  "en": "Oh, sure.~You've got a real talent for showing off!",
+  "sha256": "788e3b646ea22707d3be337be2c57790dbc5b17181015b1a05a63d16f138432b"
+ },
+ "MSGDAT/MSG_02.DAT:3:227": {
+  "en": "Bwahaha!~Nice one, Scully!",
+  "sha256": "f4825acac31a3f458f5c62187563f10661d187b481ed16943e79fe1e9429791a"
+ },
+ "MSGDAT/MSG_02.DAT:3:229": {
+  "en": "Ken! Scully! How rude!",
+  "sha256": "d6b320bc387499409a5975db8c421c389d74758c64468f61a4f6c13edddd5d8f"
+ },
+ "MSGDAT/MSG_02.DAT:3:231": {
+  "en": "Bickering the moment we return?~Honestly!",
+  "sha256": "83ba225f4d7ff908b56fe309101d48228df30717d047c94291fed621c1442547"
+ },
+ "MSGDAT/MSG_02.DAT:3:233": {
+  "en": "By the way, where's Momolita?~Tell her to come right back if you see her.",
+  "sha256": "771ab3e9e380e3412c93ef29809f79496f6f46b9c9541260542e04620c326c22"
+ },
+ "MSGDAT/MSG_02.DAT:3:235": {
+  "en": "You got it, Gramps!~I bet she's at the ship again.",
+  "sha256": "9955e94d6a511632649e9c69da5fd43ce4394094665e53e3ee903c718f717b40"
+ },
+ "MSGDAT/MSG_02.DAT:3:237": {
+  "en": "I see. That girl really ought to make some friends...~Well, dismissed!~The rest of the day's yours. Do as you please.",
+  "sha256": "d282060636d64f88d2d2b0bf82e2f3826fc9f5af0a5c6d99733b6fd6454ef7ae"
+ },
+ "MSGDAT/MSG_02.DAT:3:239": {
+  "en": "Okay!",
+  "sha256": "3bfb2c9b4e19899d05488df04aae4f402d6e260febf5841779011d403d19963d"
+ },
+ "MSGDAT/MSG_02.DAT:3:1200": {
+  "en": "Wh-what?!~Momolita?!~Military gear...~I see...~So they've finally come...~Hmmm...",
+  "sha256": "643a66d912d76e5cc5c2c00c947f503050a24bbbbfb61582bb723a58c327b12c"
+ },
+ "MSGDAT/MSG_02.DAT:3:1202": {
+  "en": "H-hey, Gramps! What the heck's going on?!",
+  "sha256": "d619ba8c0ac99fc1cda4ff2623473bfe72ea9056c4c23489ae270ea8a3fb438b"
+ },
+ "MSGDAT/MSG_02.DAT:3:1204": {
+  "en": "...Hmm.",
+  "sha256": "1360ff1181d023c6450eef06c986992eb690ac2f1629d01654464c26afe96dba"
+ },
+ "MSGDAT/MSG_02.DAT:3:1206": {
+  "en": "Forget that! Let's go rescue Momolita ourselves!",
+  "sha256": "9a4f719a2d9f18a83f533485f75e0afa90d433ee6d21e3e6bd4eda084811aea8"
+ },
+ "MSGDAT/MSG_02.DAT:3:1208": {
+  "en": "Is there some grave matter you cannot share with us?",
+  "sha256": "0e6409eb0810b092ec3a6ded9b5301fca45fd035f90aa2dffe594cb3e85a2e12"
+ },
+ "MSGDAT/MSG_02.DAT:3:1210": {
+  "en": "Heh...~Isn't this what we trained for?",
+  "sha256": "64064b8fc0ba6a81a6834070e02e32387455fdb322dffec6dccb0a97aad76d23"
+ },
+ "MSGDAT/MSG_02.DAT:3:1212": {
+  "en": "I'm sorry...~Please, find a way to save Momolita...~I can't say any more right now...",
+  "sha256": "7c64f1498c72226730b3e23a6b122549216537fa06dd9854b4c0af43f1eaa766"
+ },
+ "MSGDAT/MSG_02.DAT:3:1214": {
+  "en": "All right!~I'm gonna beat that big gorilla of an old man!",
+  "sha256": "6aae31002d3908b87ab4cdc5c47e83931eb8b2fdce534bc47ec77c50cf794272"
+ },
+ "MSGDAT/MSG_02.DAT:3:4400": {
+  "en": "Dr. Kemoo... I met a guy called Gomez in Rusty Town.~I couldn't make much sense of what he said...~What's all this about Walter and the Elixir?",
+  "sha256": "e983bff0f6c00f573753f99d0a61103f0325aaa43d834452c4dc4ca5298e9a76"
+ },
+ "MSGDAT/MSG_02.DAT:3:4410": {
+  "en": "Dr. Kemoo... I met a man named Gomez in Rusty Town.~He seemed pretty out of it, so I couldn't follow him...~Walter? The Elixir? What's going on?!",
+  "sha256": "eebc120245073d14e2772e9bff261ba85271372ca5431fc46bc58c8ad609bec1"
+ },
+ "MSGDAT/MSG_02.DAT:3:4420": {
+  "en": "Professor, I met an elder named Gomez in Rusty Town.~His words were beyond my understanding...~What are Walter and the Elixir?",
+  "sha256": "1521d819febe9627929befd2957f23476fab009ad7a2cfde133dd85fc981b947"
+ },
+ "MSGDAT/MSG_02.DAT:3:4430": {
+  "en": "Dr. Kemoo, I met a man named Gomez in Rusty Town.~He was rambling, so I'm not quite sure I understood...~What did he mean by Walter and the Elixir?",
+  "sha256": "480a4251c0e4f5f7d303468216c75d42db4b1f7f31ee287d04ecd97a6a30c817"
+ },
+ "MSGDAT/MSG_02.DAT:3:4440": {
+  "en": "Hmm... I see... So Gomez...",
+  "sha256": "caad17da2da5df826ca5fa2c8b07240fcc9e3885c00f7e212d435662b4902fda"
+ },
+ "MSGDAT/MSG_02.DAT:3:4442": {
+  "en": "Professor! No more secrets! Tell us everything!",
+  "sha256": "52e5ed6a19c03152b17392eca8fcaad22494f04b988e00a1f5ecb672470dab4e"
+ },
+ "MSGDAT/MSG_02.DAT:3:4444": {
+  "en": "I've been ready for ages.",
+  "sha256": "2ce3b26e77fa911fba97d658885f12b0e1b0a5e77bb1c715a0945d4ec5d87f90"
+ },
+ "MSGDAT/MSG_02.DAT:3:4446": {
+  "en": "Professor!",
+  "sha256": "c469af505fc20f1f53066fc4529c6ffb02b95400eb5626814ddc8cbba9bed91a"
+ },
+ "MSGDAT/MSG_02.DAT:3:4448": {
+  "en": "Hmm... I can't hide it any longer.~I never wanted to tell you about that foolish war...~But it's time you knew everything.",
+  "sha256": "9ab21befa96f322a212b39df2dbcc2bd698195a7ff0e40f0828bdd9a7e7c6a25"
+ },
+ "MSGDAT/MSG_02.DAT:3:4450": {
+  "en": "It was... yes, a full 30 years ago...",
+  "sha256": "5680ccb4f13b6e244f2659fcf18b7d0c6e116e5fd75942d41c6b58d8331c3f58"
+ },
+ "MSGDAT/MSG_02.DAT:3:4452": {
+  "en": "I was aboard the Selenite battleship Colossus... Yes,~the very spaceship you all know so well.",
+  "sha256": "22cb1f1a20f7b0e2340d043bd6ea061b4b55aa027d3974aad1ec0d8c3f83530f"
+ },
+ "MSGDAT/MSG_02.DAT:3:4454": {
+  "en": "I led a top-secret project on that ship.",
+  "sha256": "106fbe9afb53b3c7c76c30f63d87bc0f8778bbb57f72a0daf5a817c992930f3f"
+ },
+ "MSGDAT/MSG_02.DAT:3:4456": {
+  "en": "The Elixir Project. A plan so terrible I hate even saying its name.",
+  "sha256": "1b8fa756834e327631bb7c0584d0178c51f17eec044c50255098ca31f7edf1f6"
+ },
+ "MSGDAT/MSG_02.DAT:3:4458": {
+  "en": "We were close to finishing it",
+  "sha256": "8d522e90846a3a0d89e6aaa5e3b67eb6fd17a3abeb58469736d1e6a2a6ed3451"
+ },
+ "MSGDAT/MSG_02.DAT:3:4460": {
+  "en": "when a Martian ambush left the Colossus badly damaged.",
+  "sha256": "599e962258d9f345e4d587920607b19046106189b0d9d1d5fd53a1f8de256437"
+ },
+ "MSGDAT/MSG_02.DAT:3:4462": {
+  "en": "With the engine about to blow,~Admiral Gomez decided to make an emergency landing on Earth.",
+  "sha256": "ea45be2bb8dd1293a1a58d02393345a658042b8d9be8b3c67b2d6e0defb252f5"
+ },
+ "MSGDAT/MSG_02.DAT:3:4464": {
+  "en": "The port engine, yes... It exploded just after we jettisoned it.",
+  "sha256": "86fe20b3bec1d7d6cee0f2468b07787ab3ec3f716445dc4bcf172b8af121b2c1"
+ },
+ "MSGDAT/MSG_02.DAT:3:4466": {
+  "en": "The blast wiped out the Martian Orbital Gears too,~so the Martians never knew the Colossus had fallen to Earth.",
+  "sha256": "b05ffd62f2d59bfb55788982a8375ec39921c164d772196b17f8f5c045cf7814"
+ },
+ "MSGDAT/MSG_02.DAT:3:4468": {
+  "en": "So that's how the ship got here...~Then the fire spirit Admiral Gomez mentioned is the other engine!",
+  "sha256": "648783688b1028fc7d76dabc9d15707c220d3b5899b424e6e952aa2f779a3193"
+ },
+ "MSGDAT/MSG_02.DAT:3:4470": {
+  "en": "Yes.~But I searched both the hull of the Colossus and the engine~and found no trace of the Elixir...",
+  "sha256": "5258216401d1e12403d5f8fba70042894fc2a0f502abcd9e097554f429ed316f"
+ },
+ "MSGDAT/MSG_02.DAT:3:4472": {
+  "en": "Wait, Professor. What exactly is this Elixir you keep mentioning?",
+  "sha256": "de61fd272df35c1a97394977b7254c2a4f78264b15077dfc167c6f60d809c87d"
+ },
+ "MSGDAT/MSG_02.DAT:3:4474": {
+  "en": "Hmm. The Elixir... A terrible weapon...",
+  "sha256": "bde115f9e6c83510382768c449f0545a0fde1238b85a34fb80714ad78c0545df"
+ },
+ "MSGDAT/MSG_02.DAT:3:4476": {
+  "en": "A colossal autonomous gear.",
+  "sha256": "941e675300c8d22b559172a9044eb46d1621692206be6750da8dd77ee59099b0"
+ },
+ "MSGDAT/MSG_02.DAT:3:4478": {
+  "en": "It needs no pilot or supplies. It thinks for itself~and can even reshape its body and weapons to suit the battle.",
+  "sha256": "cd009b7ec216d98ce70cea11b35668624065c7ed3a176e72ae8824acc00df544"
+ },
+ "MSGDAT/MSG_02.DAT:3:4480": {
+  "en": "Most of its body consists of machines the size of molecules.~It rearranges them to transform and evolve.",
+  "sha256": "60ff2ec8c1ccd43b08e252d70cd418263fefb7d743a520e89208db84a4c2e23a"
+ },
+ "MSGDAT/MSG_02.DAT:3:4482": {
+  "en": "A-and such a monstrosity is missing?!",
+  "sha256": "164091a68794ffdbf1f9ca878e51c5a39492a78c23e0399cd3e3cf415d9602a0"
+ },
+ "MSGDAT/MSG_02.DAT:3:4484": {
+  "en": "Yes. As the Elixir neared completion, I realized what a horror we'd created.",
+  "sha256": "10d022e655a57af198f24c5cf6b56202b77249640107966907f6063a2af4228c"
+ },
+ "MSGDAT/MSG_02.DAT:3:4486": {
+  "en": "I persuaded the admiral to remove its mind modules and hide them...",
+  "sha256": "56235146a115a20c740cda87c9ec958cc4664e0647652bf69d93fc6a48ca3e81"
+ },
+ "MSGDAT/MSG_02.DAT:3:4488": {
+  "en": "Listen carefully. I'll open the engine tower hatch remotely.~Get inside the tower at once and destroy the mind module.",
+  "sha256": "24eb00adc34b31efe6c71ce82df9a9cf5a9821e5e6620196776b7f77caf4dd88"
+ },
+ "MSGDAT/MSG_02.DAT:3:4490": {
+  "en": "There. The tower hatch should be...~What's this?!",
+  "sha256": "a04842b07ecabe586ac659866ad9539dd749d06bb3a89d80b9c4e6ffeb6a26d2"
+ },
+ "MSGDAT/MSG_02.DAT:3:4492": {
+  "en": "What's wrong, Dr. Kemoo?!",
+  "sha256": "001159db1500f818d26118c8a72d2030e3a38268a9b49be0f2603b4305cbf5d4"
+ },
+ "MSGDAT/MSG_02.DAT:3:4494": {
+  "en": "Oh no!~The radar's picking up a swarm of Martian Ridegears!~Are they heading for the tower?!~Hurry! Ken! Scully! Raiden! Jonny!",
+  "sha256": "55830a366f3f58e2edc9ed0f50ba6a28838250d6f9897015853d45681bd62a22"
+ },
+ "MSGDAT/MSG_02.DAT:3:5900": {
+  "en": "What?! Momolita was at the engine tower...? But why...?",
+  "sha256": "ef519b6c485bc6316afb07db808287e70457ef77381d0d897b17360968eab9c9"
+ },
+ "MSGDAT/MSG_02.DAT:3:5902": {
+  "en": "Even if the Elixir survived intact somewhere,~why would the mind modules want to reunite of their own accord?!",
+  "sha256": "f52835100067d7a9437c592dec3f437c59a9ff1c2c4b44711d8a6af21359c3d8"
+ },
+ "MSGDAT/MSG_02.DAT:3:5904": {
+  "en": "And the Elixir shouldn't even be complete! Why?!",
+  "sha256": "9e816d90e09da71aec0231029fe32a33b6ae564b8d5c7241e70773be6c65fdd0"
+ },
+ "MSGDAT/MSG_02.DAT:3:5906": {
+  "en": "Hey, Professor, can you put that in words we understand?~What happened to Momolita?",
+  "sha256": "004d900a2714f5d059802d44af86f80f53fe8a1f112218146c577fc66b2e57bd"
+ },
+ "MSGDAT/MSG_02.DAT:3:5908": {
+  "en": "There's more than one mind module...",
+  "sha256": "91a5b13fea2ea9723f4ac65928b93168933552e6a4b277653bc34efcd11f22ef"
+ },
+ "MSGDAT/MSG_02.DAT:3:5910": {
+  "en": "One's in Guylita, the main computer aboard the Colossus.",
+  "sha256": "4755467eb7cb1c65bf3e2413251b51c5079561a520eb230d157c26244218aa76"
+ },
+ "MSGDAT/MSG_02.DAT:3:5912": {
+  "en": "Another's in Banlita, the engine maintenance robot.",
+  "sha256": "d39c1c13d16886f48616ac5b0a44a8ee6d5f7cc8d1db215b4742f400c0f76726"
+ },
+ "MSGDAT/MSG_02.DAT:3:5914": {
+  "en": "And the last one...~is in Momolita...",
+  "sha256": "89a7d0312246592fdc5e8629d32d00960b1d9453dfcff2bec4bb0dc308f072cb"
+ },
+ "MSGDAT/MSG_02.DAT:3:5916": {
+  "en": "M-Momolita?!",
+  "sha256": "3eea2b099e3f31941e342707d5cd734b801086542955308083a2def190046020"
+ },
+ "MSGDAT/MSG_02.DAT:3:5918": {
+  "en": "What are you saying, Professor?!~She's a little girl! How could she be tied to a war 30 years ago?",
+  "sha256": "28e96c83a9a3638e88ed47f8b80de049295af03d338d81d7e6c5f060ee890caa"
+ },
+ "MSGDAT/MSG_02.DAT:3:5920": {
+  "en": "I'm sorry I kept this from you. She looked exactly the same 30 years ago...",
+  "sha256": "f8cc284d03433ce5cadbbd40e115435ac9a2249c92e251a16cd37b36729477b7"
+ },
+ "MSGDAT/MSG_02.DAT:3:5922": {
+  "en": "She isn't human.~She's an android...",
+  "sha256": "be420d81a73e6a2cfc392afc762ec678da73a026a9c3efa203d65dcce000a9a7"
+ },
+ "MSGDAT/MSG_02.DAT:3:5924": {
+  "en": "WHAT?!",
+  "sha256": "1bb3443a645de7afb498d9ae4854926db6ad51c17c7b8f6480ee6af11a952f54"
+ },
+ "MSGDAT/MSG_02.DAT:3:5926": {
+  "en": "Even I don't know who made her or where she came from...",
+  "sha256": "0fdfa5a51026caf538893d0c75cb5cf7c96fc3575dd140ed4e2d07d7984a1f60"
+ },
+ "MSGDAT/MSG_02.DAT:3:5928": {
+  "en": "We could never build such a sophisticated android with our technology.",
+  "sha256": "9d03a18f1a5977b29e5cfb008552bc6d84d8d3e2abbf017db747ca2698525cdf"
+ },
+ "MSGDAT/MSG_02.DAT:3:5930": {
+  "en": "She came aboard with Walter, technical adviser to the Elixir Project,~when he joined the Colossus.",
+  "sha256": "960aed1d0cfeaedfbf32d1039b8c3857e6bc4026e76c250be62515a3ffa144c2"
+ },
+ "MSGDAT/MSG_02.DAT:3:5932": {
+  "en": "Hmm. I've heard the name Dr. Walter before.~Yes! Admiral Gomez mentioned him in Rusty Town!",
+  "sha256": "46ea2b2655c62226e75a85ee62c8760bc06d619433ad2475aa2578236a8a506f"
+ },
+ "MSGDAT/MSG_02.DAT:3:5934": {
+  "en": "Right! He asked what Walter was going to do to the Elixir...",
+  "sha256": "e965225d2f6fab07adec695f2a82a8054d47fc8097e5c4cd14b59164033b2565"
+ },
+ "MSGDAT/MSG_02.DAT:3:5936": {
+  "en": "Of course! Now it all makes sense! Walter...~He survived and finished the Elixir!",
+  "sha256": "7a69ad4f9edbe1c0a260c4ac5815021f5998678fca883f86d8fe3d30634e6e25"
+ },
+ "MSGDAT/MSG_02.DAT:3:5938": {
+  "en": "If it's complete, it'll sense the Martian Ridegears~and try to activate.",
+  "sha256": "c6b43097c9dae76c743e6cedd8878fde9e9a981cccf8be6a4b773324e451ba49"
+ },
+ "MSGDAT/MSG_02.DAT:3:5940": {
+  "en": "If that's why the mind modules are gathering, it explains everything!",
+  "sha256": "0c6669775a24026285913a49d4afaee2a5410ff914566ed4f7f38ac66b70e5f3"
+ },
+ "MSGDAT/MSG_02.DAT:3:5942": {
+  "en": "Then Momolita's gone after the last module?!",
+  "sha256": "8f6e98fd5cf85133aced1f102b358fedcff7d12498ffea696c4d972098833301"
+ },
+ "MSGDAT/MSG_02.DAT:3:5944": {
+  "en": "Oh no! Hurry to Guylita, the main computer aboard the Colossus!~I'll open the hatch right now!",
+  "sha256": "ad19c7edb4d4d4fc849462d898de3e670243c5052d9b0680f2295fc40da479b2"
+ },
+ "MSGDAT/MSG_02.DAT:3:6500": {
+  "en": "Strange energy readings south of the engine tower!~The Martian Ridegears are gathering there too!~If the Martian army gets hold of the Elixir, it'll be a disaster!~Please! Destroy the Elixir before it makes contact with all three modules!",
+  "sha256": "d06ea832602a4802c83c9374f3f5dfb7ed487bab8de5a05dd73cde205bb4be8f"
+ },
+ "MSGDAT/MSG_02.DAT:4:100": {
+  "en": "It's dangerous around the ship these days.~Guys are hauling off our scrap without asking. Armed, too! Scary!~Watch out if you go there!",
+  "sha256": "a131d9826f13d8d5d7091f2013fec7cca4442180b0630d2239a29b262d362837"
+ },
+ "MSGDAT/MSG_02.DAT:4:102": {
+  "en": "Hey, what happened? You're a mess!~Been in a big fight?",
+  "sha256": "186bf454faa5dd881e90120674702c936586a6c52d57017b4f5ca82a339df2fd"
+ },
+ "MSGDAT/MSG_02.DAT:4:103": {
+  "en": "I heard the news.~You're picking a fight with the Martian army?! Amazing!~Don't you lose!",
+  "sha256": "bb7ec3250829180a396d29ba624db6df30a088a6881175dc03bc926510f9c98a"
+ },
+ "MSGDAT/MSG_02.DAT:4:104": {
+  "en": "I've heard the rumors.~You're really making waves!~Damn! If I had a Ridegear, I could fight with you!",
+  "sha256": "6647a6044763c4d504b4afbed783245aa4f4e8c03c221204ac18770629438e0e"
+ },
+ "MSGDAT/MSG_02.DAT:4:106": {
+  "en": "I asked Dr. Kemoo to build me a Ridegear.~\"You couldn't pilot one,\" he said. Ouch!~Think he's right?",
+  "sha256": "df05f55cf17a36cdadb472ad7d6486b57eb89f371c2ed9e942ebb8368d2e2144"
+ },
+ "MSGDAT/MSG_02.DAT:4:108": {
+  "en": "Why the long face?~Whatever happened, don't beat yourself up over it!",
+  "sha256": "31a6f4bbacf5e7acf094299ffec76a5e3b3afc85339534594a99384c21dd252d"
+ },
+ "MSGDAT/MSG_02.DAT:4:111": {
+  "en": "What's wrong? You've looked down all day.",
+  "sha256": "82f245ffc19054e4a075e82e375d280b29b5cef53d8a57ee8731f4728444f8cc"
+ },
+ "MSGDAT/MSG_02.DAT:4:112": {
+  "en": "Hey, you did it! I hear you beat their commander!~Bet they're scared stiff and planning a trip home to Mars!",
+  "sha256": "72f676e6fa69a3b178a4b130e5d5e8ab10e44244000841550ad2f4f918a1a4dd"
+ },
+ "MSGDAT/MSG_02.DAT:4:114": {
+  "en": "A white light just shot toward the ship! I'm not lying! I swear!",
+  "sha256": "2149eeec1a7311b350fbcf460242a0597c7bfa4e78df615b9e3ff49b7d8bbcf8"
+ },
+ "MSGDAT/MSG_02.DAT:4:115": {
+  "en": "What's up?~You looked panicked heading to the ship. Did something happen?",
+  "sha256": "daf2e442c45fdac6d56d011605e47a47f315593002d15fa283b0bfb650895073"
+ },
+ "MSGDAT/MSG_02.DAT:4:116": {
+  "en": "What?! It's that serious?!~Listen! Whatever happens, don't give up!~You're the only ones who can save little Momolita!",
+  "sha256": "60e0aac46d187efb7d57dfd12fdace6090287ddcb113fb1f6842e5153f52a12f"
+ },
+ "MSGDAT/MSG_02.DAT:4:200": {
+  "en": "I feel poorly lately. People wear out with age, just like machines.~Take good care of both! Ho ho ho!",
+  "sha256": "358831f3471f45f4f7de37ac822d32e6f516cb4d167d03dffb5caa80671806cd"
+ },
+ "MSGDAT/MSG_02.DAT:4:208": {
+  "en": "How are you, youngster?~How's Kemoo? We're both old men, yet he hardly visits anymore!~Ho ho ho!",
+  "sha256": "7ea65eba75d9a4ed76ce4101056285288b3177057731e1cff5d86aa2b23a2ded"
+ },
+ "MSGDAT/MSG_02.DAT:4:300": {
+  "en": "My room gets so dusty! Cleaning every day is a chore.~With desert all around, I just have to live with it.",
+  "sha256": "c4a6c435d668d60dbec2922f499bf6cd42540bf85158b6731dab24d498626b48"
+ },
+ "MSGDAT/MSG_02.DAT:4:400": {
+  "en": "Equip weapons and shields before using them.~Don't forget to equip new purchases!",
+  "sha256": "3b47bf23fb32d87299d2f01c1f5135e37bf6f243ef1c17143e5e933cbb62e79c"
+ },
+ "MSGDAT/MSG_02.DAT:4:407": {
+  "en": "Another beautiful day!",
+  "sha256": "12838d9eccec0613f7f20587db39fa84b98029ce407f2c47012342ff1ef3a003"
+ },
+ "MSGDAT/MSG_02.DAT:4:500": {
+  "en": "Welcome to Colossus Town!~We make a living salvaging scrap from the crashed spaceship!",
+  "sha256": "1fba01e9b015d23355629ea7dc88264fc8c688222e9a1d7a0b63a9ddb6cff3ee"
+ },
+ "MSGDAT/MSG_02.DAT:4:505": {
+  "en": "Dad says he was on a spaceship when he was young.~Really? I find that hard to believe.",
+  "sha256": "9b4caae5f2dd700bc2e6157b30f5cddde2c0288dadc900e18491cea92c08fedb"
+ },
+ "MSGDAT/MSG_02.DAT:4:515": {
+  "en": "Hey, do Martians really have eight legs?~What?! They don't?! Dad tricked me again!",
+  "sha256": "6cb156fa373838ec1a27c591e076cccedb3e66f0da28c82fd6d2af21d2f179c3"
+ },
+ "MSGDAT/MSG_02.DAT:4:600": {
+  "en": "Ridegears are so cool!~When I grow up, I'll ask Dr. Kemoo to build me one.",
+  "sha256": "7bd74d35a096d7e2a04fb6ea7d353f539ec179282e60854783da618635d4aaa5"
+ },
+ "MSGDAT/MSG_02.DAT:4:609": {
+  "en": "Dr. Kemoo's building a new Ridegear! It's true!~Maybe it's for me! I can't wait!",
+  "sha256": "7d0ed4e8b5219ec9d4c154fa3fb8069198183031500862f239ff3e72b73daeaf"
+ },
+ "MSGDAT/MSG_02.DAT:4:700": {
+  "en": "Ask Dr. Kemoo to fix my washing machine!~Tell him I'll have a drink waiting as thanks!",
+  "sha256": "5613e9a739f07f8f2a2fa0c3a85ea210f04d92cfb7e07fe0ef58073587735ea8"
+ },
+ "MSGDAT/MSG_02.DAT:4:706": {
+  "en": "Busy as he is, Dr. Kemoo came to fix my washer.~He rushed back to his research without even taking the drink!",
+  "sha256": "492f42fd95e9e9f25821cc41cb281f3bf8f3f3418b67e5e96dd0fae2ebe13fa3"
+ },
+ "MSGDAT/MSG_02.DAT:4:800": {
+  "en": "Training again today?~Take it easy! Nobody's going to attack us!",
+  "sha256": "c64c1e4e085e2f3d6b37c7f69e09b46138556628ab39d9f0efd85a7b0ec9b644"
+ },
+ "MSGDAT/MSG_02.DAT:4:802": {
+  "en": "Is your training paying off?~I'm counting on you.",
+  "sha256": "7aea72a9849039f25538ad0ee54e2f135f6cdfa24d34c372140df169ba6ac836"
+ },
+ "MSGDAT/MSG_02.DAT:4:900": {
+  "en": "Rough types have been prowling around looking for scrap.~We're grateful your Ridegears protect us.",
+  "sha256": "1f0b7e310c158136d9891c3749ca47c7288ae4bdfc7a23f8a6b20233c50dd789"
+ },
+ "MSGDAT/MSG_02.DAT:4:910": {
+  "en": "You've grown up since I last saw you!",
+  "sha256": "6a5d91ea214798b765cab8a3cb72ddebf3cc4e25c8d8c02f53f3c18d5f7d5584"
+ },
+ "MSGDAT/MSG_02.DAT:4:1900": {
+  "en": "Momolita? Haven't seen her.~Ask around. Someone might know.",
+  "sha256": "434c8eed128118e9953ecf7b92b1e2b85436f4a93d816665801a0ffec3d337ff"
+ },
+ "MSGDAT/MSG_02.DAT:4:1902": {
+  "en": "What?! That girl was kidnapped?~That's serious...~Shouldn't you hurry back to the lab and tell the professor?",
+  "sha256": "f54bcf8bfe8a0570526f25faa08cfebaad20f1d7af0686fa073b3b14a5d4de96"
+ },
+ "MSGDAT/MSG_02.DAT:4:1903": {
+  "en": "I see. I'll open the east gate so you can leave town.~Take care. Buy some Gear Aid before you go.",
+  "sha256": "41eddff3888601396d0eb46828480defe0ba22ad49ed5816c42f31cf96330a94"
+ },
+ "MSGDAT/MSG_02.DAT:4:1904": {
+  "en": "How's it going? If you're stuck,~why not talk it over with everyone at the lab?",
+  "sha256": "d5712003f1c8997aa19ca557304c50bfd0c446c8d066b7e3b6aa216952381943"
+ },
+ "MSGDAT/MSG_02.DAT:4:1912": {
+  "en": "I hear you've been to some far-off towns!~Come tell me about it when things settle down!",
+  "sha256": "9391006c0f86fd63552c3084bc35daeae7710b6f1dc01ca8204a320dd9129f61"
+ },
+ "MSGDAT/MSG_02.DAT:4:2000": {
+  "en": "Hmm? Little Momolita?~I saw her leave town a little while ago.~I said hello, but she didn't seem to notice. Is something wrong?~She was walking toward the spaceship, yes indeed.",
+  "sha256": "f5ab236faca74c39f4deca8858dcf84df897d4bb545b2f6727d82d0419f146b8"
+ },
+ "MSGDAT/MSG_02.DAT:4:2002": {
+  "en": "What?! Little Momolita was abducted?!~I hope this isn't a bad omen...~Please save her! She's the darling of the whole town.",
+  "sha256": "04c01aff5029f373234a658bf2cdb02361f45feb4b4c674cb5261184c019cfd8"
+ },
+ "MSGDAT/MSG_02.DAT:4:2012": {
+  "en": "Found any leads since then?~I see... It must be hard. Keep at it!",
+  "sha256": "1d1b1580b4fbf7a39e88a47e0ce6b2ae3643572f4692de3caf6f697a82f08884"
+ },
+ "MSGDAT/MSG_02.DAT:4:2100": {
+  "en": "Careful! Don't scratch my precious sports gear!~This is the cutting-edge G-80. Luxury, performance and comfort!~Now move that odd contraption out of the way!",
+  "sha256": "c4a93d86f5283b01b68642342a0c6584079fe2cbb298de51ddead63ea73a5a7e"
+ },
+ "MSGDAT/MSG_02.DAT:4:2105": {
+  "en": "They released a new model, the G-90... What a blow...~Maybe I'll trade up... even if I go into debt...",
+  "sha256": "12b5dd4ddee6b81fe26eb7518cafae8244e32f91b04af910745898f2a3e2a914"
+ },
+ "MSGDAT/MSG_02.DAT:4:2109": {
+  "en": "How much for your gear?~What? No? Stingy!",
+  "sha256": "2148a379900646f2db504af240168b2087caac694395cf447c0034ef6059b1e9"
+ },
+ "MSGDAT/MSG_02.DAT:4:2200": {
+  "en": "Let's go look for Momo at the ship.~Let me go! No detours, I swear! Please?",
+  "sha256": "075103c7c2f748a3560ad8ee136590e13622e429c946421ed13fef27ad86d2b3"
+ },
+ "MSGDAT/MSG_02.DAT:4:2202": {
+  "en": "Damn! Who the heck took Momo?!~We've gotta find a lead first... But how?",
+  "sha256": "b6d2d153c86b48fb5b0e5e93bf5a7a04c9e0b7c1189d9baa053b1f91b9bb935f"
+ },
+ "MSGDAT/MSG_02.DAT:4:2204": {
+  "en": "I remember! Ridegears that can fly in space are Orbital Gears!~Gramps knows everything!~So what's space?",
+  "sha256": "f0f36bd62b0c64fe4d38935157dbcaabbcad9d94638642cde1344d90c6750929"
+ },
+ "MSGDAT/MSG_02.DAT:4:2206": {
+  "en": "To move the rock in the cave... Didn't someone say they were making a drill?~Wasn't Gramps making it? Huh? No?",
+  "sha256": "b8a602199aa5e2ee59aeace888b70f7e0a6fae87242ca1abb0dbc3f537ff9081"
+ },
+ "MSGDAT/MSG_02.DAT:4:2207": {
+  "en": "I don't know what's past the cave!~Quit dragging your feet! Let's go! Hurry!",
+  "sha256": "e853e6e2d852f3766db4e108801cd563a2f4d741e4fc1e0a59eac6034cb4cd47"
+ },
+ "MSGDAT/MSG_02.DAT:4:2208": {
+  "en": "My Brave's getting famous, huh? Huh?~With me around, the whole Martian army could invade and we'd be fine! Ha ha!",
+  "sha256": "b17410c66ebcefa5299b7869f9a71591bb093425f72271e0d219ccca4b9a1d60"
+ },
+ "MSGDAT/MSG_02.DAT:4:2210": {
+  "en": "Don't worry, Gramps... You've got me.~I'll bring Momo back! Just head to the engine tower, right?",
+  "sha256": "6195e1b55add6b4bb6c74b3f937aea1a0961dd729c9cc528a34c4459b11b8955"
+ },
+ "MSGDAT/MSG_02.DAT:4:2212": {
+  "en": "Colonel Dahar...",
+  "sha256": "f18bd1714947671350d1668426ca2447d7229f57ccae6ffacbb27799927af488"
+ },
+ "MSGDAT/MSG_02.DAT:4:2213": {
+  "en": "No way... Momo's...~We even took baths together and I never noticed...",
+  "sha256": "7796c3f01377d92fe0a4daec3c02457346d292b3632e1fea5a363ce7a7394a9c"
+ },
+ "MSGDAT/MSG_02.DAT:4:2215": {
+  "en": "Hey, no time to talk! We've gotta go beat that Elixir thing!",
+  "sha256": "1c5f125328e17632d4a9845fa98d293f596a218fc612662ee1a724843ede9c25"
+ },
+ "MSGDAT/MSG_02.DAT:4:2300": {
+  "en": "She'd be cute if she'd just cheer up a bit.~The spaceship's west of here, right?",
+  "sha256": "fae4c3a874e215accf41219c5231475da45a2e28c996e1a2b57448e5ed7851ab"
+ },
+ "MSGDAT/MSG_02.DAT:4:2302": {
+  "en": "Seriously, what's going on?!~I think we're mixed up in something really messy. I hate this!",
+  "sha256": "c31d92be93b860abea4d8cccaf013b941e2a512c9d3a6a0e45b343732750af73"
+ },
+ "MSGDAT/MSG_02.DAT:4:2304": {
+  "en": "At this rate we'll scare the Martians into giving Momo back!~...I hope.",
+  "sha256": "6e5b19e79764217b212952fb16b7d689086f0e1ce4aa03a9aeefe8e77b44af0c"
+ },
+ "MSGDAT/MSG_02.DAT:4:2306": {
+  "en": "Being a hero is hard work. I'd rather shop for clothes than weapons.~Sigh...",
+  "sha256": "a7e7d17cd5a0ac40ff362744efe8a5a7ef85bf4547e9da6e03b12ef644e6c1a8"
+ },
+ "MSGDAT/MSG_02.DAT:4:2307": {
+  "en": "Adults are so selfish.",
+  "sha256": "76e1c8f9cbe7c5f8fe5340ac530960a3d877fc1dbda960b6da08c73917833161"
+ },
+ "MSGDAT/MSG_02.DAT:4:2309": {
+  "en": "Hey, let's go back to Rusty Town! Something's bothering me.~What? A woman's intuition, silly!",
+  "sha256": "e7e0a4f898baf21394f2fa958c9756aa6d14901b458d23381f35e72f88c0e5d4"
+ },
+ "MSGDAT/MSG_02.DAT:4:2310": {
+  "en": "Then the engine tower's next!~Let's save Momo so we can all breathe again.",
+  "sha256": "d57a499e1f782836cfc0ff5bcbeca2f03d2a70b3696d8593bd1204b26b363b94"
+ },
+ "MSGDAT/MSG_02.DAT:4:2312": {
+  "en": "Hey, wasn't there something inside the engine tower?~Don't forget the important stuff! I can't remember either...",
+  "sha256": "d9ebd99c0eb5841dd81c503fdc2082fbade5c8812b913e079b5972513aa99802"
+ },
+ "MSGDAT/MSG_02.DAT:4:2313": {
+  "en": "No... It can't be... Momo...",
+  "sha256": "94546090718a5e4b834a4cb8057ba861d4a1011272fae7308b76021664b6ef44"
+ },
+ "MSGDAT/MSG_02.DAT:4:2315": {
+  "en": "What kind of fight lies ahead? I'm scared...~But... I have to do my best!",
+  "sha256": "7cf051246e01b26525a74b6be12843bc80b41d5f58cae886502fb1c194b2bb1a"
+ },
+ "MSGDAT/MSG_02.DAT:4:2317": {
+  "en": "I'm on edge right now. Leave me alone!",
+  "sha256": "539f5184553708ab7797bd91e749790775283af450f86e184369aaf3343aca7e"
+ },
+ "MSGDAT/MSG_02.DAT:4:2400": {
+  "en": "My aim was true, but... My apologies, Scully.~I'll cook you a meal to make amends. Can you forgive me?",
+  "sha256": "0d396ee71af94b5799777ea560fced1f07e98546fc6e3ee1e29655a934a17ac2"
+ },
+ "MSGDAT/MSG_02.DAT:4:2402": {
+  "en": "Those villains! I'll show them what happens when they anger me!~Ken! Scully! Jonny!~We must eat before battle!",
+  "sha256": "4758bf022766b13a4eec5c1cb955e5a17ce95f0a7c0f15c6d88cc2a927c0104a"
+ },
+ "MSGDAT/MSG_02.DAT:4:2404": {
+  "en": "My Cycrope may be slow, but none can match its might!",
+  "sha256": "85bdccc497c618a713ebe5a614249385bec329e92c02a13bf8cd93219db99024"
+ },
+ "MSGDAT/MSG_02.DAT:4:2407": {
+  "en": "Ah, no time even for a leisurely meal...~I wonder what delicacies await in Rusty Town beyond the ice fields.",
+  "sha256": "75f151fb7f4d12670f142d08d69e2e6cb08071eacbd8e7e50086299c7118e100"
+ },
+ "MSGDAT/MSG_02.DAT:4:2409": {
+  "en": "I recall someone who knew the engine tower well. Where was it...?~Debris Town, I think... Or was it Rusty Town?",
+  "sha256": "371e2206452b979652156ec6da4311dd4785263a37224d001b2b5cf5300d9401"
+ },
+ "MSGDAT/MSG_02.DAT:4:2410": {
+  "en": "Quickly! Into the engine tower!~We shall save Lady Momo and preserve world peace!",
+  "sha256": "248490bdb81ed72484f312cff1fa4f8553f7f247b647d1dc1798978600fd72a7"
+ },
+ "MSGDAT/MSG_02.DAT:4:2412": {
+  "en": "An enemy, yes, but he met a noble end. Colonel Dahar...",
+  "sha256": "422882faf122f4f108568b2539ada4df875123cbc70f3bcab5c300244ca645d2"
+ },
+ "MSGDAT/MSG_02.DAT:4:2413": {
+  "en": "I believed the professor when he called Lady Momolita his granddaughter.~Did this Walter fellow create her?~No... I shall ask no more for now...",
+  "sha256": "22f1cc41a129db00173a948faf8e26509441d4da28eaef7b9ffbc9470eb16dae"
+ },
+ "MSGDAT/MSG_02.DAT:4:2415": {
+  "en": "What are we waiting for?! We must find the Elixir and destroy it!",
+  "sha256": "370f7690b26ad47e4f5ac5707b41d3f9d7a06029d0969497872a51b6db90e4ae"
+ },
+ "MSGDAT/MSG_02.DAT:4:2500": {
+  "en": "Shall I wax Edge to a fine shine?~Or should I go find Momo as instructed?",
+  "sha256": "ba6959203dfeceba2396f9b59d1bdc05eabdd056ea99da94563d40dc242fb8da"
+ },
+ "MSGDAT/MSG_02.DAT:4:2502": {
+  "en": "That Dahar fellow hasn't a shred of tact. Heh...~Very well. I'll teach him the art of being a gentleman.",
+  "sha256": "361d97d56144f3d9803aa9cd391b7a16c7d39b5a446322387cf7987ffb6868e1"
+ },
+ "MSGDAT/MSG_02.DAT:4:2504": {
+  "en": "So many ugly men in the Martian army... Ha ha ha!~Oh, pardon me. I place great value on such things...",
+  "sha256": "f952851855db69d405432a3bdeb921b0342d2c9bc95186adc1dfb1b6b22642a6"
+ },
+ "MSGDAT/MSG_02.DAT:4:2506": {
+  "en": "Is there really any need to return to the lab now?",
+  "sha256": "a1e13b7f2bc6d838747e7df239d235ec22f1b0f63ff1ab1695876a86eac99911"
+ },
+ "MSGDAT/MSG_02.DAT:4:2507": {
+  "en": "Hmm. Now we can get through the cave and move on.~Come, everyone. Let's stay sharp.",
+  "sha256": "37c777c4fe8ca68600a5e3af6a870e9e1701345d000e1980b2892685232a1390"
+ },
+ "MSGDAT/MSG_02.DAT:4:2508": {
+  "en": "Dr. Kemoo, I don't mind fighting, but I can't stand scratches on my gear.~Please develop tougher paint!",
+  "sha256": "7a02542f4b8c45678a36525bff7292cdf85ee7db55c2944fec503cb5d12b85bf"
+ },
+ "MSGDAT/MSG_02.DAT:4:2509": {
+  "en": "So the drill can't open the engine tower shutter...~Anyone have a brilliant idea?",
+  "sha256": "d2ecef0316787beecb3a90d75ac9c54745aa52419a78bf7b99169539a0813b08"
+ },
+ "MSGDAT/MSG_02.DAT:4:2510": {
+  "en": "The MM War... Human history is one foolish war after another, Doctor.~I'll work for a future where people pay more attention to beauty...",
+  "sha256": "1b51b6306e464b15be6310b921b847c6ca5051fcbdf3f464bc4c625cca0344eb"
+ },
+ "MSGDAT/MSG_02.DAT:4:2512": {
+  "en": "I simply can't believe Colonel Dahar died back there.~Come on! Deeper into the engine tower!",
+  "sha256": "5c0ab31e07a95cba59453ae192207226270416789ab39b25dafd672511a9bc06"
+ },
+ "MSGDAT/MSG_02.DAT:4:2513": {
+  "en": "Everyone, calm down.~Momolita's lived with us all this time. She's still family, isn't she?",
+  "sha256": "c4d9a432ca9a070fce0effe91489f13f3340e7179207564acb868892b62fc51b"
+ },
+ "MSGDAT/MSG_02.DAT:4:2515": {
+  "en": "South of the engine tower! I suspect we'll find all the answers there!",
+  "sha256": "09c28bfee777ddc21088540921ab3cee6f03835d26672a0cad98b2f10d0cc674"
+ },
+ "MSGDAT/MSG_02.DAT:4:2517": {
+  "en": "Was Colonel Dahar just following the Martian Emperor's orders after all?",
+  "sha256": "100e20a856bd8fa2a70108c9112256f011f175a96ee2fef62acc5ecf09126ed8"
+ },
+ "MSGDAT/MSG_02.DAT:4:2518": {
+  "en": "I wonder what sort of man Walter was...",
+  "sha256": "4dac6eae91f376869cff72c0e54894b997d8e14c909f70133b1d817d1e39bbab"
+ },
+ "MSGDAT/MSG_02.DAT:4:2600": {
+  "en": "Ruffians may ambush you on the way to the ship.~Be prepared! Ho ho ho!",
+  "sha256": "e37cc3a8d94a1349f03c5e4fddb0524193ea7ac08b28ec9c65d8caed919d1377"
+ },
+ "MSGDAT/MSG_02.DAT:4:2602": {
+  "en": "Hmmm... Could they be...? No, impossible...~Sorry, I need to think. Leave me alone for a while, will you?",
+  "sha256": "ec3bbe0816c0c0d43ebffb3e2a389bbc577696888342e806526c4e2346eb04f2"
+ },
+ "MSGDAT/MSG_02.DAT:4:2604": {
+  "en": "I see... That's the Martian army, all right...~How on earth did they find this island? We're in deep trouble.",
+  "sha256": "d390da1779b6fd154f5cb2530cd9ab278c610adbf57d010faf8aaf19d3541b67"
+ },
+ "MSGDAT/MSG_02.DAT:4:2606": {
+  "en": "Debris Town has an engineer that skilled?!~I've always wanted to develop a drill myself. How exciting! Ho ho ho!",
+  "sha256": "f8c5acd52929642a059de5cf18252980da14d3ed6ada96667b22c838974e60a0"
+ },
+ "MSGDAT/MSG_02.DAT:4:2607": {
+  "en": "Earth lies in ruins because of us foolish adults...~Magnetic superweapons and environmental damage ravaged Earth in the MM War.~Never repeat our mistakes. Bring back our beautiful Earth...",
+  "sha256": "aa99a81f747ed5b3018a68e0fd0084e12a4ea1596d3e1b6a3bd33c83699f047d"
+ },
+ "MSGDAT/MSG_02.DAT:4:2608": {
+  "en": "Is Momolita safe? I'm worried sick... Oh...~Well? Still no leads? Oh dear, oh dear...",
+  "sha256": "9684166e501897d61815e8466853c6771c44dc18f5c5e9247ce210786a18d318"
+ },
+ "MSGDAT/MSG_02.DAT:4:2609": {
+  "en": "Have you met a man named Gomez in Rusty Town?~He's an old friend. I wonder how he's doing.",
+  "sha256": "3b8bf10565af0fc041f2947815bff36653d02d40a7006dea57f276c005244a88"
+ },
+ "MSGDAT/MSG_02.DAT:4:2610": {
+  "en": "As captain of the Colossus, Gomez was famous for his valor in battle.~He was so good that even Martian soldiers knew his name!",
+  "sha256": "3a9c2b9c210067c8a1fa640328e032b3a29dcad4c3499a5d69c39ae34efe3048"
+ },
+ "MSGDAT/MSG_02.DAT:4:2612": {
+  "en": "I'm picking up faint power readings inside the engine tower.~The engine may still be running.~I've never been deep inside. We'll need a thorough investigation.",
+  "sha256": "7834684eba256ce1129131abe7c0ace4dd19d1452e3a1b7b3cbcb79715fa271b"
+ },
+ "MSGDAT/MSG_02.DAT:4:2613": {
+  "en": "There should be unmanned guard robots aboard the Colossus.~Be careful!",
+  "sha256": "a4b05db3e1850d7270baac080d636fbddaa74e75338c80b29ec48104498038b4"
+ },
+ "MSGDAT/MSG_02.DAT:4:2615": {
+  "en": "A strong unknown energy signal south of the engine tower!~If it's coming from the Elixir, it'll soon be active!~Hurry!",
+  "sha256": "c2569f2ff9d0312449856211ff613ea9a16f6968561565311996e18675f874a3"
+ },
+ "MSGDAT/MSG_02.DAT:4:2617": {
+  "en": "Mind modules... mumble... I see... No, surely not... Hmm... mumble...",
+  "sha256": "a00d89cdb5b389a7317ccc26119187b247f70cabb084f10f1de7cf8c743a255f"
+ },
+ "MSGDAT/MSG_02.DAT:4:2618": {
+  "en": "What are you doing?! Every second counts!~We must destroy the Elixir before it merges with all three modules!",
+  "sha256": "1e199a3e7d26919860ac6ea5478c8f80f138359fe5b1843ad0a8ce45929a2aa2"
+ }
+}

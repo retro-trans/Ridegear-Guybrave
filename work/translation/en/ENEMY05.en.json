@@ -1,0 +1,30 @@
+{
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1000": {
+  "en": "....",
+  "sha256": "85b1710cc5c9ef3a6a1c59a56443d6b76ccc3ffae78fdc1379704620e718f9b5"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1010": {
+  "en": ".....",
+  "sha256": "fad1fb96a9bdf079f5fecd200a21c67ec6628227789b0240a3fcf803735f6a7a"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1030": {
+  "en": "...!!",
+  "sha256": "822aab79ed91b2d85a05bea82026927f70df746f0578f43d9a5e8f8f1f39e984"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1090": {
+  "en": "....",
+  "sha256": "43301c9e8f76028e833d810459e469541de5d1952cd244deae383411051ee626"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1100": {
+  "en": "...!?",
+  "sha256": "cc46a3c4e955d22065dba5bbb68975bc3de8fe70ec95c97b8d2871d5f983902f"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1060": {
+  "en": "..",
+  "sha256": "77a32cefc449bef5449e9d6cc57a7d052111c47c5bb2172aca4eb8b994098dcb"
+ },
+ "GEARDATA/ENEMY/ENEMY05.MDL:2:1150": {
+  "en": "...?",
+  "sha256": "146359769039d9fff2c42fe5dfb18bb2a5cdc9cfe1261412e5da0c34832b87e9"
+ }
+}

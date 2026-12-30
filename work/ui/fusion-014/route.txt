@@ -1,0 +1,26 @@
+start (Resolve-Path work/output/Guybrave-0.1.4.cue).Path --wait 3600
+act --fast wait:630
+act --fast wait:180
+act --fast start:35 wait:185 start:35 wait:75 circle:35 wait:240
+act --fast circle:35 wait:370
+act --fast circle:35 wait:240 left:35 wait:145 circle:35 wait:245
+act --fast start:35 right:16 circle:35 wait:115
+act --fast circle:35 circle:35
+act down wait:450
+act --fast cross:30 cross:30 down:18 circle:30
+stop
+start (Resolve-Path work/output/Guybrave-0.1.4.cue).Path --wait 3600
+act --fast wait:950 start:35 wait:190 start:35 wait:75 circle:35 wait:270
+act --fast circle:35 wait:360 circle:35 wait:240 left:35 wait:155 circle:35 wait:245
+act --fast start:35 right:16 circle:35 wait:155 circle:30 circle:35
+act down wait:340
+act --fast cross:30 cross:30 down:18 circle:30
+act --fast cross:30 cross:30 wait:165
+act --fast right:520
+act right wait:245
+act --fast wait:145 circle:35 wait:210 right:31
+act right:257 up+circle:940
+act --fast wait:240
+act --fast circle:30 circle:30 circle:30
+act down down wait:250
+stop

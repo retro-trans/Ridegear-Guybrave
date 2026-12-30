@@ -1,0 +1,102 @@
+{
+ "MSGDAT/VS_MSG.DAT:0:100": {
+  "en": "Choose a mode.",
+  "sha256": "4abb769655a709dea4b118fdeedcd05eac5c86deafd22e797fe4bef2043e28b7"
+ },
+ "MSGDAT/VS_MSG.DAT:0:101": {
+  "en": "Fight!",
+  "sha256": "eda075a0ccad0f389376f148f1a0f3c864745613866bf7dd2827b082ac5fc060"
+ },
+ "MSGDAT/VS_MSG.DAT:0:102": {
+  "en": "Colosseum message 3",
+  "sha256": "ee0006cab064a58dfc5915bd51219d6797a4fefbd9829cab8628ac43873b31ee"
+ },
+ "MSGDAT/VS_MSG.DAT:0:200": {
+  "en": "Ken's favorite Ridegear is a well-balanced machine.",
+  "sha256": "c2cf37527c69e8498ef189f7ed0d3884725e4646f03ee36f55c1401d56c55b65"
+ },
+ "MSGDAT/VS_MSG.DAT:0:201": {
+  "en": "Scully's Ridegear combines speed with a huge ammo supply.",
+  "sha256": "db4d0a423549f0c76d15f299bd3f863abbd16e1820bfa3af5a79c5b7fa69e49d"
+ },
+ "MSGDAT/VS_MSG.DAT:0:202": {
+  "en": "Raiden's Ridegear is built for raw power.",
+  "sha256": "305815d3a2838e5e50643d4aede6186bbc0f57b7b0f62d5a632deb297d7abfc0"
+ },
+ "MSGDAT/VS_MSG.DAT:0:203": {
+  "en": "Jonny's Ridegear is built for speed.",
+  "sha256": "865b1c998e22133d4a21cc8ed24e93a36640066fab2d670c5573bcb90033f5e8"
+ },
+ "MSGDAT/VS_MSG.DAT:0:204": {
+  "en": "A pre-MM War relic in museum condition, kept in top shape.",
+  "sha256": "81a6a20852e670889dd2ed6931e661ee44fa39589741cc6437d219b77b692559"
+ },
+ "MSGDAT/VS_MSG.DAT:0:205": {
+  "en": "An old work rig still common on building sites. Crews love it.",
+  "sha256": "09b5554e545d7b8de629bb4f8d537d02e84a49144381beb9b02517a9c3bee4ef"
+ },
+ "MSGDAT/VS_MSG.DAT:0:206": {
+  "en": "Earth built this versatile rig from parts of the Colossus.",
+  "sha256": "241375d1a666109fddac93d161200b248e347dfcd62b552d450be055cdb53082"
+ },
+ "MSGDAT/VS_MSG.DAT:0:207": {
+  "en": "Its burly arms give this Ridegear an edge in a brawl.",
+  "sha256": "ba0bd04be1adbbdc59b972a3b71d79d5d93d316b804209c97e8e2b9252a2d443"
+ },
+ "MSGDAT/VS_MSG.DAT:0:208": {
+  "en": "The war ended before this promising lunar ground unit saw combat.",
+  "sha256": "a5e9a0f878e2f1974a4e48e827076cd4093eb9bf25dd48990ad3a15cc2cc4a4a"
+ },
+ "MSGDAT/VS_MSG.DAT:0:209": {
+  "en": "An unmanned guard bot from a lunar battleship. The crash sent it on a rampage.",
+  "sha256": "a9ad6c174363aba2e6b13ce75fa7100cf9347848953d3ee0aa801e262bf8b18f"
+ },
+ "MSGDAT/VS_MSG.DAT:0:210": {
+  "en": "Col. Dahar's Orbital Gear is the finest Mars can build.",
+  "sha256": "a40368f346f15119388bdde5a1810d4e95227a42b0ccb7dd32933bced68c7b7b"
+ },
+ "MSGDAT/VS_MSG.DAT:0:211": {
+  "en": "Martian commander Gegen's rig has upgraded armor and guns.",
+  "sha256": "c527fbf81e4203c73c387840905af6627bf70efd6ab7d891afad7589e5273242"
+ },
+ "MSGDAT/VS_MSG.DAT:0:212": {
+  "en": "Mars churns out these powerful Orbital Gears for the front.",
+  "sha256": "ad071004cfe7f51894686edd41396f2feff84967c92e10a0445b02d9cad5adcc"
+ },
+ "MSGDAT/VS_MSG.DAT:0:213": {
+  "en": "This guard bot uses Elixir tech to defend the unfinished Elixir.",
+  "sha256": "77fd49728665573017ab4e39ee81eb9716fafa6f61f6ac18e3890c2081be059e"
+ },
+ "MSGDAT/VS_MSG.DAT:0:214": {
+  "en": "Dr. Kemoo's pet project, it seems. It's too small to brawl.",
+  "sha256": "6cdb9a28c368d535187af6b4e0e6beeb4d0a81a6b9744a89251a4f0289c846d9"
+ },
+ "MSGDAT/VS_MSG.DAT:0:215": {
+  "en": "An old bot built to service a ship's engines. Still strong!",
+  "sha256": "66fa37095ad6dc62485e6891866840ffcd107e9c79756cef5c44aeb8eed4ce3a"
+ },
+ "MSGDAT/VS_MSG.DAT:0:216": {
+  "en": "The sporty Ridegear kids dream of. Best for cruising, not combat.",
+  "sha256": "52612399247e6dadd447423c23c1b07a6f9f12682ccb1eed69f454ddf509a78d"
+ },
+ "MSGDAT/VS_MSG.DAT:0:217": {
+  "en": "Congrats! Black Brave unlocked!",
+  "sha256": "d59e5fe6d40ffcb00953b8b203054b72e1744022ec3cad69c98c2f801006677d"
+ },
+ "MSGDAT/VS_MSG.DAT:0:218": {
+  "en": "Congrats! Black Harpy unlocked!",
+  "sha256": "bf9ebcbb69b8c39055b42336e77575674c7919280406cb440b647dbc6df9ba3b"
+ },
+ "MSGDAT/VS_MSG.DAT:0:219": {
+  "en": "Congrats! Black Cycrope unlocked!",
+  "sha256": "e30ed23b3fad7fec29f25f74245ff96524e759d35fec2ae796e729f74338b4ad"
+ },
+ "MSGDAT/VS_MSG.DAT:0:220": {
+  "en": "Congrats! Black Edge unlocked!",
+  "sha256": "1f59f9454544b5e6b00b231d9b71edb3b7752b67952528d4937d465a1fd66c13"
+ },
+ "MSGDAT/VS_MSG.DAT:0:221": {
+  "en": "Dahar rides this upgraded Zauel with heavier armor to get his revenge.",
+  "sha256": "195bdb7dbf7118720c9452fdf713182a0981a14f5bfac0f3b21b53f71443c140"
+ }
+}

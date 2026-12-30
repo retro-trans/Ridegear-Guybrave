@@ -1,0 +1,74 @@
+{
+ "SHPDAT/SHI1.DAT:0:100": {
+  "en": "Welcome to Shields! Weapons matter, but don't neglect your shield.",
+  "sha256": "1d1920eb307a0b96f201365cf139ea35bf232d016ef88503e5675731574d9d45"
+ },
+ "SHPDAT/SHI1.DAT:0:101": {
+  "en": "Pick one. Quick!",
+  "sha256": "544b36b57b8aa97509849d85160b13e7c936c7c32dcb958d7d0a7838010402a4"
+ },
+ "SHPDAT/SHI1.DAT:0:102": {
+  "en": "Good eye. ~|That's~ Mec.",
+  "sha256": "b2a4a859ff66276865ceab253ee3592a2c65f6fa1edb867930fd621375551c40"
+ },
+ "SHPDAT/SHI1.DAT:0:103": {
+  "en": "Sold! Equip it.",
+  "sha256": "e69e1ccee18feca89f7242e387dbcc026b2c236a9c8e59d58f45515191f36bc1"
+ },
+ "SHPDAT/SHI1.DAT:0:104": {
+  "en": "Quit? Hah.",
+  "sha256": "3e2a2c53a1415a7179b0cbcb20d27e2835a9f6270e3eed7bcdb3bf98c3f65716"
+ },
+ "SHPDAT/SHI1.DAT:0:105": {
+  "en": "Selling what?",
+  "sha256": "f389603cad6acd5418494a7b1caa8246b0e12bfe82dc9c09e08bc6de9ec7d7e6"
+ },
+ "SHPDAT/SHI1.DAT:0:107": {
+  "en": "Thanks.",
+  "sha256": "17b64bef5e31d059eb5dae052c67065c5e57e7a6dc6393dbb594b4b6e0bd1faa"
+ },
+ "SHPDAT/SHI1.DAT:0:108": {
+  "en": "Quit? Hm.",
+  "sha256": "2336c246cd6f4242e44a48df746a2a75c0ed8a8bd4cdf40e345959200966c3d0"
+ },
+ "SHPDAT/SHI1.DAT:0:109": {
+  "en": "Come back. Stay safe.",
+  "sha256": "b78566ad82d07955b5697df01439dc560908964ad74c0c08ec1846db64f8d964"
+ },
+ "SHPDAT/SHI1.DAT:0:110": {
+  "en": "Buying more? Hurry.",
+  "sha256": "179dbcb58365a0cc441bcaa9248ec522f57c53321f60ee26145d11059e7c77ee"
+ },
+ "SHPDAT/SHI1.DAT:0:111": {
+  "en": "This one?|Yes|No",
+  "sha256": "34f27f135808b07c7b8b1b028364fa5bdf9a4f17b388ce84e633926c809f54b1"
+ },
+ "SHPDAT/SHI1.DAT:0:112": {
+  "en": "Sell more?",
+  "sha256": "da7feb690bfe845283ceac9df2e175416b56e11a977cedaa20f37aa0f9f50b22"
+ },
+ "SHPDAT/SHI1.DAT:0:113": {
+  "en": "What else?",
+  "sha256": "6152cbdfa89e6342c40336e47802d4782bbfccdeb73b8fc6f6fc3f67a4005dea"
+ },
+ "SHPDAT/SHI1.DAT:0:114": {
+  "en": "One's enough.",
+  "sha256": "3575e942e6bbb9a8f9a7fa09b9e440db6853eccb9a45fea3b8b08d5cb082e59f"
+ },
+ "SHPDAT/SHI1.DAT:0:115": {
+  "en": "Can't hold more.",
+  "sha256": "2534e2b82966ad6ed144091c7c9c367c61f70c5454b5962902efb8cc80b63cf6"
+ },
+ "SHPDAT/SHI1.DAT:0:116": {
+  "en": "Not enough.",
+  "sha256": "62c6d6a48873747ec258e75a2b5148ae010817dc99129c69a151f843f85d27ac"
+ },
+ "SHPDAT/SHI1.DAT:0:117": {
+  "en": ", how about you?",
+  "sha256": "d92b99bcab01b71251d1f65b231828d7665c3868eb430c33963d7d11725d2f4e"
+ },
+ "SHPDAT/SHI1.DAT:0:118": {
+  "en": "|I'll pay~ Mec.",
+  "sha256": "571f07291d7f0079f4052cf6a04b93b29769b4ef35d8b195fb2792fde812cc9e"
+ }
+}

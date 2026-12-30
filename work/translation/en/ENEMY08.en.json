@@ -1,0 +1,118 @@
+{
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1000": {
+  "en": "Training pays off!",
+  "sha256": "c5cdf43e328bb467096f87facd0ddba126e414e08d06cf2407380dfaadd01398"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1002": {
+  "en": "Direct hit!",
+  "sha256": "8e242a3b1b0ed214d411e427dd393d64b0137f1838077acb9705d2ea5a61a173"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1004": {
+  "en": "Learn your lesson!",
+  "sha256": "cf9a75586269e2522446f5f19aad3a74bc26f2ca0bb4af163eb84d2056319d80"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1006": {
+  "en": "I hit it!",
+  "sha256": "d2c5dadc2e5548e7c8d1d223fd1b9e973bba63e7ddd10ee6d948f73eb74b0c0e"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1010": {
+  "en": "A mere Ridegear?!",
+  "sha256": "d2fa2b30f8951d8de3fc32a9971bf6cf523dbd44093a3f29385389e11c0e6c75"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1011": {
+  "en": "Impossible!",
+  "sha256": "ba9b972b9e8d20eb61675328410e2e48a5ff8a6a268f9acb2d160c9b1eed8dd3"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1012": {
+  "en": "I slipped up!",
+  "sha256": "9945c1277d5f225d8bee9713face58e3496d135f38cba9218041a402f867cbd0"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1013": {
+  "en": "Minor damage!",
+  "sha256": "9189b4396f2bdf54ab347492759ff1606347f62375eb76048a2f8f7294047a13"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1030": {
+  "en": "M-my Emperor!",
+  "sha256": "4a8a8f196037e515ca15e723954c0b64ef92d5c70f13a1136dcb404b9c76479d"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1031": {
+  "en": "D-damn Earthlings!",
+  "sha256": "e0c33465e6c30623eee9f214c04220d0050f3b338c074f25018e9d3fc0ff7c21"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1032": {
+  "en": "Gaaah!",
+  "sha256": "2f6bff1d41c6ae1150df47bd3efba37d5f055e431f6f08b26d98c1a11d3e415e"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1033": {
+  "en": "C-Colonel!",
+  "sha256": "5d6cc4f4815d0c2aaa77913073fc3f3de3287d5d522b142a339d0abd59c969cd"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1090": {
+  "en": "Enemy caught!",
+  "sha256": "b7d42787fa0d4e9c9225f947526c4d45ed84a0ba003d39d33f41c2bd5dac6fab"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1092": {
+  "en": "Restrained!",
+  "sha256": "a035d5909f0930ac0076190dc8e7b264d676ba85c74b8953ed9881efdbab9963"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1100": {
+  "en": "Disabled!",
+  "sha256": "75bc189c38f775343c1aea410376217242e8a86eed877ae4b3c6c9314b7d4fa2"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1102": {
+  "en": "W-what?!",
+  "sha256": "d0e11871ff4ef0738a7238f5b6596a515d5b408925e52e988427bae05b0be776"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1020": {
+  "en": "I did it, sir!",
+  "sha256": "ae8f6edb50f9d25ae88af19906935531cf29bdf04fad7367eb66f05cc527b83a"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1022": {
+  "en": "Glory to Mars!",
+  "sha256": "5081965706c7fd8b99f4e3d564126bf9a19d8b565ca4f5b7e139c76f89b85c05"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1040": {
+  "en": "To~!",
+  "sha256": "e8317074d84c8abd28dc58cc9a77d02974a2bd11bde8ddb6395206eed5b9fdb6"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1042": {
+  "en": " set!",
+  "sha256": "6b61430956fc5d942441fbf0ce31c8035ebfa6b24b30520409ff599e84e24a6f"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1050": {
+  "en": " ready!",
+  "sha256": "bc4d4be9548e0bcf805183979a864b854db89e2aed93bb455d5a56dfc1e23c0d"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1052": {
+  "en": " cleared?",
+  "sha256": "2b45372e6426b11053f5d087e4d8f948c4840db886edd36c40879818178a9e06"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1060": {
+  "en": "Dash!",
+  "sha256": "1388d55c4496196d0a7dcaf783f65b3bbfa81ce5d75d31874c5bc89193896ec1"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1070": {
+  "en": "Jump!",
+  "sha256": "b33ca22cbf72aaa5ca7fda7f3549ea0b3f1a021dba61f30afeeb725792ac5b5d"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1150": {
+  "en": "Damn! No power!",
+  "sha256": "fa3c3f702d1b1bb3e4595f8d41b0cb09ddc22450a0d512adbed5dca85dd8d285"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1080": {
+  "en": "I did it!",
+  "sha256": "710703d9bbffdabbd18e1e4d43737aa2380295ec8579b919c1ec92fe287e8526"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1110": {
+  "en": "Dammit!",
+  "sha256": "67fe83e24b0b1ad8a2b753d3dec78c238fa3b4853d558fd95e43d53243ae5ab5"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1130": {
+  "en": "Take this!",
+  "sha256": "7e80155fc6804a4e61c346d6260eb26c10bd0059a7f4a36df432afaa29be773d"
+ },
+ "GEARDATA/M_GEAR/ENEMY08.MDL:2:1140": {
+  "en": "Tch! No ammo.",
+  "sha256": "f58463b77be6ca004d6190d5025866ad4e1edffa88a77aaaa8b848c7d597b9f4"
+ }
+}

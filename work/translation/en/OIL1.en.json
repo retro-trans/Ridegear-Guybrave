@@ -1,0 +1,34 @@
+{
+ "SHPDAT/OIL1.DAT:0:100": {
+  "en": "Welcome to the energy station.~ Mec for a|full tank.",
+  "sha256": "dc47b3b4f2943a89a2f1113f420a63e2f115d087ddf6c231f5972f25e3b4ccf1"
+ },
+ "SHPDAT/OIL1.DAT:0:101": {
+  "en": "Charge up?|Yes|No",
+  "sha256": "959629d099b78482a6c50f8083f212ca27efbcd8172bc6d6bd0809ecb51806eb"
+ },
+ "SHPDAT/OIL1.DAT:0:102": {
+  "en": ".~.~.~.~.~. Full!",
+  "sha256": "ea149cceb29fd4177c505117ef858ee5ebbdb48b0663ea1d3c524a9724d1cf7c"
+ },
+ "SHPDAT/OIL1.DAT:0:103": {
+  "en": "Come again.",
+  "sha256": "abfa0d82ba7b2a393f1aea786b5d8601a82f915360811d0e8f9f1de7c216dc09"
+ },
+ "SHPDAT/OIL1.DAT:0:104": {
+  "en": "No need.",
+  "sha256": "8d494bedb5c76d41798bd80794185b72a4afcb9c0d66a85e33043bcd0075e490"
+ },
+ "SHPDAT/OIL1.DAT:0:105": {
+  "en": "Error: low funds.",
+  "sha256": "7443a3ee3bf7dfe30886e63cc9931a46b9112a75cfa8233339e8597a8bbe9e70"
+ },
+ "SHPDAT/OIL1.DAT:0:106": {
+  "en": ", well?",
+  "sha256": "2d061b4eec53e5d61f6413cc46039080be46b09e8d8b3d25fefa84b0620b9b8a"
+ },
+ "SHPDAT/OIL1.DAT:0:107": {
+  "en": "Superconducting generator. Handle with care.",
+  "sha256": "f2762980cde282dddfd6f96602a99e3b5af6b78bc29a162c6b493c5cb58580d3"
+ }
+}

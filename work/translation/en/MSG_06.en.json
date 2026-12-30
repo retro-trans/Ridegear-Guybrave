@@ -1,0 +1,94 @@
+{
+ "MSGDAT/MSG_06.DAT:3:1300": {
+  "en": "A sturdy shutter seals the way.",
+  "sha256": "8d3269187db2ed69217c872c334d97b724c44aa1b4caa073b98caa219457c27d"
+ },
+ "MSGDAT/MSG_06.DAT:3:6010": {
+  "en": "No! Momolita!~Don't go that way!",
+  "sha256": "3386812eb4ecad18c04808e666493ddd47453981f257bd03787fbbbd4747af3f"
+ },
+ "MSGDAT/MSG_06.DAT:3:6011": {
+  "en": "Guy, were you waiting?~Let's go see the Elixir together.",
+  "sha256": "ff7e97da04eb1871b1e1af38f6a7b5effcf0d8e26f4f1fd08a92d20306124180"
+ },
+ "MSGDAT/MSG_06.DAT:3:6012": {
+  "en": "No! Don't!~Momolita!",
+  "sha256": "a912c43cc668895598d94b88364e93102e36bec82302ef129348729442ec9af1"
+ },
+ "MSGDAT/MSG_06.DAT:3:6020": {
+  "en": "Don't, Momo!~I said don't go that way!",
+  "sha256": "f81646acd7fb7b444350e07afd57cef3183a527d231063f7237bedc359e4eb05"
+ },
+ "MSGDAT/MSG_06.DAT:3:6022": {
+  "en": "No! I said no!~Momolita!",
+  "sha256": "de5a65ef55816dfbbe37d9ee305d5a39f5c73ed1595d587c18f7c1d328819aa0"
+ },
+ "MSGDAT/MSG_06.DAT:3:6030": {
+  "en": "Stop, Lady Momo!~You mustn't go that way!",
+  "sha256": "e20edc6f08a871469a48ede17c7b4b44f0a033b81f0917d7ad2b2e24eff9c4a8"
+ },
+ "MSGDAT/MSG_06.DAT:3:6032": {
+  "en": "No! Stop!~Momolita!",
+  "sha256": "90a62d3063fbdf3c4420cdf1f478edc087203cd143cdb914df64bfea6ac06edb"
+ },
+ "MSGDAT/MSG_06.DAT:3:6040": {
+  "en": "Wait, Momolita!~Don't go that way!",
+  "sha256": "739dd6194e1e794433d85d59464c9c16a223b603abc786b12fe118769afdb04e"
+ },
+ "MSGDAT/MSG_06.DAT:3:6051": {
+  "en": "I've been waiting for you.",
+  "sha256": "e6c270bc17169fa915a255284d162c0fcfe2246c3079c9dfeb95c088f5ed7a4f"
+ },
+ "MSGDAT/MSG_06.DAT:3:6053": {
+  "en": "Since the Colossus lost the ability to fly, only you spoke to me, Momo.",
+  "sha256": "e269418f57d16ca6d888867cacb174b66faca730ba954d1b270b96d72d0a7915"
+ },
+ "MSGDAT/MSG_06.DAT:3:6055": {
+  "en": "I'm glad you're well.",
+  "sha256": "4160bdc4c35b39cbc1b1ffb026b6888e62626ce1072e22f59a16efce5b6fd585"
+ },
+ "MSGDAT/MSG_06.DAT:3:6057": {
+  "en": "The days were dull for a navigation computer like me.",
+  "sha256": "fe94dc0ffaad3201cc9000e0001ca6be50767c9ff1620785b94c37a991a7521b"
+ },
+ "MSGDAT/MSG_06.DAT:3:6059": {
+  "en": "But talking to you put my mind at ease.",
+  "sha256": "380e96025d2d6f0ff926d24426cf7dd4f40a7e4add1e9c64ab2e4b6502a9d3fd"
+ },
+ "MSGDAT/MSG_06.DAT:3:6061": {
+  "en": "Please take the mind module.",
+  "sha256": "5fce9c2139d32817fe5312a0eb96bfda5e0d0aa8e46055d4c1c2d2caf7f51bb1"
+ },
+ "MSGDAT/MSG_06.DAT:3:6063": {
+  "en": "At last, I can fulfill my purpose.",
+  "sha256": "a324b8eff502f26153d9c75fe63a7094c4adc4661eb7d2c978d4c34865cb5689"
+ },
+ "MSGDAT/MSG_06.DAT:3:6065": {
+  "en": "I'll get your module to the Elixir. I promise.",
+  "sha256": "4d9aa2b32b6d8eba8d8f2001b6950caa579af2cbca2ac8d515a49537d3fcec13"
+ },
+ "MSGDAT/MSG_06.DAT:3:6067": {
+  "en": "Thank you.",
+  "sha256": "07ea199c3885c0f5e965272a2e4ff00ab7afa2d4c63869f1d29ab8b98e9fee1f"
+ },
+ "MSGDAT/MSG_06.DAT:3:6069": {
+  "en": "I pray you complete your mission safely, Momo.",
+  "sha256": "d78776a9b380d877226dde4e8eea09424b7f419d8f3d9dafd81e1a4257c1b0f0"
+ },
+ "MSGDAT/MSG_06.DAT:3:6071": {
+  "en": "I think I'll go to sleep now. For a long time.",
+  "sha256": "825437545b7caae02f3de39914ec07af87303311b7575bfecc86bd6b27cf1bf3"
+ },
+ "MSGDAT/MSG_06.DAT:3:6075": {
+  "en": "Shutting down all functions.",
+  "sha256": "08c4d43320e140545178e57b23f89f2bac1cd9e0a928b51a917da637fbae5fd7"
+ },
+ "MSGDAT/MSG_06.DAT:3:6077": {
+  "en": "Good night,",
+  "sha256": "62481d6121e73ea4040b966e0a876dd0a0b479b1eaa5e449e283ff4e0e580edd"
+ },
+ "MSGDAT/MSG_06.DAT:3:6078": {
+  "en": "Momolita.",
+  "sha256": "b44f571620a4d9c255038737f88e5792812b8238d04bedcaef1ef8fd1f927f2a"
+ }
+}

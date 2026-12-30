@@ -1,0 +1,78 @@
+{
+ "SHPDAT/HWE1.DAT:0:100": {
+  "en": "Hey! Welcome to Hand Weapons! A gear's only as strong as its weapons!",
+  "sha256": "552190b6f3dbc490793c824964d80fbf5702795b791805329e767d34e4506a89"
+ },
+ "SHPDAT/HWE1.DAT:0:101": {
+  "en": "Take your pick. Which one?",
+  "sha256": "54b66b491234af8547d11ef5ddcda33939696b406b0212392afbc42332e1e608"
+ },
+ "SHPDAT/HWE1.DAT:0:102": {
+  "en": "Hmm... ~|How about~ Mec?",
+  "sha256": "1ab54c802dbbecc66ab0317102d6939bbd60dbeea5de67c0c84308d1342143b5"
+ },
+ "SHPDAT/HWE1.DAT:0:103": {
+  "en": "Here! Take care of it. Thanks!",
+  "sha256": "d9e514559bc91d8b8a64dacfb14c6b3e143161c054d0876e6e09d6cc3d9698e0"
+ },
+ "SHPDAT/HWE1.DAT:0:104": {
+  "en": "Take your time.",
+  "sha256": "746aed8b3b4714dcd3415146bf71a72b2521b9efe6b24cf6faa7538455811060"
+ },
+ "SHPDAT/HWE1.DAT:0:105": {
+  "en": "Selling something?",
+  "sha256": "a3ebe58fe612b00d14dffa75883df8e63c59e50334b1801e75225e0949241fee"
+ },
+ "SHPDAT/HWE1.DAT:0:106": {
+  "en": "Buy|Sell|Leave",
+  "sha256": "9be10bfa29c924624ddc3f67eaad970987cc445fd1321023233f2adcf8e8add3"
+ },
+ "SHPDAT/HWE1.DAT:0:107": {
+  "en": "Thanks! Bring me more!",
+  "sha256": "5ae624cedb33ee2ac93532424f48a5652dc80dd271741ad557520871974add36"
+ },
+ "SHPDAT/HWE1.DAT:0:108": {
+  "en": "Changed your mind?",
+  "sha256": "c06dfdba18ef8c9037dba18d15b25663d131fe9f3629d540d64412f54b59011d"
+ },
+ "SHPDAT/HWE1.DAT:0:109": {
+  "en": "See you again!",
+  "sha256": "7408a4130e569251ac739af0ded387f1b61ab1633d773d3f8f621677d15bd29e"
+ },
+ "SHPDAT/HWE1.DAT:0:110": {
+  "en": "Need anything else?",
+  "sha256": "615eb53703d071c08dd6400de6a1b11eb1be4a1a4b4b91169f6a09c31235046f"
+ },
+ "SHPDAT/HWE1.DAT:0:111": {
+  "en": "Is this right?|Yes|No",
+  "sha256": "49d6a1919b73cd0f387d0ebdf57438e6b97f16f9b65ecc07452f60838c815e8e"
+ },
+ "SHPDAT/HWE1.DAT:0:112": {
+  "en": "Anything else to sell?",
+  "sha256": "8cbd75b421d11e81a7465668fcd5af2f79fac33f60c2eb8bb3de75a6c1c592e8"
+ },
+ "SHPDAT/HWE1.DAT:0:113": {
+  "en": "Anything else?",
+  "sha256": "c053101588ebc1df3be9acda906ba3a940e6d4a2a8047984c8de8d689e269501"
+ },
+ "SHPDAT/HWE1.DAT:0:114": {
+  "en": "You own one. Sorry, I can't sell you another.",
+  "sha256": "4cf3ce611a40eba60d7d43b87ab6107c706d58846addcf42db18ba590eb21b49"
+ },
+ "SHPDAT/HWE1.DAT:0:115": {
+  "en": "You can't carry more.",
+  "sha256": "8b028486816964d96ab4932f6fa468f39b40c20a7bae7db6905ccb554b9f0eb6"
+ },
+ "SHPDAT/HWE1.DAT:0:116": {
+  "en": "You're short on cash.",
+  "sha256": "c1b6c6febf565d22be8c8bd58249ac81ebf22191e7b19eb897cc96b594b60194"
+ },
+ "SHPDAT/HWE1.DAT:0:117": {
+  "en": ", shopping too?",
+  "sha256": "36c56b63dffc484cbe5133711c6aecb822cc42ca6cb4939e69d724b28c188fb6"
+ },
+ "SHPDAT/HWE1.DAT:0:118": {
+  "en": "Hmm... ~|I'll pay~ Mec. Deal?",
+  "sha256": "d5e8b77ba664c6a23e514473c7734cee24f4c1741eb39ae625b39df74fadd310"
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "MSGDAT/MSG_00.DAT:2:200": {
+  "en": "Unequip",
+  "sha256": "c8335df3ce6e5387d2c7b9a3cc91eba15c60f13516d4530ac7e18d6096106671"
+ },
+ "MSGDAT/MSG_00.DAT:2:201": {
+  "en": "Looks like scrap plumbing. Hardly a hero's weapon...",
+  "sha256": "48fc069aadf99da6db7e7b8ce9f2cac0de51c685ea5b780dba5e31329e35b069"
+ },
+ "MSGDAT/MSG_00.DAT:2:203": {
+  "en": "A Ridegear revolver for practice. Little use in combat.",
+  "sha256": "6c4fac4d958f07b39cc62b0d5b67d5fc8af60a62f995691dcc8d980e597d856b"
+ },
+ "MSGDAT/MSG_00.DAT:2:204": {
+  "en": "A short, light beginner's knife of hard aluminum. Weak but popular.",
+  "sha256": "b17db41def23052458173ab481f2744b903b3e6d2732a7fa5a50206b3bd4ff7b"
+ },
+ "MSGDAT/MSG_00.DAT:2:205": {
+  "en": "An automatic pistol. Poor against thick armor.",
+  "sha256": "e4dbe51a91ef7249ed7b6358be5308dcfcd5bd7c3c259454724b30a7dfb487b3"
+ },
+ "MSGDAT/MSG_00.DAT:2:206": {
+  "en": "A hefty, rugged chrome-moly knife used as a military sidearm.",
+  "sha256": "4fe88f6d26b651d12e58e71c6a17b154c28078d65a3ed7723ae8cdb75c744b2a"
+ },
+ "MSGDAT/MSG_00.DAT:2:207": {
+  "en": "A cheap, simple submachine gun that sprays bullets on full auto.",
+  "sha256": "6078098b6cec0a498a320f4bfa9fa225a8db28fa6ab36fa4c29a2973dcc7d5f5"
+ },
+ "MSGDAT/MSG_00.DAT:2:208": {
+  "en": "A common titanium alloy sword with decent reach.",
+  "sha256": "55640f6ddcd05abc19063fc3378d17ed794ff165cba679f3058423456f3514c4"
+ },
+ "MSGDAT/MSG_00.DAT:2:209": {
+  "en": "A Ridegear axe. Slash with the thick blade or throw it like a boomerang.",
+  "sha256": "20ce4f3dc5654f0493bacab2ef5bb26f7cecc6baf16812a1889c2a4aa7d915c0"
+ },
+ "MSGDAT/MSG_00.DAT:2:210": {
+  "en": "A metal fiber whip with the reach to hit distant foes.",
+  "sha256": "50fd95671f219b9714ba76c0ad02932fac28015b1d6e4957fa2b4644bcf75d31"
+ },
+ "MSGDAT/MSG_00.DAT:2:211": {
+  "en": "The cheapest laser. Its weak emitter can't fire continuously.",
+  "sha256": "a1063eb504e8b0948bf8e080cfe3c3cabd969eb70bf0ee056daaf88ebc1dfedc"
+ },
+ "MSGDAT/MSG_00.DAT:2:212": {
+  "en": "A powerful rifle-sized laser. Fires for only ten seconds at a time.",
+  "sha256": "821959fab8679be95015dc6ee3106e18cebcfacc9c6aaf56963dfa5d2375e468"
+ },
+ "MSGDAT/MSG_00.DAT:2:213": {
+  "en": "A yo-yo on an electric wire. Punches right through foes.",
+  "sha256": "cfe61afd284a75b86ff31b4aa2aaded9d1faac8dd2e75ff3eba4d3d04c78d6f6"
+ },
+ "MSGDAT/MSG_00.DAT:2:214": {
+  "en": "A hard plastic rod. Its 150,000-volt T-wave disables enemy gears.",
+  "sha256": "9cc249fa4de0fd6329115c326dd320576f98b16e172952c44706805129d75cff"
+ },
+ "MSGDAT/MSG_00.DAT:2:215": {
+  "en": "Its scattershot rarely misses, but it's too heavy for quick shots.",
+  "sha256": "4c69d9181c3c6c346299e0db95f63ef66e4628b8b2794893acdb9b2b1f7893d2"
+ },
+ "MSGDAT/MSG_00.DAT:2:216": {
+  "en": "Charge with the thick blade out front. Works well with a dash.",
+  "sha256": "003026eba184fc4f5a60601bc3be819a13706048421bd84713fa02c4cd8b864a"
+ },
+ "MSGDAT/MSG_00.DAT:2:217": {
+  "en": "Huge and blunt. Its wide, heavy blade crushes armor.",
+  "sha256": "0ce6363f124985d6721d2a51c26de1856ca45c90b0dacc61c3bc30195af918cf"
+ },
+ "MSGDAT/MSG_00.DAT:2:218": {
+  "en": "Swing the weight on this short chain flail for a crushing blow.",
+  "sha256": "ae1c399aed7151f301fce17b2c6ab448c233432feea2027b86e20c2276e56f08"
+ },
+ "MSGDAT/MSG_00.DAT:2:219": {
+  "en": "A logging tool modified to shred enemies with a vibrating blade.",
+  "sha256": "2a5bea6a04af1f52552460ed21f3cecec684b7bed14660b1113626d9e1bda29f"
+ },
+ "MSGDAT/MSG_00.DAT:2:220": {
+  "en": "The strongest axe. Its searing blade burns through armor.",
+  "sha256": "28170520846ec44c8dc566a3f311c660379eb14dcdaad4304fcaa7b75285b2f8"
+ },
+ "MSGDAT/MSG_00.DAT:2:221": {
+  "en": "Two high-speed steel rods linked by a chain. Deadly up close.",
+  "sha256": "2cf86b1d58ca95692b68a1fbd488ba83ba73749c743836ac914e109d7dff7691"
+ },
+ "MSGDAT/MSG_00.DAT:2:222": {
+  "en": "A powerful beam sword. Easy to use but pricey.",
+  "sha256": "4b0a1433522b6ccf395f20afd96d9820858bac28b1d8a7cecedf6adcf84d2c75"
+ },
+ "MSGDAT/MSG_00.DAT:2:223": {
+  "en": "A massive handheld laser cannon. Fires a continuous beam.",
+  "sha256": "6bdcb5eeb5899d59d2188b8902be6a36fdbef0a08f0fa2af1f8c96546873a618"
+ },
+ "MSGDAT/MSG_00.DAT:2:224": {
+  "en": "Throw a spinning ring of light. Said to be alien technology.",
+  "sha256": "2158670bde0a0e421ef06ea72d153764cd35da710955ce07c723ac006245b705"
+ },
+ "MSGDAT/MSG_00.DAT:2:225": {
+  "en": "Launch a cyborg eagle from your arm like a falconer.",
+  "sha256": "4db96d8099b5b3a23dd427f7f17958e7422670a7a3d40de894c1355df1deffc1"
+ },
+ "MSGDAT/MSG_00.DAT:2:226": {
+  "en": "A mining tool turned weapon. The huge drill splits solid rock.",
+  "sha256": "fe64f7acdce1cfe63eceb06934553abf2b67d3ccbe4261da1e7715766be55f68"
+ },
+ "MSGDAT/MSG_00.DAT:2:227": {
+  "en": "Every pilot's dream. A long beam blade that cuts military armor.",
+  "sha256": "e15095101dd50a4ab8d6dab2fa18cf8b7c6ad204913ce1fed4dc70ad819edf38"
+ },
+ "MSGDAT/MSG_00.DAT:2:228": {
+  "en": "A wicked scythe. Lucky you! Only enemies get to use this.",
+  "sha256": "df134161a3ea84289d1b8ea816d071efceaa73e1bb1616f551ac2c20b322a581"
+ },
+ "MSGDAT/MSG_00.DAT:2:229": {
+  "en": "This motorized Gatling gun shreds armor with unrivaled speed and power.",
+  "sha256": "e32dad5f9c77ea321f2aea9e1759d168d50c9aab0cc62aa9524fd9e64d02c045"
+ },
+ "MSGDAT/MSG_00.DAT:2:230": {
+  "en": "A katana of amazing reach and power. Said to house a legendary pilot's soul.",
+  "sha256": "4d540e1dbd860ca0321416fc0a43f1926f4fc46357c897c1b7557cbc03bdbf13"
+ },
+ "MSGDAT/MSG_00.DAT:2:101": {
+  "en": "A cheap light machine gun. Slow, weak and inefficient.",
+  "sha256": "00cc7b03561ec1bdf4f94e146b67d64ab076543b4a020f85d7f536286d67d25c"
+ },
+ "MSGDAT/MSG_00.DAT:2:102": {
+  "en": "One rocket flies straight and explodes at a set distance.",
+  "sha256": "e5e40eaa01f554364538e1a1a38fa4dbd6e529117154fd0773d78b3cdb07df52"
+ },
+ "MSGDAT/MSG_00.DAT:2:103": {
+  "en": "Fires two homing rockets ahead. Aim by line of sight.",
+  "sha256": "a7b8acdd45b9bc299d89d320ce2895cebdb3f0919906dc236a8f620b2b6f08cd"
+ },
+ "MSGDAT/MSG_00.DAT:2:104": {
+  "en": "An improved launcher. Fires two fast rockets at once.",
+  "sha256": "3540fd65b1e73f64bd48bd60e09ba0a01b55c3252ca35467d7db23cd99976e89"
+ },
+ "MSGDAT/MSG_00.DAT:2:105": {
+  "en": "A popular medium machine gun. Balanced and easy to handle.",
+  "sha256": "d039d4c236e152e59147814f33cca6d80999060718434929b321447fc7224744"
+ },
+ "MSGDAT/MSG_00.DAT:2:106": {
+  "en": "The weakest laser cannon fires a thin ruby beam.",
+  "sha256": "381178e28e16a8c36ccd253908c356998450d95464813ee0a74fd9e6539f0653"
+ },
+ "MSGDAT/MSG_00.DAT:2:107": {
+  "en": "Twin rotating ruby beams. Poor energy efficiency.",
+  "sha256": "453a79a02bf28d2cf4c2f291032e909921737732e98f255480e7ebc43349c0cb"
+ },
+ "MSGDAT/MSG_00.DAT:2:108": {
+  "en": "Three rockets spread for better accuracy. The most feared Dragon.",
+  "sha256": "8c058842c80d9ae3394a56a4f1953d7a76635f57d2d92ea74c4dc75074566288"
+ },
+ "MSGDAT/MSG_00.DAT:2:109": {
+  "en": "A spinning beam saw. Looks crude but packs a punch. An acquired taste.",
+  "sha256": "9323a3496fa8828dfcf42cb33ced17a5da8ffc495261266a05a1f3e9152bb9ef"
+ },
+ "MSGDAT/MSG_00.DAT:2:110": {
+  "en": "Six guided rockets track targets in a 180-degree arc ahead.",
+  "sha256": "2da7caa6cb58798a52e621aab45e169fb6d453bd304de548e6974bfca10696f2"
+ },
+ "MSGDAT/MSG_00.DAT:2:111": {
+  "en": "A thick particle beam with great power for the energy cost.",
+  "sha256": "ec894812506d17865b4ee90d1d071e628ca7874da1e40fadc1c64e8f542124dd"
+ },
+ "MSGDAT/MSG_00.DAT:2:112": {
+  "en": "A flamethrower that ignites a chemical spray to scorch armor.",
+  "sha256": "5801330cdb5f23d3fb15ef245cc3f7a261262c4c5da308d278e420a00b510a48"
+ },
+ "MSGDAT/MSG_00.DAT:2:113": {
+  "en": "A versatile heavy machine gun. The fastest electric Gatling.",
+  "sha256": "89414eaeb436875658cccfb27a256c27ac1e4c047b697db3d83b3ae0ddd48ac4"
+ },
+ "MSGDAT/MSG_00.DAT:2:114": {
+  "en": "One massive laser blast. Tremendous power at a huge energy cost.",
+  "sha256": "e3026ae0e6e01409ab8f004b54eb839faaf116543f0814d621315cfe7a626307"
+ },
+ "MSGDAT/MSG_00.DAT:2:115": {
+  "en": "Eight guided rockets track targets in all directions.",
+  "sha256": "9f727dfaf666c6094d52c25d8b01d69ee2e10f4d014fb1b0bb30cf0b53dc141a"
+ },
+ "MSGDAT/MSG_00.DAT:2:116": {
+  "en": "Short homing lasers. Top-tier power and price. How it works is a mystery.",
+  "sha256": "7342387d75e3d371ed75c2692d0e4466f0dda6293397455d70415952c2b14204"
+ },
+ "MSGDAT/MSG_00.DAT:2:117": {
+  "en": "A steam and motor-driven pile driver. Slow, but every hit counts.",
+  "sha256": "763b45a02205f3b6c4b4da864c9c91bffab06305231ae0e88d9b856a0704aafb"
+ },
+ "MSGDAT/MSG_00.DAT:2:118": {
+  "en": "Hits like a huge siege gun. Takes several seconds to reload.",
+  "sha256": "ba78e8c7be9ca26fe592bb53dacd1ad1ef5fe4b67f5110bcd37a8697b1c17217"
+ },
+ "MSGDAT/MSG_00.DAT:2:301": {
+  "en": "A built-in shield of shape-memory alloy. Cannot be sold.",
+  "sha256": "7f839d377bfc8f8d558a315186f6caed503c09f4692c67229ba4ca4b2d5f7a9b"
+ },
+ "MSGDAT/MSG_00.DAT:2:302": {
+  "en": "Jets of compressed plasma form this shield.",
+  "sha256": "9afbc611e52b2e9a5f56a5df18c1b122e8bfc02a022f95812ee67422199f6e74"
+ },
+ "MSGDAT/MSG_00.DAT:2:303": {
+  "en": "A mysterious photon shield that glows in rainbow colors.",
+  "sha256": "42a88689875dc219b28e76306249d0789b853949da149c97bca523118fcf9724"
+ },
+ "MSGDAT/MSG_00.DAT:2:304": {
+  "en": "A translucent photon sphere that protects you on all sides.",
+  "sha256": "eb51f3990cb175afa0193bb4be55b1ff664b74483599839372be6be2f0d108d0"
+ },
+ "MSGDAT/MSG_00.DAT:2:305": {
+  "en": "A gravity sphere shields all sides from physical and thermal attacks.",
+  "sha256": "932b8a07b2daac133ece858c9543721927ec860e96529c3239eb440836c03526"
+ },
+ "MSGDAT/MSG_00.DAT:2:400": {
+  "en": "Restores a little HP.",
+  "sha256": "2a91c96da659a92845fc15cf5f217883ed0b1ddb0d2ca31c12af8538d3c577e9"
+ },
+ "MSGDAT/MSG_00.DAT:2:401": {
+  "en": "Restores HP.",
+  "sha256": "31114bbb82e852ae1bf35eafdaf43d08a20b40735d2b1239cd60dfe9ae7f60d8"
+ },
+ "MSGDAT/MSG_00.DAT:2:402": {
+  "en": "Refills HP.",
+  "sha256": "e4080aba1ba2b91276e7365a69046e387c282c1de6591989d1c00d92378902db"
+ },
+ "MSGDAT/MSG_00.DAT:2:403": {
+  "en": "Restores a little EN.",
+  "sha256": "a0ad431d03a204b7c39950c28c6b96dac9c8720712be72738c4ea4322f811ac7"
+ },
+ "MSGDAT/MSG_00.DAT:2:404": {
+  "en": "Restores EN.",
+  "sha256": "aa54a95626389c64c09803991d873c605231e6bc657743c725c395e2e8b1a6e5"
+ },
+ "MSGDAT/MSG_00.DAT:2:405": {
+  "en": "Refills EN.",
+  "sha256": "b89c60cef32524c79a7edcd3b048e876fc50871d8ef3b20658fe4c1de3678883"
+ },
+ "MSGDAT/MSG_00.DAT:2:406": {
+  "en": "Restocks Bombers.",
+  "sha256": "8df18d0609fb9dce51a29509ad3e859c0b9a59b664065155d4420ae6ecc30dcf"
+ },
+ "MSGDAT/MSG_00.DAT:2:407": {
+  "en": "Restores HP and EN.",
+  "sha256": "87d208fd013b679f013f0c3b2ff5293ba1df7e5ed1aa5c45b9116bcdf781cc8f"
+ },
+ "MSGDAT/MSG_00.DAT:2:408": {
+  "en": "Refills HP and EN.",
+  "sha256": "dc589401041069f96e02514ddb82f40ae1745d17abace811cb914fea8b8bf656"
+ },
+ "MSGDAT/MSG_00.DAT:2:409": {
+  "en": "Pure gold. Sells for a lot.",
+  "sha256": "c715e57800babc890ce1f0d716ff5c33cfa29ef1afb89c63d2d2caffd843fb33"
+ },
+ "MSGDAT/MSG_00.DAT:2:410": {
+  "en": "Temp",
+  "sha256": "3b51e2ea52e043aecd53a204bb23e8da559fe5987ec1946e650c3da73e5b934a"
+ },
+ "MSGDAT/MSG_00.DAT:2:500": {
+  "en": "Base Attack: 50",
+  "sha256": "cbcf966ce25a0c1e6c29bfc83b10293e730a5b703ccfb2d45648fea150f7c84d"
+ },
+ "MSGDAT/MSG_00.DAT:2:501": {
+  "en": "Base Attack: 60",
+  "sha256": "ec918b445ca1d68306a0a7b7df3f3f243594e1f10847e4e349d3e2a3a6a9feec"
+ },
+ "MSGDAT/MSG_00.DAT:2:502": {
+  "en": "Base Attack: 80",
+  "sha256": "744ef87b9b1778015a62468c964ee3de219f62d01e4fe0541b501568875cfb3a"
+ },
+ "MSGDAT/MSG_00.DAT:2:503": {
+  "en": "Base Attack: 100",
+  "sha256": "5ca6e75bdec68ed4bdcea61101c628f211007659a74d0b93fb843af2b42f6583"
+ },
+ "MSGDAT/MSG_00.DAT:2:504": {
+  "en": "Base Attack: 130",
+  "sha256": "0c7e48c6940695806ee61b806183640cf03777b85ab32780213410dcb88d0196"
+ },
+ "MSGDAT/MSG_00.DAT:2:505": {
+  "en": "Base Attack: 160",
+  "sha256": "e65e3ce651cba42a2fc0ab9277148e0bfcd6d4131255b8949855b3b792c94ee2"
+ },
+ "MSGDAT/MSG_00.DAT:2:506": {
+  "en": "Base Attack: 200",
+  "sha256": "ff0d4933ce5874ccb41dbc6373d06460ae66d53951a4d806968ea660a0b7a4ee"
+ },
+ "MSGDAT/MSG_00.DAT:2:507": {
+  "en": "Base Attack: 250",
+  "sha256": "1730e7ae584bec9110bcbeabf904889801bd7d67b5cbf383b63a1f3ac1511986"
+ },
+ "MSGDAT/MSG_00.DAT:2:600": {
+  "en": "Base Speed: 50",
+  "sha256": "8523e8d29ee46b8f64c80d9c3f25180097a1820e2b65e5568a9b0e3cdc3aa352"
+ },
+ "MSGDAT/MSG_00.DAT:2:601": {
+  "en": "Base Speed: 60",
+  "sha256": "9f3dd7b146faf28184d2ef443cb535b5010a6c8504ff2806122cb65ae6144b48"
+ },
+ "MSGDAT/MSG_00.DAT:2:602": {
+  "en": "Base Speed: 80",
+  "sha256": "0a7d9baaa2fcefec75fdea1a69363b8563ca0a85af56e41acd4b6e58fce593ef"
+ },
+ "MSGDAT/MSG_00.DAT:2:603": {
+  "en": "Base Speed: 100",
+  "sha256": "94d485ee6b13ce34de17cd4383dfada94f812d2468f5c5ae831215b710de846d"
+ },
+ "MSGDAT/MSG_00.DAT:2:604": {
+  "en": "Base Speed: 130",
+  "sha256": "070d92d06620a4d0c9e73dcb39936372edbc380b8d0b3b9e830f47e84909fb17"
+ },
+ "MSGDAT/MSG_00.DAT:2:605": {
+  "en": "Base Speed: 160",
+  "sha256": "cfeb05e191b0a2125e6e3ec38326def84d89d8f10448ffb0179ef0e2fac0a5ba"
+ },
+ "MSGDAT/MSG_00.DAT:2:606": {
+  "en": "Base Speed: 200",
+  "sha256": "f7f2eb65177894fda32036bfe6eef30bae68c1153a0759ade3e24b15bc06de4a"
+ },
+ "MSGDAT/MSG_00.DAT:2:607": {
+  "en": "Base Speed: 250",
+  "sha256": "8a28e2b90feb800305a6ae4a9884381898b3353db2a8dfe65f4c81d8e5023f30"
+ },
+ "MSGDAT/MSG_00.DAT:2:1100": {
+  "en": " ",
+  "sha256": "db3be96bcd824f05bbe28683ba99e2c6199c5fc585356e525ebf5921204d2541"
+ },
+ "MSGDAT/MSG_00.DAT:2:1101": {
+  "en": "ATK 40|EN 24/sec",
+  "sha256": "f08f585ae28c87a0fa22522227e6c6f8514d283084c9ffc4dfa62336adff9427"
+ },
+ "MSGDAT/MSG_00.DAT:2:1102": {
+  "en": "ATK 60 (1 shot)|EN 46 per volley",
+  "sha256": "f7cd577b756a5ffbf9d7e5e66b73a897f83a40150ba06d27f34deafa81426693"
+ },
+ "MSGDAT/MSG_00.DAT:2:1103": {
+  "en": "ATK 120 (2 shots)|EN 64 per volley",
+  "sha256": "87e4bb9bd585d4bba2b7c8534247af16e296c79e5cb506d3978135803f2c0b03"
+ },
+ "MSGDAT/MSG_00.DAT:2:1104": {
+  "en": "ATK 160 (2 shots)|EN 52 per volley",
+  "sha256": "29151e5f8cdd3ce8e921f664f9358d7e9a13e2fab566c069d034ec44afe4417f"
+ },
+ "MSGDAT/MSG_00.DAT:2:1105": {
+  "en": "ATK 80|EN 48/sec",
+  "sha256": "fe3fe8b259b7c7705938492c6690d901d52d8cf219bf603ffaff51b66cef161b"
+ },
+ "MSGDAT/MSG_00.DAT:2:1106": {
+  "en": "ATK 90|EN 30/sec",
+  "sha256": "941354cf8daa5b1620943c2cc8f2f844de51880f616d48f4bf3cf11fc9506d17"
+ },
+ "MSGDAT/MSG_00.DAT:2:1107": {
+  "en": "ATK 150|EN 60/sec",
+  "sha256": "ae4dd0aee6a508a536e4160f01bd6f56519ab3627b52d4fa7b864b7c74db908d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1108": {
+  "en": "ATK 300 (3 shots)|EN 56 per volley",
+  "sha256": "1a5df0cdbf91f79d17761b11a813aa38977741b4fb9e31e88d37053b6bbaa60a"
+ },
+ "MSGDAT/MSG_00.DAT:2:1109": {
+  "en": "ATK 80|EN 60/sec",
+  "sha256": "25f663d7b62b665344a377e8f0bff1472fb8cd7bc5baca9193eecc61c6c611cc"
+ },
+ "MSGDAT/MSG_00.DAT:2:1110": {
+  "en": "ATK 420 (6 shots)|EN 60 per volley",
+  "sha256": "93092e44635786a95f911b067e5c1134f485294d8b8374094edf4adb4944939d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1111": {
+  "en": "ATK 420|EN 30/sec",
+  "sha256": "a1d18c83e89ed784c4705e20ca96b16b99aef5a45f51bc3f71a684bbf5203c85"
+ },
+ "MSGDAT/MSG_00.DAT:2:1112": {
+  "en": "ATK 420|EN 60/sec",
+  "sha256": "7f990ff5973bb6245057a0f50fd6a2a49288646f99acc341e566c7c4e6099c49"
+ },
+ "MSGDAT/MSG_00.DAT:2:1113": {
+  "en": "ATK 450|EN 30/sec",
+  "sha256": "4cac04173b7944b719fbc487c1f25cbbe21d3d543f354db9fab4cb14b5e20a41"
+ },
+ "MSGDAT/MSG_00.DAT:2:1114": {
+  "en": "ATK 480 (1 shot)|EN 80 per volley",
+  "sha256": "8c454b158501893a28f10f7013d8aa81ae73d835d663562bbc4c954d44c573ce"
+ },
+ "MSGDAT/MSG_00.DAT:2:1115": {
+  "en": "ATK 720 (8 shots)|EN 56 per volley",
+  "sha256": "e1323ac0d1ffd26c232effb383ca0056d343f6236572c8867b38eb7877a4e1eb"
+ },
+ "MSGDAT/MSG_00.DAT:2:1116": {
+  "en": "ATK 750 (1 shot)|EN 100 per volley",
+  "sha256": "7680bf0301bf10f06419515179858797a78fdfef10fa21786787a3b56cd94f42"
+ },
+ "MSGDAT/MSG_00.DAT:2:1117": {
+  "en": "ATK 800 (1 shot)|EN 100 per volley",
+  "sha256": "1ebf36501f8c195e6443de9235f1bf1a2173d9fb472ff06cc2e55bf7e56b2804"
+ },
+ "MSGDAT/MSG_00.DAT:2:1118": {
+  "en": "ATK 1500 (1 shot)|EN 100 per volley",
+  "sha256": "85fee2682f2b5a1571bc12cd842f885dcb19af0d012b1ee83802ae51a7c0e65a"
+ },
+ "MSGDAT/MSG_00.DAT:2:1201": {
+  "en": "ATK 5",
+  "sha256": "ecb55f88035c6129c3f4f302513db9cd3796eee8ec49533e559f8393fb91769d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1202": {
+  "en": "ATK 5|Range 60 (M)",
+  "sha256": "ab3b103c20999280f91e73b8aab45e69e1d12f79e6003ef2812f546c07e2c2c4"
+ },
+ "MSGDAT/MSG_00.DAT:2:1203": {
+  "en": "ATK 10|Single",
+  "sha256": "8a57ba6324a29be97cdae7d56265ab18abe2b09fa5c921394cb591252371d327"
+ },
+ "MSGDAT/MSG_00.DAT:2:1204": {
+  "en": "ATK 15|Range 40 (M)",
+  "sha256": "26876f0572504b106bd05a456496da1a7cc9978c45c885e89667fca379cbfd92"
+ },
+ "MSGDAT/MSG_00.DAT:2:1205": {
+  "en": "ATK 15|Single",
+  "sha256": "8d9c2da4849098c49ae3014ad56c1254277235faf859cc3dd4038f73db809119"
+ },
+ "MSGDAT/MSG_00.DAT:2:1206": {
+  "en": "ATK 20|Range 50 (M)",
+  "sha256": "bae07d62647c4c004ddfe8244119725d054b23c137413617df987ced06648b54"
+ },
+ "MSGDAT/MSG_00.DAT:2:1207": {
+  "en": "ATK 40|5 per sec",
+  "sha256": "5724fa6594105e9b9d7a97121efa115e9661aac624b5899bafd166d6210139d4"
+ },
+ "MSGDAT/MSG_00.DAT:2:1208": {
+  "en": "ATK 60|Range 60 (M)",
+  "sha256": "7849b4f54dae5254d0e68364e9c987f544dfe0a2c58eb7119b098071459b493f"
+ },
+ "MSGDAT/MSG_00.DAT:2:1209": {
+  "en": "ATK 80|Range 40 (M)|Boomerang",
+  "sha256": "6eefa4bae7f76c7d9720daf102dc3091ed682e282ff752ce9ea2ba727283fedd"
+ },
+ "MSGDAT/MSG_00.DAT:2:1210": {
+  "en": "ATK 90|Range 130 (XL)",
+  "sha256": "e7383aacff42d1f232fb2e4d811928e004e01c278514132300470f570ba858c8"
+ },
+ "MSGDAT/MSG_00.DAT:2:1211": {
+  "en": "ATK 128|8 per sec|Laser",
+  "sha256": "4957955bb584c9502797d09d8d058308453a2ae3ee9f5375cce361a55c7f27a8"
+ },
+ "MSGDAT/MSG_00.DAT:2:1212": {
+  "en": "ATK 60|Continuous|Laser",
+  "sha256": "103b6216383aede1a6426f548a8694254793bb7a951e0b733312a254bbe1ea8e"
+ },
+ "MSGDAT/MSG_00.DAT:2:1213": {
+  "en": "ATK 120|Boomerang",
+  "sha256": "61f7d0d4e473e29369448d47f44594df06d0767e04fb5f7ff7d3109251d59fee"
+ },
+ "MSGDAT/MSG_00.DAT:2:1214": {
+  "en": "ATK 10|Range 60 (M)",
+  "sha256": "e73653fa25c18571ab06075c3bae1dc8963b70666054011fa5b824ae888cdf63"
+ },
+ "MSGDAT/MSG_00.DAT:2:1215": {
+  "en": "ATK 60|Single (spread)",
+  "sha256": "a5d332a733a0774ff7f9c66fc58e8e40c1b3904fe3b265b653e36f9061498861"
+ },
+ "MSGDAT/MSG_00.DAT:2:1216": {
+  "en": "ATK 160|Range 30 (S)",
+  "sha256": "4328770cab9ad6cc4505019739c22647235012ce434cbbb5969b0fa990c509fb"
+ },
+ "MSGDAT/MSG_00.DAT:2:1217": {
+  "en": "ATK 160|Range 80 (L)",
+  "sha256": "14a78d933e08808b6d1cce9dc38cfb2648d5ffadf4e8231496d41d472bd00a1d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1218": {
+  "en": "ATK 170|Range 110 (XL)",
+  "sha256": "1f6877d4dafe0869b28444ab7fc5d52cf25a5354a63cab8641bd4bf9292f28de"
+ },
+ "MSGDAT/MSG_00.DAT:2:1219": {
+  "en": "ATK 240|Range 30 (S)",
+  "sha256": "7a7ba894c525729d7b4bbc5c54febb4cc07f821af6b65b24ebeb9843a8e05186"
+ },
+ "MSGDAT/MSG_00.DAT:2:1220": {
+  "en": "ATK 180|Range 60 (M)|Boomerang",
+  "sha256": "b1c6653842d10e783fbd409dce4df7890880806ff476a9bded912833c9158f47"
+ },
+ "MSGDAT/MSG_00.DAT:2:1221": {
+  "en": "ATK 190|Range 100 (XL)",
+  "sha256": "b40df8b816734edcb4b1b3837d2d786b916ec699223a91a03b97781cb4426d93"
+ },
+ "MSGDAT/MSG_00.DAT:2:1222": {
+  "en": "ATK 200|Range 60 (M)",
+  "sha256": "cd940bd41a5f3c17f386e62f3dad6446f11a4e4f9bdd4e3ed642926b60af781a"
+ },
+ "MSGDAT/MSG_00.DAT:2:1223": {
+  "en": "ATK 90|Continuous|Laser",
+  "sha256": "552615f16a8b8c27ed76b38a16d5f61aa3f69bb4b49aa6f8c98f31b36854bcd4"
+ },
+ "MSGDAT/MSG_00.DAT:2:1224": {
+  "en": "ATK 210|Boomerang",
+  "sha256": "f2c0a85abb5737809599dd99c770add529d4150e090857d808a8dbd265eb4bb7"
+ },
+ "MSGDAT/MSG_00.DAT:2:1225": {
+  "en": "ATK 220|Boomerang",
+  "sha256": "aebf6e61dab283d671fe7800a4e0fe930ecf7d4d6bc8ba016996160d5a9ec423"
+ },
+ "MSGDAT/MSG_00.DAT:2:1226": {
+  "en": "ATK 320|Range 30 (S)",
+  "sha256": "caafa8bf23b5e736183fa4465060885b8dc60fda09b9abb3b55d0e4155802f2c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1227": {
+  "en": "ATK 240|Range 80 (L)",
+  "sha256": "80c6a193f561c22e2e305c686a9505e3bb9d6dbbc7f3205ed27b877dc7c57234"
+ },
+ "MSGDAT/MSG_00.DAT:2:1228": {
+  "en": "ATK 250|Range 60 (M)",
+  "sha256": "09a4645a00a34bf335f32ea848d76cc08a27afa8c84067509b1020ccc3cbb64c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1229": {
+  "en": "ATK 300|30 per sec",
+  "sha256": "52c6b687db67c92d9128754c7ff11a4f4cae9e0e5cc6c3257f57fefa53b8c8d7"
+ },
+ "MSGDAT/MSG_00.DAT:2:1230": {
+  "en": "ATK 250|Range 100 (XL)",
+  "sha256": "7b7d591a08792e3dd8b7e701b812e718435cb253d73efa1a9cde075352ddbd94"
+ },
+ "MSGDAT/MSG_00.DAT:2:1301": {
+  "en": "Physical DEF 55%|Thermal DEF 50%|Front only",
+  "sha256": "61b4e8f479a5af23abd962d0d06555b740ece9316a763d576c03a1de3837d6f9"
+ },
+ "MSGDAT/MSG_00.DAT:2:1302": {
+  "en": "Physical DEF 65%|Thermal DEF 75%|Front only",
+  "sha256": "cdf10dfcbe50df934bedf4194132930f2eb2ff1f2e1db8c959b3cfffef6b0226"
+ },
+ "MSGDAT/MSG_00.DAT:2:1303": {
+  "en": "Physical DEF 75%|Thermal DEF 80%|Front only",
+  "sha256": "ccc8090383c39447456b6b1b1cd611ebccd567f84d1968f84cc2af354a14abfe"
+ },
+ "MSGDAT/MSG_00.DAT:2:1304": {
+  "en": "Physical DEF 60%|Thermal DEF 70%|All sides",
+  "sha256": "6dbbabcd49542587a6c347cfe15245d70f8918e39c00859bc661706aa092c163"
+ },
+ "MSGDAT/MSG_00.DAT:2:1305": {
+  "en": "Physical DEF 75%|Thermal DEF 85%|All sides",
+  "sha256": "267a74fdec67f36052893fa5201dd248aa481f780214d6476b86c678235b0a4c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1400": {
+  "en": "Unarmed|Up close, tap~ repeatedly|Special strike",
+  "sha256": "dfeee81a67897f7b65b58f5f5c606169f5b3e08fea18a33d185b228438a86bd2"
+ },
+ "MSGDAT/MSG_00.DAT:2:1405": {
+  "en": "Any|Jump in a grapple:~Throw",
+  "sha256": "712cd4f60a36ad602886fd1997afcd55a8b87b16e68b42422a43f660187c4566"
+ },
+ "MSGDAT/MSG_00.DAT:2:1410": {
+  "en": "Any|Grapple:~+~Throw",
+  "sha256": "6e26d703dcedc60706c3211ad69f116b65cd66e7499218a807eec34f4a8f5bbc"
+ },
+ "MSGDAT/MSG_00.DAT:2:1411": {
+  "en": "Any|Grapple:~+~Throw",
+  "sha256": "c6cd15d636ed1421e19edac10c5c05d7408ed0091def39ae7b427b41bc684992"
+ },
+ "MSGDAT/MSG_00.DAT:2:1412": {
+  "en": "Radi Revolver|Up close, tap~ repeatedly|Combo",
+  "sha256": "c4e03f8e72acec6b33b7942530ed353c54010b1e2f63e3c22b574700cb48900c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1413": {
+  "en": "Any knife|Up close, tap~ repeatedly|Combo",
+  "sha256": "633457101624b42840dacb6e53e346daf1d8da1617c309dc27e5b590f5659c12"
+ },
+ "MSGDAT/MSG_00.DAT:2:1414": {
+  "en": "Royce Auto P9|Up close, tap~ repeatedly|Combo",
+  "sha256": "905bf1663951091cad07c6007bc21ad877baac857b225bb4c758d7b45db6499d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1415": {
+  "en": "Rish Model B|Up close, tap~ repeatedly|Combo",
+  "sha256": "632f7be2307a3eed08df75b06c6bf200ffe62cf0eddb70bb6c79fa5a6a82f984"
+ },
+ "MSGDAT/MSG_00.DAT:2:1416": {
+  "en": "Normal Blade|Up close, tap~ repeatedly|Combo",
+  "sha256": "7667984bad10a4b40674372fbd9b3e8f26ea64585c738f454e248b0ec559f4fd"
+ },
+ "MSGDAT/MSG_00.DAT:2:1417": {
+  "en": "Orion Assault|Up close, tap~ repeatedly|Combo",
+  "sha256": "d934cd83763197d761564a5845534aee11483519812b4933e0e8c138ea99b632"
+ },
+ "MSGDAT/MSG_00.DAT:2:1418": {
+  "en": "Pegasus Rifle|Up close, tap~ repeatedly|Combo",
+  "sha256": "c6ab57c6e285d6ccc77e729850093c641144e7f33028717e9f97f292980dd481"
+ },
+ "MSGDAT/MSG_00.DAT:2:1419": {
+  "en": "Riot Gun|Up close, tap~ repeatedly|Combo",
+  "sha256": "e085fbb0bb841e1cbeea610d59571191364ca1b6b2b28311f342e11519878d13"
+ },
+ "MSGDAT/MSG_00.DAT:2:1420": {
+  "en": "Heavy Blade|Up close, tap~ repeatedly|Combo",
+  "sha256": "302f895f92908fe5e0c6648735b7dda4d94f717f3a275626fe2d2a79d2a28f89"
+ },
+ "MSGDAT/MSG_00.DAT:2:1421": {
+  "en": "Plasma Blade|Up close, tap~ repeatedly|Combo",
+  "sha256": "8d474d53b733707303245042b6fa100c25c6ef9603406b045385b5fd60d88d71"
+ },
+ "MSGDAT/MSG_00.DAT:2:1422": {
+  "en": "Ray Hand Cannon|Up close, tap~ repeatedly|Combo",
+  "sha256": "47e3ef5c51c69ab7a0d81aa42e9e9af0d22bf86f4328e5cf065afd1950b842ac"
+ },
+ "MSGDAT/MSG_00.DAT:2:1423": {
+  "en": "Riza Mini Mk2|Up close, tap~ repeatedly|Combo",
+  "sha256": "82d590ecb30cbe9cfdb32801c7b2254c61013332d752080faddb0e46d9c1a326"
+ },
+ "MSGDAT/MSG_00.DAT:2:1424": {
+  "en": "Masamune Soul|Up close, tap~ repeatedly|Combo",
+  "sha256": "f438b35fec4cc63033645aabcdf68225fdc21d3a8427168060a81f57adefa624"
+ },
+ "MSGDAT/MSG_00.DAT:2:1425": {
+  "en": "And so on!",
+  "sha256": "c4ea30218ba476e647ce1e152910bbf11fdc55ae58f91b393afe2ffedc1e6d98"
+ },
+ "MSGDAT/MSG_00.DAT:2:1500": {
+  "en": "Brave's special. Crouch low, then spring up into a fierce uppercut.",
+  "sha256": "3b0af241005c4ff2f21cdddb9140a71445830b3c41d20e9b476ce194c6142c6f"
+ },
+ "MSGDAT/MSG_00.DAT:2:1501": {
+  "en": "Harpy's special. Spin with arms outstretched to hit nearby foes.",
+  "sha256": "8b15e0fa8add74604bcd1f1e7b6ab6f35998204d6ba764d814289db81fd3809f"
+ },
+ "MSGDAT/MSG_00.DAT:2:1502": {
+  "en": "Cycrope' special. Arch back and hammer the foe with a headbutt.",
+  "sha256": "08dbd700155e6d97fa4a678ac2e5f73a02b9c717bfaa889a85753f773b2d87c8"
+ },
+ "MSGDAT/MSG_00.DAT:2:1503": {
+  "en": "Edge's special. Flip and kick your foe skyward in style.",
+  "sha256": "4cceb0c86f28745a53f34c91db77de4b35cf175667467fd31c17bb8d81a3d96a"
+ },
+ "MSGDAT/MSG_00.DAT:2:1504": {
+  "en": "A common enemy special. Just an uppercut, but it hurts.",
+  "sha256": "2513c18fd7cecce1b958fca545ba6fe8c18a215fffba303ec34c8db39112e755"
+ },
+ "MSGDAT/MSG_00.DAT:2:1505": {
+  "en": "Brave's air throw. Flip your foe and slam them headfirst into the ground.",
+  "sha256": "6792aa5bb426372a4ea382760672a74e5dd6a424fc67a3f30249838a111f7a51"
+ },
+ "MSGDAT/MSG_00.DAT:2:1506": {
+  "en": "Harpy's air throw. Stomp on the foe with a sharp heel. Simple but bold.",
+  "sha256": "ea2a9299755d97f3a8bca2aa183096262872e24307fd899dcd357ea44a89f0fe"
+ },
+ "MSGDAT/MSG_00.DAT:2:1507": {
+  "en": "Cycrope' air throw. Drop on your foe with all that weight.",
+  "sha256": "63b5e6a810ace74dcd85a8e4aa6dbb2818cdab0f06c5c820389e582c939f592b"
+ },
+ "MSGDAT/MSG_00.DAT:2:1508": {
+  "en": "Edge's air throw. Flip in midair and dive headfirst like a ninja.",
+  "sha256": "8f3051fb9c0ffb5a57e293d3d15be3f676ab01fc4423c911b2750c99157491a7"
+ },
+ "MSGDAT/MSG_00.DAT:2:1509": {
+  "en": "The enemy air throw. Same as Brave's.",
+  "sha256": "2428136588d1cf5348ea86733dda044174684aad1749186d2245c6926ce28b3e"
+ },
+ "MSGDAT/MSG_00.DAT:2:1510": {
+  "en": "Lift a foe with both arms.|Press~ to throw. You can|move while carrying them.",
+  "sha256": "3299fb0f809f437cefa727d605f0c0b424bdd29bf19b97f0774649b9d43f5e97"
+ },
+ "MSGDAT/MSG_00.DAT:2:1511": {
+  "en": "The ultimate throw. Grab their legs, spin and fling them far away.",
+  "sha256": "00782d98195132b4b6815e273ad8a1e7c2a39a0a109376a7b47f7c8a98363f5c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1512": {
+  "en": "Fire two shots in quick succession.",
+  "sha256": "59ebb3f4817991a4223d585745a795ecf04ad76c38f0c9730c6261b053a067ca"
+ },
+ "MSGDAT/MSG_00.DAT:2:1513": {
+  "en": "Use the knife's light weight to deliver three quick thrusts.",
+  "sha256": "2a24c3219e600d547ac97d9772146746038f330ea0379f227b1220d7788de2e0"
+ },
+ "MSGDAT/MSG_00.DAT:2:1514": {
+  "en": "Fire a three-round burst with the Royce Auto P9.",
+  "sha256": "bb4db81a5ba36b2cf2e2da12cd27c6b5ff34a2884ea2d7bacbb30b3d06212f6c"
+ },
+ "MSGDAT/MSG_00.DAT:2:1515": {
+  "en": "Sweep down from above on full auto. Also hits airborne foes.",
+  "sha256": "add62920d7bced0fa103a3cc7bccf6da8257445c971d730b4721c8a38de1e672"
+ },
+ "MSGDAT/MSG_00.DAT:2:1516": {
+  "en": "A powerful overhead slash.",
+  "sha256": "c8c994c601dca51eb5610ccc479a62eddb2f3d614deab82f093bfb9fedaec9f3"
+ },
+ "MSGDAT/MSG_00.DAT:2:1517": {
+  "en": "Fire one armor-piercing round from the lower barrel.",
+  "sha256": "9910e48cb1e77bdb486e227fef8da48682201a015775461e8ddf98f88f2646e9"
+ },
+ "MSGDAT/MSG_00.DAT:2:1518": {
+  "en": "Fire a single concentrated energy blast.",
+  "sha256": "0bc918784f75b08b71707e08c66b4c06bd6b4b77f4c11b827920bd4ae9039dc0"
+ },
+ "MSGDAT/MSG_00.DAT:2:1519": {
+  "en": "Fire two quick blasts of buckshot.",
+  "sha256": "11fc99a7ef64e4b206dc86af9998eec62b838591eee8bf47baccb95500f0d1f6"
+ },
+ "MSGDAT/MSG_00.DAT:2:1520": {
+  "en": "Use the blade's weight to smash through the enemy head-on.",
+  "sha256": "241cdce2be8761205575f7eaa6bf1beaf95f97dc888a0e69867459719fb6918d"
+ },
+ "MSGDAT/MSG_00.DAT:2:1521": {
+  "en": "Slash up from below their field of view. Also works with a Beam Blade.",
+  "sha256": "4fa2f7321afe3ffdb9ed63732dd2e0c83dec75cd19faf0f82f9f7fcf23c2482b"
+ },
+ "MSGDAT/MSG_00.DAT:2:1522": {
+  "en": "Fire three powerful energy shots at once.",
+  "sha256": "729ac29ad474a01c4a0a27def35f383ce8326de88043dd9f965a3ae8d6df0379"
+ },
+ "MSGDAT/MSG_00.DAT:2:1523": {
+  "en": "Sweep fire from the hip to hit a wide area.",
+  "sha256": "ca3613f7dfd28a292197a492706bb54bece0e35c3d10e369df5dd2ba3789cfdb"
+ },
+ "MSGDAT/MSG_00.DAT:2:1524": {
+  "en": "A flurry of katana cuts too fast to see. The pinnacle of swordplay.",
+  "sha256": "cbfc91ae7384b08e6e04ef6b1ba08adda1be0e5463af768d52c09099cafeee64"
+ }
+}

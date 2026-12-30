@@ -1,0 +1,74 @@
+{
+ "SHPDAT/MOT1.DAT:0:100": {
+  "en": "Hey, welcome to the motor shop!",
+  "sha256": "5e72ec16cf3e1a00b03150979b9aad5c70f756af77ad6a223d4c76c7d99f08be"
+ },
+ "SHPDAT/MOT1.DAT:0:101": {
+  "en": "Got some top motors today. Have a look!",
+  "sha256": "f68a1671e650c1cf833ef914eb5b3269090ba986bd91ed38748169940d46bd10"
+ },
+ "SHPDAT/MOT1.DAT:0:102": {
+  "en": "|With installation:~ Mec.",
+  "sha256": "dcce6798eff4295acd9210210413bcfda090f81fc4f544c4dbf1671c54659540"
+ },
+ "SHPDAT/MOT1.DAT:0:103": {
+  "en": "Thanks! I'll fit it to your gear now!",
+  "sha256": "e48049ec9560fc384e85897063358abcc274820fe2d8df562c7a6514983d7bd6"
+ },
+ "SHPDAT/MOT1.DAT:0:104": {
+  "en": "Seems good to me...",
+  "sha256": "708ecd8dfc2c2b4b89be98f4b2ea72026b82f193732a4020a89cada78aae7746"
+ },
+ "SHPDAT/MOT1.DAT:0:105": {
+  "en": "Selling something?",
+  "sha256": "eb6346b54e0d84c14a45827cc91ed30ac6ebeb5bcb05b87a5ebd8a30632ecd00"
+ },
+ "SHPDAT/MOT1.DAT:0:107": {
+  "en": "Here. Bring more!",
+  "sha256": "85ae3a3130bc62aaa684d4dfb839427bdaffab76b51ffcf9894f055ab5bfe6bc"
+ },
+ "SHPDAT/MOT1.DAT:0:108": {
+  "en": "Changed your mind?",
+  "sha256": "a825c76dd058c6478cbe1f7affc946316192576202d70a7654b27f91ba4c8dbe"
+ },
+ "SHPDAT/MOT1.DAT:0:109": {
+  "en": "Come back soon.",
+  "sha256": "b07d99b151100d3c0e9b440c7fb0ca63f8ac48c5da1f5b42275e2e22bfd963dd"
+ },
+ "SHPDAT/MOT1.DAT:0:110": {
+  "en": "Buying more?",
+  "sha256": "170e11aaa869d2f2cae6840bd00ff711eb1586e16ad926d06dba57d28ae83d12"
+ },
+ "SHPDAT/MOT1.DAT:0:111": {
+  "en": "This one?|Yes|No",
+  "sha256": "4d0b38859cd1785f44e7ff61874981108d717ad6213dcc66df765fee205c36c1"
+ },
+ "SHPDAT/MOT1.DAT:0:112": {
+  "en": "Sell more?",
+  "sha256": "c97572fb104cf038cc7088fb1e811887fd55b98070f370f8a56a4e835379f29c"
+ },
+ "SHPDAT/MOT1.DAT:0:113": {
+  "en": "What else?",
+  "sha256": "e6c064c9a74a4b7a619503cfef60c56c3d7fbe8fce8a9f5b582bcf4fe99708e0"
+ },
+ "SHPDAT/MOT1.DAT:0:114": {
+  "en": "You own that, right?",
+  "sha256": "fef380cc613f3ae263a0c507f4df81526ade34695d3fc5eeb2865fcbe0d45730"
+ },
+ "SHPDAT/MOT1.DAT:0:115": {
+  "en": "Can't hold more.",
+  "sha256": "d269e01a140f854f9d63d99d9b5f2f441b71a3acbca2ef6a6000666389bbccc1"
+ },
+ "SHPDAT/MOT1.DAT:0:116": {
+  "en": "You're short! Save up and come back.",
+  "sha256": "2ed87ce0e3f162fef6dd59a52ce09e83afd2f6b373fb0c333472f4b043d9ff95"
+ },
+ "SHPDAT/MOT1.DAT:0:117": {
+  "en": "So, ~, looking?",
+  "sha256": "14f0cb033e00fcc4018cc24f227ed0348031484b68f2598baafd93f38989022c"
+ },
+ "SHPDAT/MOT1.DAT:0:118": {
+  "en": "|I'll pay~ Mec.",
+  "sha256": "a5be3647d382d467ec0865036a096676b85a1c28946084f7581fb4e6becc95a8"
+ }
+}

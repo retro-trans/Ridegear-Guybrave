@@ -1,0 +1,226 @@
+{
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1000": {
+  "en": "Go!",
+  "sha256": "0ca58212292f70ab4d5dbfe77612ea4bbe10890265b546bc22e13f0d56a13575"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1001": {
+  "en": "Eat this!",
+  "sha256": "e9c23fc0a8b415a0fe6f627f12636a4a7a1030503a0b1eaae8ad584a8190d0f8"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1002": {
+  "en": "Did I hit it?!",
+  "sha256": "5979d945c0702f810a7c2c47657d60154f99744198a00877e37a3d6795c51415"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1003": {
+  "en": "Hiyaaa!",
+  "sha256": "2d4c702e377ae2fb88f65b81524004a28342bdecb8b237a20a9250928e744a99"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1004": {
+  "en": "Try this!",
+  "sha256": "e734b7f3e01077edcff1c4dd8de363b5497a1d4ac3819363323f87292c5b39f7"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1005": {
+  "en": "No hard feelings!",
+  "sha256": "414ac615fe74ba76d804509ff3f42804153f2562ca0e96ddf9610af594356bcb"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1006": {
+  "en": "Take that!",
+  "sha256": "8a8381d5aad63a62b238676894548cc2e8ddfce6aee0847ab2ec39ffc05a257f"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1007": {
+  "en": "Here you go!",
+  "sha256": "58311c42a943754dfa9a915ba0e58fe923c04bbe4c9ad584a13f1b8436505892"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1010": {
+  "en": "That all you got?",
+  "sha256": "afbccb1bbe764281bf63b7ace15de4670c1f33b726816748aae69e79bd21ac95"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1011": {
+  "en": "Ow! Dammit!",
+  "sha256": "91fc7f8fffc3e934eab8dfaf06cb7a7e1f038cd502f46f437fe2fe6f22d32166"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1012": {
+  "en": "What the hell?!",
+  "sha256": "b933e4e6c7ae39a722c94515012196e7dcac5bb18394f275f5a960dc8b24c4d0"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1013": {
+  "en": "Gah!",
+  "sha256": "22450e5cbd4a950641e02f01edbe4d505f07e8f804f545a0c3bc2c04f142d925"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1020": {
+  "en": "All right! Next!",
+  "sha256": "69b793bd48e6195252c43e52bd23c84ac2b7129a75f8a70776204287948c7bf7"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1021": {
+  "en": "How's that?!",
+  "sha256": "f88eec41e7f52b0cfef0c69a228ba1af0b2b66debb9f957f084f45a08053e609"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1022": {
+  "en": "Did I get it?",
+  "sha256": "a8f9357093e1c06b1d3da6f8666408d951ec5c4905c24eecc16c85e475e74ee6"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1023": {
+  "en": "Heh heh!",
+  "sha256": "2c107f7b853433dde7929c86470ab4955ac1d1ce11539c9f45b474833d599b76"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1030": {
+  "en": "Oh, man! What a mess!",
+  "sha256": "192f2cd6a8bfee36cdc28045779d78b484b5df10063ce091548dc293169edddc"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1031": {
+  "en": "Huh?! I lost?!",
+  "sha256": "edfdd0eb5ec0bb743638b558d67f739f0d8a94ad6033e3b45e47295a16caab37"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1032": {
+  "en": "I give up... Sheesh!",
+  "sha256": "aa121bfb180e0420fa98f0b7147da9c12cf2b87e08cec04af0b2812cb93578d1"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1033": {
+  "en": "Tch! Me, of all people!",
+  "sha256": "f25f2947a247b354f0a64d22a20595a8e034d488c8845145933f52a387c14005"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1040": {
+  "en": "Right,~!",
+  "sha256": "c51745f6ecbcf32e5912e147e985699e129e1330eac995abef1f9c61d16350fd"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1041": {
+  "en": "Next up:~!",
+  "sha256": "1e68a49edffda666c7cd2ac6b032ac079f22dd5687005999d93e4834fd61a8b7"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1042": {
+  "en": "Go, ~!",
+  "sha256": "831b9a94da72b9b7763b87eb44f574e05e9e91edce0dfd00891fbcf00ded0e2d"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1043": {
+  "en": "Go,~!",
+  "sha256": "4a60e0449e5a3e16c2f945447a9b58d7ad57d0115dbe41fcb5b3c46e4ddc5aae"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1050": {
+  "en": ", beat that!",
+  "sha256": "f8b1549577c6ddc024b0170b6b333d6635a99c91fe62b460b838af0ea16f6c0a"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1051": {
+  "en": "!",
+  "sha256": "3c2404b7e176063b283ee3a6a5f196fcaad1b6f64aa1e027a648fadf482d292d"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1052": {
+  "en": " it is!",
+  "sha256": "5279cab689a8a3beffaf03c46476b758ca8c86c60849836d105fa1da154ab352"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1053": {
+  "en": "All right,~!",
+  "sha256": "ddcd3d74cc61ff5dfdc2e20a8a215fb2de22291d4b956614104947bb53c5b5c9"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1060": {
+  "en": "Here I go!",
+  "sha256": "ddf2f339e45f2c4e9d64e648ec1e54a549dfc7532a710d62060b38d3e2d60ded"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1061": {
+  "en": "Run, Brave!",
+  "sha256": "c197ad74370274fa48f8b483be00b1ec0027e70ca1cfb504fbb35807bb640550"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1062": {
+  "en": "Move it!",
+  "sha256": "30ba2aa9c3556ededbcaee321633769239bdb01794dc37d717e0e731da4dd723"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1063": {
+  "en": "Dash, Brave!",
+  "sha256": "6e5f8074b04ca3e5a521e6a7f3d3203d6d83cd002bd2341702b9c85c3327d938"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1070": {
+  "en": "Ha!",
+  "sha256": "3260d7d7a8204ef789dbba38ec73d4be9ff219f126596e1f9f40349c3856248d"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1071": {
+  "en": "Yah!",
+  "sha256": "6cfd554d425e64793beadf9d05ec51ec76b016e03e7c5ae6ff0142c25d359c61"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1072": {
+  "en": "Fly!",
+  "sha256": "89dfa49aa5a02ed20da5325f166c113eb8d5c80800adb6f18ff78eb1062df6b0"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1073": {
+  "en": "Jump, Brave!",
+  "sha256": "fbb3adeb3d4ddd4f1ab3de4c015cf43bbbaae3c6df81516574840f90091dabe5"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1080": {
+  "en": "I cleared the area!",
+  "sha256": "bb5181754f5ce45bfdadd56b28f1c3b74534bb2f53d8f682fd2dc618407a09cc"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1081": {
+  "en": "Heh! See how strong I am?",
+  "sha256": "a336a0440d5179e5788be81915a8eb7cd6217e221509d5ae98a5950b18fda81d"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1082": {
+  "en": "That's it? Too easy!",
+  "sha256": "e740c85f847f61de1e0b155f5e373082846f86d3317ad414d71852afff6c093f"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1083": {
+  "en": "I did it! Piece of cake!",
+  "sha256": "47040ecff04fc5dc9844aa2707bd1243f4147268ff6296293caf0d596cb09b15"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1090": {
+  "en": "Hold still!",
+  "sha256": "557983be75c6553c5976ab9e0ba917b029e5fd8e209156757d1b38e5a3b3a60f"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1091": {
+  "en": "Heh! Can't move, can you?",
+  "sha256": "24da520e40c0e07fada006d30dd43082831e2ef9361695ed96532222ca7498c0"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1092": {
+  "en": "Light as a feather!",
+  "sha256": "2e450e34732417a09f59ed138bc6ba8c4a72d520b756070c5c52df6246abdf8d"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1093": {
+  "en": "Hiyaa!",
+  "sha256": "82aeb4a8d15da5c93ff7894d75677c392983390dd1389fe55d85ab60ae6f3048"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1100": {
+  "en": "Whoa! Put me down!",
+  "sha256": "c5727d9a331f20e2321cafbbe19df8aa0e7c1266cbab3c8bcc1056405ab81bf8"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1101": {
+  "en": "Yikes! I'm sorry!",
+  "sha256": "87c2a5e45f19a92ec834d62df0090319aae815aab0c756179edccc7bd37b6119"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1102": {
+  "en": "H-hey! What's the idea?!",
+  "sha256": "14bf1605ac4d12101d5e59b94a4d7fff069a2abc0fdeab4c5c6cb0082fd24cd0"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1103": {
+  "en": "Oh, crap!",
+  "sha256": "90ab6c54318178a8f0703d55eefb0c4c3e2aa51b6f912f831529026fb86d5180"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1110": {
+  "en": "Damn! I look like a fool...",
+  "sha256": "bd78ab5118dc22e5fc6dcd769d89f2c56db4a6c7ef6981e95d86696db4c28067"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1111": {
+  "en": "I'll let you off this time...",
+  "sha256": "4e91d56e59ea7f3423a2bb446e261985d179aeede60dfd8b8ec3ab188b423e9c"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1120": {
+  "en": "Fight for me too!",
+  "sha256": "495d2a283fa7d3a0634560796809ed5649cefcf2f91d5ac1089a7b38ed290add"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1121": {
+  "en": "Damn! It's up to you now!",
+  "sha256": "ce5bc56f9b7de854e384b7ea02e3a8a91ce6ec9aeb80f0c7522e5a33323961a9"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1130": {
+  "en": "Don't mess with me!",
+  "sha256": "bfe8c92bf29b32bb7eab789fedad08e1d36e36d40574dbc5755a4283990fc85b"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1131": {
+  "en": "Try this on for size!",
+  "sha256": "54bb0139d04f9f09646e3aff2591e16076b5f74903f1f7fcb00a8653a09d75b1"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1132": {
+  "en": "Hyaaa!",
+  "sha256": "09f1a7f8cd17654aa5ab9e80452773f188d2503580a44e2620d62e4750c14565"
+ },
+ "GEARDATA/R_GEAR/GEAR00.MDL:2:1133": {
+  "en": "Eat my Justice Bomber!",
+  "sha256": "5b88a44087ac82207529ec6db8593a7604284648ddb50091cc59566155204369"
+ }
+}
