@@ -1,18 +1,18 @@
-# Ridegear Guybrave English 0.1.4
+# Ridegear Guybrave English 0.8.0
 
 Local PlayStation build for Japan SLPS-00905. Match both source hashes in [disc.json](disc.json). No separate revision marker confirmed.
 
-Open `work/output/Guybrave-0.1.4.cue` with both BIN files alongside. To recreate the disc from the patch, run the following from the project root with xdelta3 available and a new destination directory.
+Open `work/output/Guybrave-0.8.0.cue` with both BIN files alongside. To recreate the disc from the patch, run the following from the project root with xdelta3 available and a new destination directory.
 
 ```powershell
 New-Item -ItemType Directory replay
-xdelta3 -d -s 'Ridegear Guybrave (Japan) (Track 1).bin' work/output/Guybrave-0.1.4.xdelta replay/Guybrave-0.1.4.bin
+xdelta3 -d -s 'Ridegear Guybrave (Japan) (Track 1).bin' work/output/Guybrave-0.8.0.xdelta replay/Guybrave-0.8.0.bin
 Copy-Item 'Ridegear Guybrave (Japan) (Track 2).bin' replay
-Copy-Item work/output/Guybrave-0.1.4.cue replay
-(Get-FileHash replay/Guybrave-0.1.4.bin).Hash
+Copy-Item work/output/Guybrave-0.8.0.cue replay
+(Get-FileHash replay/Guybrave-0.8.0.bin).Hash
 ```
 
-Verified Track 1 SHA-256 is `eead8b205f9b1c9f83ab707ff7b9ab0536ee9d93ad177954cf2f2b586baa0ace`. Track 2 stays unchanged. Keep OFL.txt and LICENSES with the patch. LICENSE_DEJAVU.txt applies to earlier versions. No release was published.
+Verified Track 1 SHA-256 is `eead8b205f9b1c9f83ab707ff7b9ab0536ee9d93ad177954cf2f2b586baa0ace`. Track 2 stays unchanged. Keep OFL.txt and LICENSES with the patch. LICENSE_DEJAVU.txt applies to earlier versions. The first public patch uses the same Track 1 bytes as local build 0.1.4.
 
 ## Translation coverage
 
@@ -56,7 +56,7 @@ Muted, isolated DuckStation tests during 0.1.1 included opening playback, option
 
 ```powershell
 py -3.11 work/emulator/duck.py status
-py -3.11 work/emulator/duck.py start (Resolve-Path work/output/Guybrave-0.1.4.cue).Path --wait 8000
+py -3.11 work/emulator/duck.py start (Resolve-Path work/output/Guybrave-0.8.0.cue).Path --wait 8000
 py -3.11 work/emulator/duck.py act --fast wait:3000
 py -3.11 work/emulator/duck.py act start wait:900 down circle wait:5500
 py -3.11 work/emulator/duck.py stop

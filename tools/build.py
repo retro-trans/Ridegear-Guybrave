@@ -144,7 +144,7 @@ if __name__ == "__main__":
     for p in (src, cd):
         assert sha(p) == json.load(open("docs/disc.json"))["hashes"][p.name]
     folder = Path("work/output")
-    dest = folder / "Guybrave-0.1.4.bin"
+    dest = folder / "Guybrave-0.8.0.bin"
     folder.mkdir(parents=True, exist_ok=True)
     licenses = vwf.folder / "fusion12"
     shutil.copyfile(licenses / "OFL.txt", folder / "OFL.txt")

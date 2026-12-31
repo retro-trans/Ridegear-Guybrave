@@ -1,3 +1,8 @@
+# 0.8.0
+
+- First public English patch for Japanese PlayStation disc SLPS-00905. Use the original Track 1 and retain Track 2.
+- Rebuilt and verified the same disc content tested in 0.1.4. Added a matching CUE and installation instructions for Automatic and xdelta3.
+
 # 0.1.4
 
 - Switched the proportional Latin renderer, translated static cards and opening and ending captions to Fusion Pixel 12 px.

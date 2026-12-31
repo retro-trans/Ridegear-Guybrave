@@ -4,7 +4,7 @@ import subprocess, tempfile
 
 def patch(tool):
     out = Path("work/output")
-    build = out / "Guybrave-0.1.4.bin"
+    build = out / "Guybrave-0.8.0.bin"
     target = build.with_suffix(".xdelta")
     assert sha(src) == json.load(open("docs/disc.json"))["hashes"][src.name]
 

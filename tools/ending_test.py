@@ -1,6 +1,6 @@
 from build import *
 
-p = Path("work/output/Guybrave-0.1.4.bin")
+p = Path("work/output/Guybrave-0.8.0.bin")
 dest = Path("work/source/ending-test.bin")
 with p.open("rb") as f:
     f.seek(16 * 2352 + 24 + 156 + 2)

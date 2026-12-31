@@ -8,7 +8,7 @@ def report():
     rows = inventory()
     folder = Path("work/translation/en")
     en = json.loads((folder / "card.en.json").read_text())
-    disc = Path("work/output/Guybrave-0.1.4.bin")
+    disc = Path("work/output/Guybrave-0.8.0.bin")
     files, read = scan(disc)
     assert files == json.loads(Path("docs/disc.json").read_text())["files"]
     from graphics import assets
@@ -96,7 +96,7 @@ def report():
         Path("docs/coverage.json").write_text(
             json.dumps(
                 dict(
-                    version="0.1.4",
+                    version="0.8.0",
                     sha256=sha(disc),
                     changed_sectors=len(changed),
                     archives=summary,

@@ -8,16 +8,16 @@ Help us proofread dialogue, check names and playtest later areas. Join the [Retr
 
 ## Play it
 
-**No patch has been published yet.** The latest tested local build is **0.1.4**. It includes English story and battle text, menus, equipment descriptions, translated graphics, opening and ending captions, and a proportional Fusion Pixel font.
+[Download the v0.8.0 English patch](https://github.com/retro-trans/Ridegear-Guybrave/releases/tag/v0.8.0). It includes English story and battle text, menus, equipment descriptions, translated graphics, opening and ending captions, and a proportional Fusion Pixel font.
 
 ![Three-line shop dialogue in the English build](work/ui/fusion-014/screenshots/0016.png)
 ![Equipment help in the English build](work/ui/fusion-014/screenshots/0012.png)
 
 ### Apply
 
-| Source | Locally built patch | Target |
+| Source | Full patch | Target |
 | --- | --- | --- |
-| Japan, SLPS-00905, original raw Track 1 BIN | `Guybrave-0.1.4.xdelta` | `Guybrave-0.1.4.bin` |
+| Japan, SLPS-00905, original raw Track 1 BIN | `Guybrave-0.8.0.xdelta` | `Guybrave-0.8.0.bin` |
 
 Use a clean dump of your own disc. The patch takes the original Track 1, even if you have already played an earlier build. Keep Track 2 unchanged. A merged BIN, ISO or CHD cannot be passed directly to this command.
 
@@ -25,19 +25,21 @@ Use a clean dump of your own disc. The patch takes the original Track 1, even if
 | --- | --- |
 | Ridegear Guybrave (Japan) (Track 1).bin | `f51281d02de7a6484676036971337b31ae25e064d0d3da9548811fd77b2f7a0e` |
 | Ridegear Guybrave (Japan) (Track 2).bin | `1d639339c8c83ef05a30a27774d00cf837422dd6be4c3c2b34340d7bc1aaab8a` |
-| Guybrave-0.1.4.bin | `eead8b205f9b1c9f83ab707ff7b9ab0536ee9d93ad177954cf2f2b586baa0ace` |
+| Guybrave-0.8.0.bin | `eead8b205f9b1c9f83ab707ff7b9ab0536ee9d93ad177954cf2f2b586baa0ace` |
 
-After building the patch, run this PowerShell example from the repository root. Use a fresh destination folder.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog and select Track 1 in Automatic. Choose Latest and save the result as Guybrave-0.8.0.bin. Download the CUE from the release and put it and the unchanged Track 2 beside that BIN.
+
+For manual patching, place the downloaded CUE and xdelta beside your two tracks and run this PowerShell example there.
 
 ```powershell
 New-Item -ItemType Directory replay
-xdelta3 -d -s 'Ridegear Guybrave (Japan) (Track 1).bin' work/output/Guybrave-0.1.4.xdelta replay/Guybrave-0.1.4.bin
+xdelta3 -d -s 'Ridegear Guybrave (Japan) (Track 1).bin' Guybrave-0.8.0.xdelta replay/Guybrave-0.8.0.bin
 Copy-Item 'Ridegear Guybrave (Japan) (Track 2).bin' replay
-Copy-Item work/output/Guybrave-0.1.4.cue replay
-(Get-FileHash replay/Guybrave-0.1.4.bin).Hash
+Copy-Item Guybrave-0.8.0.cue replay
+(Get-FileHash replay/Guybrave-0.8.0.bin).Hash
 ```
 
-Check the output hash and open `replay/Guybrave-0.1.4.cue` in your emulator. Back up your memory card first. Earlier English project saves loaded during testing. Original Japanese save compatibility is unverified. Avoid carrying emulator save states across builds.
+Check the output hash and open `replay/Guybrave-0.8.0.cue` in your emulator. Back up your memory card first. Earlier English project saves loaded during testing. Original Japanese save compatibility is unverified. Avoid carrying emulator save states across builds.
 
 ## Check the translation
 
